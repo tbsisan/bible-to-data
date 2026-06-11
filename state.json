@@ -1,0 +1,13 @@
+{
+  "title": "Bible to Data",
+  "slug": "bible-to-data",
+  "status": "active",
+  "stage": "prompt-package-refinement",
+  "priority": 4,
+  "owner": "incubator",
+  "next_action": "verify_prompt_package_then_pilot_luke_10_15",
+  "last_pass_type": "prompt-package-critique",
+  "last_updated": "2026-06-02T00:00:00Z",
+  "tags": ["bible", "text-analysis", "religion", "dataset", "culture"],
+  "verdict": "pursue"
+}
