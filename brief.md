@@ -3,36 +3,35 @@
 ## Core
 
 ### Mission
-Teach people about the real Bible: what it actually says, how it teaches, where translations differ, and how its emphasis compares with modern claims about it.
+Teach people about the real Bible: what it actually says, how it teaches, who God is, where translations differ, and how its emphasis compares with modern claims about it.
 
 ### One-liner
-Turn the Bible into structured data by extracting teachings from coherent passages so people can analyze what it actually emphasizes.
+Turn the Bible into structured data by extracting teachings and other hidden information from pericopes so people can see what it actually emphasizes.
 
 ### What value does this create?
-It makes a large, influential religious text queryable, comparable, and analyzable in a more systematic way. It could help readers, researchers, and Christians test claims about what the Bible focuses on rather than relying on selective cultural framing.
+It makes a large, influential religious text queryable, comparable, and analyzable in a more systematic way. It could help readers, researchers, and Christians test claims about what the Bible focuses on rather than relying on selective cultural framing. It could help people in online debates.
 
 ### Target users
-- Christians who want a more grounded, comprehensive view of biblical themes
+- Christians who want a more grounded, novel, and comprehensive view of biblical themes.
 - Religious educators, pastors, and small-group leaders
 - Researchers, writers, and curious lay readers interested in thematic analysis
-- People investigating whether modern Christian rhetoric matches the text's actual emphasis
+- People curious whether modern Christian rhetoric matches the text's actual emphasis
 
 ### Proposed solution
-Build a pipeline that processes Bible passages and extracts structured records such as summary, reusable teaching labels, passage-specific teaching formulations, conveyance method, and possible audience/context. Then aggregate those records into a browsable dataset and analysis layer.
-<!-- Topic tags are being reconsidered as a later layer; paused for now because they may overlap with teachings. Previous wording included: "topic tags, sentiment or stance". -->
+Build a pipeline that processes Bible passages and extracts structured records such as summary, virtues, vices, reusable teaching labels, passage-specific teaching formulations, topics, themes, conveyance method, audience/context, and potentially all useful angles of analysis. Then aggregate those records into graphs, charts, infographics, queryable datasets, and open data.
 
 ### Business model hypothesis
 A plausible early business model is a hybrid: publish a public dataset / transparency layer to build credibility, while charging for premium analysis tools, visualizations, APIs, or workflow features aimed at pastors, educators, researchers, writers, and serious study groups. Another path is to use the public-good dataset as authority-building infrastructure that later supports paid products such as sermon/study tooling or advanced comparison dashboards.
 
 ### Potential moat / defensibility
-If this works, defensibility would likely come less from raw Bible text access and more from the accumulated extraction methodology, adjudicated dataset quality, cross-translation comparison layer, and trust built around transparent handling of ambiguity. A distinctive moat could also emerge from becoming the default reference artifact for "what the Bible emphasizes" and "where translations materially diverge," especially if the project develops a strong review process and reusable taxonomy over time.
+The project is not focused onprofitably. However some income could be earned through producing and selling beautiful charts in book form. Though it is not a priority, a distinctive moat could also emerge from becoming the default cultural artifact for "what the Bible emphasizes" and "who god really is" especially if the project develops a strong review process and reusable taxonomy over time.
 
 ---
 
 ## Shape
 
 ### MVP
-Process the Bible by **pericopes** using a **multi-version approach**. Candidate starting translations include ESV, NIV, and NLT, but the exact version set is not yet final. For each unit, store: translation/version, book/testament, start/end chapter and verse, speaker/audience context, summary, reusable teaching labels, passage-specific teaching formulations, confidence, notes, and conveyance method/subtype.
+Process the Bible by **pericopes** using a **multi-version approach**. Candidate starting translations include NRSV and CEB but will likely expand to include a diverse set. For each unit, extract and store all chosen fields including at minimum: translation/version, book/testament, start/end chapter and verse, speaker/audience context, summary, virtues, vices, reusable teachings, passage-specific teaching formulations, confidence, notes, and conveyance method/subtype.
 
 ### Weird angle
 Use the project not just as a study aid but as a claim-auditing tool: compare the Bible's actual thematic distribution with the themes modern Christians most loudly emphasize.
@@ -40,9 +39,9 @@ Use the project not just as a study aid but as a claim-auditing tool: compare th
 ### Variants
 - A public dataset and taxonomy of biblical teachings
 - A visualization app showing teaching frequency and distribution across books
-<!-- Topic-tag visualizations may return later if topics become a distinct broader layer above reusable teachings. -->
 - A comparative tool for "what the Bible emphasizes" versus modern church/political rhetoric
 - A study tool for pastors, students, and discussion groups
+- Data analysis of themes of Christian Hymns
 
 ---
 
@@ -56,17 +55,15 @@ Use the project not just as a study aid but as a claim-auditing tool: compare th
 - The project could be seen as politically loaded depending on framing
 
 ### Open questions
-- What is the right unit of analysis: verse, paragraph, story, chapter, or thematic segment?
-- Should lessons and morals be extracted separately from reusable teaching labels?
-<!-- Topic tags are paused for now; possible future question: should broad tags like Love/Compassion sit above reusable teachings? -->
+- How to synthesize the outputs of different LLM models
 - How much interpretation should be allowed versus staying close to text-grounded summaries?
-- Should the teaching taxonomy be handcrafted first, model-generated first, or hybrid?
+- Should the teaching taxonomy be handcrafted first, model-generated and free-form, or hybrid?
 - Is the first audience Christians, researchers, or the general public?
 
 ---
 
 ### Current thesis
-This feels like a strong incubator candidate because it combines text analysis, categorization, public-interest framing, and a genuinely interesting question: what does the Bible actually spend its time emphasizing? It has both analytical and cultural value, and it could produce anything from a dataset to a visualization tool to a claim-auditing system. The biggest early uncertainty is methodological: the schema and unit of analysis will determine whether the output feels rigorous or merely another layer of interpretation.
+This feels like a strong incubator candidate because it combines text analysis, categorization, public-interest framing, and a genuinely interesting question: what does the Bible actually spend its time emphasizing? It has both analytical and cultural value, and it could produce anything from a dataset to a visualization tool to a claim-auditing system. The biggest early uncertainty are methodological: are the schemas good and how to get LLMs to produce reliable trustworthy output.
 
 ## Translation Stress Test
 

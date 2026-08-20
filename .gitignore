@@ -2,3 +2,6 @@
 /external-data/raw-untracked/
 # Large local derived external data; keep small curated outputs/samples tracked deliberately.
 /external-data/derived-untracked/
+
+# Local credentials and machine-specific environment settings.
+/.env.local

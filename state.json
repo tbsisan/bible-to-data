@@ -2,12 +2,12 @@
   "title": "Bible to Data",
   "slug": "bible-to-data",
   "status": "active",
-  "stage": "prompt-package-refinement",
+  "stage": "local-clustering-pilot",
   "priority": 4,
   "owner": "incubator",
-  "next_action": "verify_prompt_package_then_pilot_luke_10_15",
-  "last_pass_type": "prompt-package-critique",
-  "last_updated": "2026-06-02T00:00:00Z",
+  "next_action": "review_luke_12_local_clusters_in_blind_ranker_and_calibrate_similarity_threshold",
+  "last_pass_type": "local-teaching-clustering-pilot",
+  "last_updated": "2026-07-20T00:00:00Z",
   "tags": ["bible", "text-analysis", "religion", "dataset", "culture"],
   "verdict": "pursue"
 }

@@ -1,5 +1,22 @@
 # Handoff: Bible-to-Data Project
 
+> **Current addendum — 2026-07-24:** The detailed handoff below is historical
+> and substantially stale. Schema v3 and the project-local pilot kit are now
+> active. Topic extraction has changed from a closed 25-label vocabulary to
+> open-ended, passage-supported labels with ten non-exhaustive examples.
+> Topic merging, canonicalization, and mapping to Nave, Torrey, OpenBible, or
+> other reviewed reference vocabularies now happen during post-processing.
+> The former guarded prompt and vocabulary are preserved under
+> `pilot-kit/archive/closed-topic-taxonomy-v1/`.
+
+> **Theme experiment — 2026-08-03:** Schema v3 and the canonical extraction
+> prompt now include zero to three structured passage-level themes after
+> topics and teachings. Themes must synthesize at least two semantically
+> distinct extracted elements and cite exact topic/teaching values plus verse
+> evidence. A three-model Isaiah 55:6–9 smoke test passed mechanical validation
+> and found promising but imperfect topic–teaching–theme separation; see
+> `external-data/derived-untracked/micro-calibration/theme-extraction-tests/`.
+
 **Created:** 2026-05-27
 **Status:** Active — moving to new Discord channel
 **Project location:** `~/Projects/ai-incubator/ideas/bible-to-data/`

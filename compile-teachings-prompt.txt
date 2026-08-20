@@ -1,0 +1,667 @@
+--------- json start
+
+{
+  "title": "LLM Extracted Bible Teachings"
+  "generated_at": "2026-07-18T18:59:58.412295+00:00",
+  "anonymization": "Model names, provider names, run filenames, and request metadata are omitted. response_id order follows sorted record filenames.",
+  "records": [
+    {
+      "response_id": "response_001",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God and neighbor",
+          "Love fulfills the law"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Compassion defines neighborliness"
+        ],
+        [
+          "Outsiders can model righteousness",
+          "Social status does not determine moral worth"
+        ],
+        [
+          "Practical action over ritual observance"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_002",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion",
+          "Outsiders can model righteousness"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_003",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Inherit everlasting life",
+          "Do this and you'll live"
+        ],
+        [
+          "Show compassion"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_004",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_005",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God completely",
+          "Love thy neighbor"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion"
+        ],
+        [
+          "Faith without works is dead",
+          "Discipleship requires action"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_006",
+      "reference": "Luke 10:25–37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Love God"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion"
+        ],
+        [
+          "Discipleship"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_007",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_008",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_009",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor"
+        ],
+        [
+          "Neighbor includes outsiders"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_010",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion"
+        ],
+        [
+          "Go and do likewise"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_011",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Love God with all your heart, soul, strength, and mind"
+        ],
+        [
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion",
+          "Practice what you hear"
+        ],
+        [
+          "Self-justification is questioned"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_012",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God and neighbor",
+          "Neighborly love is essential for eternal life"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Compassion transcends social boundaries"
+        ],
+        [
+          "Show compassion",
+          "Ethical duty overrides ritual purity"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_013",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God completely",
+          "Love your neighbor as yourself",
+          "Do this and live"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion to those in need",
+          "Go and do likewise"
+        ],
+        [
+          "Outsiders can model righteousness",
+          "Religious status does not guarantee ethical action"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_014",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God wholly",
+          "Love your neighbor as yourself"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Love transcends boundaries"
+        ],
+        [
+          "Compassion requires action",
+          "Love requires practical care"
+        ],
+        [
+          "Outsiders can model righteousness",
+          "Religious status does not guarantee mercy"
+        ],
+        [
+          "Imitate compassionate action",
+          "Go and do likewise"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_015",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Love God"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_016",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God completely",
+          "Love thy neighbor",
+          "Eternal life through obedience"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Outsiders can model righteousness"
+        ],
+        [
+          "Show compassion",
+          "Neighborly love requires action"
+        ],
+        [
+          "Imitate compassionate outsider",
+          "Go and do likewise"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_017",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Love God"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion"
+        ],
+        [
+          "Practical mercy",
+          "Help the wounded"
+        ],
+        [
+          "Religious status does not ensure righteousness"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_018",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God with all"
+        ],
+        [
+          "Love thy neighbor"
+        ],
+        [
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion through practical help"
+        ],
+        [
+          "Obedience leads to life"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_019",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God and neighbor"
+        ],
+        [
+          "Show compassion",
+          "Neighbor defined by compassionate action"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_020",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion",
+          "Outsiders can model righteousness"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_021",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God and neighbor",
+          "Obedience leads to life"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion"
+        ],
+        [
+          "Imitate righteous behavior"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_022",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God fully",
+          "Love your neighbor as yourself"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Compassion overrides social boundaries"
+        ],
+        [
+          "Faith requires practical action",
+          "Go and do likewise"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_023",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God",
+          "Love thy neighbor"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion"
+        ],
+        [
+          "Ethical duty over religious status"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_024",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God completely",
+          "Love your neighbor as yourself"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion to the afflicted"
+        ],
+        [
+          "Obey the law through action",
+          "Imitate the merciful"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_025",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion",
+          "Outsiders can model righteousness"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_026",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God and neighbor",
+          "Eternal life through obedience"
+        ],
+        [
+          "Neighbor defined by compassion",
+          "Outsiders can be neighbors"
+        ],
+        [
+          "Imitate the compassionate neighbor"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_027",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God",
+          "Love thy neighbor"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_028",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God completely",
+          "Love neighbor as self"
+        ],
+        [
+          "Compassion defines neighborliness",
+          "Action over status"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_029",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love God fully",
+          "Love your neighbor"
+        ],
+        [
+          "Neighbor includes outsiders",
+          "Show compassion"
+        ],
+        [
+          "Outsiders can model righteousness"
+        ],
+        [
+          "Go and do likewise"
+        ]
+      ]
+    },
+    {
+      "response_id": "response_030",
+      "reference": "Luke 10:25-37",
+      "version": "TIB",
+      "teachings": [
+        [
+          "Love thy neighbor",
+          "Neighbor includes outsiders"
+        ],
+        [
+          "Show compassion",
+          "Outsiders can model righteousness"
+        ],
+        [
+          "Love thy neighbor",
+          "Discipleship"
+        ]
+      ]
+    }
+  ]
+}
+
+--------------
+
+The JSON above compiles teachings extracted by multiple LLMs from one Bible
+passage. Create one authoritative list that covers the passage's supported
+teachings without duplicates. Select or construct the clearest wording among
+simple rewordings, but do not add a lesson merely because it would be plausible
+elsewhere in the Bible.
+
+Each returned item must be exactly one short teaching sentence. Test it as
+though it had been copied out of this prompt and displayed alone: it may not
+depend on the source passage, another list item, its position in the list, or an
+unstated speaker or referent.
+
+<!-- BEGIN GENERATED: pilot-kit/teaching-validity-rules.md -->
+Apply all four required tests:
+
+1. **Standalone test**
+   - Test each teaching as though it had been copied out and displayed by
+     itself. It may not rely on the source passage, notes, another teaching, its
+     position in a list, or an unstated speaker or referent.
+   - Write a complete independent clause containing a verb. State the subject
+     unless the sentence is an imperative, where `you` may be implied.
+   - Name every actor, action, object, recipient, comparison, condition, or
+     scope qualifier needed to preserve the complete lesson. Do not remove a
+     necessary qualifier merely to make the sentence shorter or more universal.
+   - Do not use a pronoun or backreference whose referent lies outside the
+     sentence. Watch especially for `this`, `that`, `it`, `he`, `she`, `they`,
+     `them`, `his`, `her`, `their`, `such`, `the same`, `the former`, `the
+     latter`, `here`, `there`, `then`, `thus`, `likewise`, and `accordingly`.
+     Generic words such as `you`, `people`, `others`, or `neighbors` are allowed
+     when their meaning is complete within the sentence.
+   - Sentence grammar is necessary but not sufficient. Do not disguise a bare
+     topic, virtue, or vice as a teaching with an empty wrapper such as `Justice
+     matters.` or `Pride is bad.` The predicate must contribute a substantive,
+     passage-supported lesson.
+   - Use standard sentence capitalization and end with a period. Do not return
+     a heading, noun phrase, infinitive phrase, rhetorical question, or multiple
+     sentences in one teaching.
+   - Invalid: `Follow their example.` Neither the people nor the conduct is
+     identified.
+   - Valid: `Protect vulnerable people.` The conduct is stated directly.
+   - Invalid: `This produces peace.` The cause lies outside the sentence.
+   - Valid: `Gentle conduct produces peace.` The causal claim is complete.
+   - Invalid: `Avoid it.` The prohibited object is unavailable.
+   - Valid: `Avoid dishonest gain.` The object is named.
+
+2. **Atomic test**
+   - Express exactly one semantic lesson. Atomic does not mean exactly one verb,
+     action, clause, or object. Do not split a teaching mechanically merely
+     because it contains `and`, `or`, multiple verbs, or multiple objects.
+   - Keep coordinated elements together when they form one composite course of
+     action; when one action supplies the means, purpose, sequence, or
+     completion of another; when several objects form one category or
+     comparison; or when a contrast, condition, or causal relationship is
+     itself the lesson.
+   - Split a teaching only when each component communicates an independently
+     supported lesson and neither component supplies essential meaning, scope,
+     purpose, or qualification to the other.
+   - Apply the separation test: if each proposed sentence could stand unchanged
+     while the other were omitted, and splitting would preserve every important
+     relationship, split them. Otherwise keep them together.
+   - Do not split a unified teaching merely to satisfy the preferred word count.
+   - Keep together: `Sell possessions and give the proceeds to the poor.`
+     Selling and giving form one purposeful action sequence.
+   - Keep together: `Life is more than food and clothing.` The coordinated
+     objects form one comparison.
+   - Keep together: `Listen before speaking.` The relationship between the
+     actions is the lesson.
+   - Split: `Tell the truth and repay debts.` Each instruction remains complete
+     and unchanged without the other.
+   - Valid split: `Tell the truth.` and `Repay debts.`
+
+3. **Concision test**
+   - Use the fewest words that preserve the lesson's actor, action or claim,
+     object, scope, conditions, and force.
+   - Target three words or fewer and normally use no more than six. Accuracy,
+     standalone meaning, and faithful scope outrank the word target.
+   - Never create a fragment, vague backreference, or broadened claim merely to
+     save words.
+   - A one-word imperative is allowed (very rarely) only when it conveys the
+     complete standalone lesson and is not merely a virtue, vice, or topic
+     label.
+   - Invalid: `People should make a consistent effort to speak honestly.`
+   - Valid: `People should speak honestly.`
+
+4. **Deduplication test**
+   - Compare each teaching against every other teaching in the output. Retain
+     overlap only when the sentences make meaningfully different claims.
+   - Merge simple rewordings, grammar changes, and near-synonyms into the single
+     clearest wording.
+   - Do not merge differences in actor, object, scope, condition, modality, or
+     causal relationship when those differences materially change the lesson.
+   - Invalid duplicates: `Reject arrogance.` and `Avoid arrogance.`
+   - Valid overlap: `Reject arrogance.` and `God humbles the arrogant.`
+
+Choose sentence grammar form from the passage's actual teaching mode:
+
+- Use an imperative for a genuine instruction and a negative imperative for a
+  genuine prohibition.
+- Use a declarative sentence for a claim, observation, evaluation, promise,
+  result, or warning.
+- Use a complete conditional sentence when the condition is essential to the
+  lesson.
+- Preserve meaningful force expressed by words such as `must`, `should`, `may`,
+  `can`, and `will`. Do not strengthen possibility into certainty,
+  recommendation into command, or description into obligation.
+
+Quoted wording is neither automatically valid nor invalid. Keep it only when
+its content passes all four tests without depending on the quotation's speaker
+or surrounding passage. Otherwise rewrite it without adding unsupported
+content, or omit it.
+<!-- END GENERATED: pilot-kit/teaching-validity-rules.md -->
+
+Before outputting the list, silently test every item against all four rules.
+Remove or revise every failure. Return only a numbered list of final teachings,
+with no heading, explanation, or commentary.
