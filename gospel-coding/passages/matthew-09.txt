@@ -1,0 +1,123 @@
+# Matthew 26–28. Coder: Codex.
+
+@ 26:1-5 | Prediction and the plot | =passion-plot
+T must-suffer-and-rise | d | 2 | Jesus announces his approaching crucifixion at Passover.
+V dishonesty | n | 4 | the leaders plan to seize Jesus by deceit
+P passion-predictions 2; opposition 3-5; festivals 2,5
+H suffering-before-glory
+
+@ 26:6-13 | A woman's costly anointing | =bethany-anointing
+T costly-devotion | d | 10-13 | Jesus commends the woman's expensive anointing as preparation for burial, not waste.
+V devotion | n | 7,10-13 | the action is explicitly called a good work
+P anointing; women; wealth-poverty 8-11; passion-predictions 12
+H cost-and-reward 10-13
+
+@ 26:14-16 | Judas arranges betrayal | =judas-bargain
+V betrayal | n | 14-16 |
+V greed | n | 15-16 | his approach asks what payment the leaders will give
+P judas; betrayal-arrest; wealth-poverty 15
+
+@ 26:17-30 | Passover, betrayal and the covenant meal | =last-supper
+T scripture-fulfilled | d | 24 | Jesus' death follows what is written without excusing the betrayer.
+T no-betrayal | d | 24 | Jesus pronounces woe upon the person betraying him.
+T lords-supper | d | 26-27 | Jesus instructs the disciples to eat the bread and drink the cup.
+T covenant-blood | d | 28 | The blood of the new covenant is poured out for forgiveness for many.
+P last-supper; betrayal-arrest 21-25; sins-forgiven 28; festivals 17-19
+H suffering-before-glory 24-29
+
+@ 26:31-35 | Peter's confidence and Jesus' warning | =peter-denial-predicted
+T human-weakness | d | 31,34 | Jesus predicts the disciples' stumbling and Peter's denial despite confident declarations.
+T jesus-risen | d | 32 | Jesus promises a Galilee meeting after he is raised.
+V complacency | n | 33-35 | Peter's absolute confidence is contradicted by Jesus' warning
+P peter; disciples-failings; passion-predictions 31-34
+H slow-disciples
+
+@ 26:36-46 | Prayer and sleep in Gethsemane | =gethsemane
+T watch-and-pray | d | 40-41 | Watch and pray against temptation rather than relying on willing intentions alone.
+T human-weakness | d | 41 | A willing spirit coexists with weak flesh.
+T do-gods-will | n | 39,42 | Jesus asks for release while submitting his desire to the Father's will.
+V obedience | n | 39,42 |
+V prayerfulness | n | 39,42,44 |
+P gethsemane; prayer; disciples-failings 40-45; father-son 39,42
+H hearing-and-doing 40-43; suffering-before-glory 39-46
+
+@ 26:47-56 | Arrest and the sword | =arrest
+T renounce-violence | d | 51-52 | Jesus orders the sword put away and warns that sword-users perish by the sword.
+T scripture-fulfilled | d | 54,56 | Jesus interprets his refusal of escape and the arrest within the Scriptures.
+V betrayal | n | 48-49 | a familiar greeting and kiss identify the one to seize
+V nonviolence | d | 52-54 |
+V desertion | n | 56 | the disciples abandon Jesus
+P betrayal-arrest; violence-retaliation 51-54; scripture 54,56; disciples-failings 56
+H kingship-redefined 51-54; failure-and-restoration 56
+
+@ 26:57-68 | False testimony and the council | =council-trial
+T jesus-messiah | d | 63-64 | Jesus answers the Christ question and announces the Son of Man's exaltation.
+T son-of-man-returns | d | 64 | Jesus speaks of the Son of Man coming on the clouds.
+T no-false-accusation | n | 59-61 | The narrator explicitly identifies false testimony being sought and supplied to secure Jesus' death.
+V dishonesty | n | 59-61 | the narrator explicitly calls the sought testimony false
+V violence | n | 67-68 | abuse and mockery follow condemnation
+P trial; priests-elders; jesus-identity 63-64; honesty-speech 59-61
+H innocent-condemned; authority-contested 63-66
+
+@ 26:69-75 | Peter denies Jesus | =peter-denial
+T human-weakness | n | 74-75 | Peter remembers Jesus' prediction after denying him and weeps bitterly.
+V dishonesty | n | 70,72,74 | repeated denial under oath
+V desertion | n | 69-75 | the remembered warning and remorse mark this as failure
+P peter; peter-denial; disciples-failings; oaths 72,74
+H failure-and-restoration
+
+@ 27:1-10 | Delivery to Pilate and Judas' remorse
+T no-betrayal | n | 3-4 | Judas names his betrayal of innocent blood as sin.
+T jesus-innocent | d | 4 | The betrayer acknowledges the victim's innocence.
+T scripture-fulfilled | d | 9-10 | The narrator relates the blood money and field to prophetic Scripture.
+V betrayal | n | 3-4 |
+V hypocrisy | n | 4,6 | leaders refuse responsibility while scrupling over the blood money
+P judas; trial 1-2; wealth-poverty 3-10; scripture 9-10
+H innocent-condemned; promise-fulfilled 9-10
+
+@ 27:11-26 | Pilate, the crowd and Barabbas | =pilate-trial
+T jesus-innocent | n | 18-19,23-24 | Envy is named as the leaders' motive; Pilate and his wife speak of Jesus' righteousness.
+V envy | n | 18 |
+V injustice | n | 23-26 | despite asking what evil Jesus has done, Pilate delivers him to flogging and execution
+P trial; herod-rome; justice 18-26; crowds 20-25
+H innocent-condemned
+
+@ 27:27-44 | Mocked and crucified | =crucifixion
+V violence | n | 27-35 | mocking, blows and crucifixion
+V blasphemy | n | 39-43 | the narrator identifies the abusive taunts as blasphemy
+P crucifixion; herod-rome 27-31; jesus-identity 37,40-43
+H kingship-redefined 28-43; innocent-condemned
+
+@ 27:45-54 | Death and the centurion's confession | =jesus-death
+T jesus-son-of-god | d | 54 | The centurion and guards respond to the events by confessing Jesus as God's Son.
+P crucifixion; jesus-identity 54; temple 51; resurrection-dead 52-53
+H suffering-before-glory
+
+@ 27:55-61 | Witnesses and burial | =burial
+P burial; women 55-56,61
+
+@ 27:62-66 | The tomb sealed and guarded
+P burial; opposition; priests-elders 62-64; herod-rome 65-66
+
+@ 28:1-10 | The women hear and see the risen Jesus | =empty-tomb
+T jesus-risen | d | 5-10 | The angel announces the resurrection and Jesus meets the departing women.
+T testify | d | 7,10 | The women are told to bring the news and Galilee instruction to the disciples.
+V witness | n | 8-10 | they run to carry the message
+V reverence | n | 9 | the women worship Jesus
+P resurrection-appearances; women; angels 2-7; mission 7-10
+H suffering-before-glory; witness-chain 7-10
+
+@ 28:11-15 | Payment for a false account
+V dishonesty | n | 12-15 | the leaders pay the guards to circulate an invented theft story
+P resurrection-appearances; honesty-speech; priests-elders; wealth-poverty 12
+H signs-and-response
+
+@ 28:16-20 | Authority, discipleship and continuing presence | =great-commission
+T all-authority | d | 18 | The risen Jesus claims authority in heaven and earth.
+T jesus-with-followers | d | 20 | Jesus promises to remain with his followers to the age's end.
+T make-disciples | d | 19 | Make disciples of all nations.
+T baptize-disciples | d | 19 | Baptize them in the name of the Father, the Son and the Holy Spirit.
+T teach-obedience | d | 20 | Teach them to observe all that Jesus commanded.
+V reverence | n | 17 | the disciples bow down; some also doubt
+P commission-ascension; mission; baptism 19; israel-nations 19
+H witness-chain; hearing-and-doing 20

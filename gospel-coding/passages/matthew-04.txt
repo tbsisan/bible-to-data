@@ -1,0 +1,116 @@
+# Matthew 11–13. Coder: Codex.
+
+@ 11:1-19 | John asks about Jesus; Jesus speaks about John | =john-question
+T jesus-messiah | d | 4-6 | Jesus answers the messianic question by pointing to healings and good news to the poor.
+T john-forerunner | d | 9-14 | John is the promised messenger and the Elijah who was to come.
+T wisdom-vindicated | p | 16-19 | Opponents reject John's austerity and Jesus' meals alike; wisdom is vindicated by its children.
+V hard-heartedness | p | 16-19 | a generation rejects both unlike messengers
+P john-baptist 2-19; jesus-identity 3-6; healing 5; opposition 16-19
+H prophets-rejected 16-19
+
+@ 11:20-24 | Woes to unrepentant towns
+T judgment-on-unrepentant | d | 20-24 | Towns that saw mighty works but did not repent face a stricter judgment.
+V hard-heartedness | d | 20-24 |
+P repentance; judgment; signs-demanded 21-23
+H signs-and-response
+
+@ 11:25-30 | Revelation and rest for the burdened
+T revealed-to-simple | d | 25-26 | The Father reveals to infants what is hidden from the wise.
+T jesus-reveals-father | d | 27 | The Son knows and reveals the Father.
+T come-to-jesus-rest | d | 28-30 | The burdened are invited to learn from Jesus' gentle, humble way and find rest.
+T be-gentle | d | 29 | Jesus presents his gentleness as something to learn from him.
+V gentleness | d | 29 |
+V humility | d | 29 |
+P father-son 25-27; revelation 25-27; discipleship-cost 28-30
+H hidden-and-revealed 25-27
+
+@ 12:1-8 | Hungry disciples on the Sabbath | =sabbath-grain
+T mercy-over-ritual | d | 3-7 | Hunger and mercy expose the error of condemning innocent disciples under ritual rules.
+T jesus-greater | d | 6 | Jesus declares that one greater than the temple is here.
+T lord-of-sabbath | d | 8 | The Son of Man is Lord of the Sabbath.
+V legalism | n | 2,7 | Jesus rebukes the condemnation of the guiltless
+P sabbath; law-moses 3-5; mercy-compassion 7; pharisees-scribes 2
+H mercy-over-rule
+
+@ 12:9-14 | Restoring a hand on the Sabbath | =withered-hand
+T mercy-over-ritual | d | 11-12 | Rescuing an animal illustrates why doing good for a person is lawful on the Sabbath.
+T authority-over-illness | n | 13 | The man's hand is restored.
+V legalism | n | 10-14 | opponents seek accusation rather than the man's good
+P sabbath; healing 13; opposition 10,14
+H mercy-over-rule
+
+@ 12:15-21 | The servant who does not break the bruised reed
+T scripture-fulfilled | d | 17-21 | Isaiah's gentle, justice-bearing servant interprets Jesus' withdrawal and healing.
+T good-news-for-all | d | 18,21 | The servant proclaims justice and becomes the nations' hope.
+V gentleness | d | 19-20 | the quoted servant does not crush the vulnerable
+V justice | d | 18,20 | the servant's mission brings justice
+P scripture; healing 15; israel-nations 18,21
+H promise-fulfilled
+
+@ 12:22-30 | The divided kingdom and the stronger liberator | =beelzebul
+T authority-over-demons | n | 22 | Jesus frees a blind and mute man from a demon.
+T satan-defeated | p | 25-29 | A divided Satan cannot stand; Jesus' liberation is pictured as binding a strong man.
+T kingdom-near | d | 28 | Deliverance by God's Spirit shows that the Kingdom has arrived upon them.
+P exorcism; holy-spirit 28; kingdom 25-28; opposition 24
+H authority-contested; power-over-what-binds
+
+@ 12:31-37 | Blasphemy, the heart and accountable speech
+T unforgivable-sin | d | 31-32 | Blasphemy against the Spirit is distinguished from other forgivable speech.
+T heart-source | p | 33-35 | Speech comes from the heart's stored good or evil.
+T words-accountable | d | 36-37 | Even idle words enter the accounting of judgment.
+V blasphemy | d | 31-32 |
+P honesty-speech 33-37; holy-spirit 31-32; judgment 36-37
+H inner-over-outer 33-35
+
+@ 12:38-42 | Jonah's sign and outsiders' response | =sign-of-jonah
+T do-not-test-god | d | 38-39 | Jesus refuses a demand for a confirming sign except Jonah's sign.
+T must-suffer-and-rise | p | 40 | Jonah's three days prefigure the Son of Man's time in the earth.
+T jesus-greater | d | 41-42 | Someone greater than Jonah and Solomon now confronts this generation.
+T judgment-on-unrepentant | d | 41-42 | Repentant Ninevites and the queen who sought wisdom will condemn this unresponsive generation.
+V sign-seeking | d | 38-39 |
+P signs-demanded; judgment 41-42; jesus-identity 40-42
+H outsiders-respond 41-42
+
+@ 12:43-45 | A spirit returns to its empty house
+T spiritual-relapse | p | 43-45 | The empty house receives worse spirits; Jesus applies the warning to this generation.
+P satan; repentance 45
+
+@ 12:46-50 | Doing the Father's will defines family | =true-family
+T do-gods-will | d | 48-50 | Those who do the Father's will are Jesus' family.
+P jesus-family; hearing-doing 50
+H true-family
+
+@ 13:1-23 | The sower and the purpose of parables | =sower
+T kingdom-secrets | d | 10-17 | Kingdom mysteries are given to disciples; parables expose failures to hear and understand.
+T hear-and-keep-word | p | 18-23 | Hearing must take root, withstand persecution and outlast wealth's deceptive cares to bear fruit.
+V worldliness | p | 22 | cares and riches choke the word
+V receptiveness | p | 23 | understanding and fruit-bearing
+V perseverance | p | 20-23 | shallow reception fails under persecution
+P parable-method; hearing-doing; wealth-poverty 22; persecution 21; kingdom 11,19
+H hearing-and-doing 18-23; hidden-and-revealed 10-17
+
+@ 13:24-43 | Weeds, mustard and yeast
+T kingdom-mixed-until-end | p | 24-30,36-43 | Wheat and weeds remain together until the end, when angels perform the separation.
+T kingdom-grows | p | 31-33 | Mustard and yeast picture the Kingdom's disproportionate and pervasive growth.
+T judgment-coming | p | 39-43 | The Son of Man's angels remove evildoers, while the righteous shine.
+T scripture-fulfilled | d | 34-35 | The narrator relates parabolic teaching to the prophet's hidden things.
+P parable-method; kingdom; judgment 39-43; scripture 35
+H small-beginnings 31-33; reckoning 39-43
+
+@ 13:44-46 | Treasure and the pearl
+T kingdom-supreme-value | p | 44-46 | The finders sell everything for the treasure or pearl; the Kingdom is worth the whole exchange.
+V devotion | p | 44-46 |
+P kingdom; discipleship-cost; wealth-poverty
+H wealth-vs-kingdom
+
+@ 13:47-53 | The net and the trained householder
+T judgment-coming | p | 47-50 | The net's sorting pictures angels separating wicked from righteous at the end.
+T treasure-old-and-new | p | 51-52 | A Kingdom-trained scribe brings both old and new from the treasury; neither is simply discarded.
+P kingdom; judgment 47-50; parable-method; scripture 52
+H old-and-new 51-52
+
+@ 13:54-58 | Rejected in his own country | =nazareth-rejection
+T prophet-rejected | d | 57 | A prophet lacks honor especially in his own country and household.
+V unbelief | n | 57-58 | the narrator explicitly connects few mighty works to unbelief
+P opposition; jesus-family 55-56; faith 58
+H prophets-rejected

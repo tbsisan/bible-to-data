@@ -1,0 +1,123 @@
+# John 16–21. Coder: Codex.
+
+@ 16:1-15 | Hostility and the guiding Spirit
+T endure-persecution | d | 1-4 | Expect expulsion and even violence carried out under claims of religious service.
+T spirit-promised | d | 7 | Jesus' departure makes way for the Counselor's coming.
+T spirit-convicts-guides | d | 8-15 | The Spirit convicts about sin, righteousness and judgment and guides disciples into truth.
+P persecution; holy-spirit; revelation 12-15; judgment 8-11
+H suffering-before-glory; father-son-unity 13-15
+
+@ 16:16-33 | Sorrow transformed, prayer and peace
+T jesus-gives-peace | p | 20-22,33 | Coming reunion turns grief into lasting joy; peace is promised amid trouble, not absence of trouble.
+T human-weakness | d | 29-32 | Confident claims of understanding are answered with the prediction that the disciples will scatter.
+T ask-in-jesus-name | d | 23-24,26-27 | The disciples are to ask the Father in Jesus' name, in the stated context of the Father's love and their belief.
+V prayerfulness | d | 23-24 |
+V complacency | n | 29-32 | disciples' confident belief precedes a warning of desertion
+P prayer; faith; disciples-failings 29-32; father-son 23-28
+H failure-and-restoration 29-33; suffering-before-glory 20-22
+
+@ 17:1-26 | Jesus' prayer for life, truth and unity
+T life-as-knowing-god | d | 3 | Jesus defines eternal life as knowing the true God and the sent Christ.
+T preexistent-glory | d | 5,24 | Jesus asks for the glory shared with the Father before creation.
+T sanctified-in-truth | d | 15-19 | Jesus prays for protection from evil and consecration in God's truthful word, not removal from the world.
+T unity-in-god | d | 11,20-23 | His prayer includes future believers' unity, modeled on Father and Son.
+T jesus-reveals-father | d | 6-8,25-26 | Jesus has made the Father's name and words known.
+P prayer; father-son; eternal-life 3; community 11,20-23; revelation 6-8,17,25-26
+H father-son-unity; witness-chain 18-21
+
+@ 18:1-11 | Arrest and Peter's sword | =arrest
+T renounce-violence | d | 10-11 | Jesus orders Peter to sheathe the sword rather than prevent his acceptance of the Father's cup.
+T do-gods-will | p | 11 | Jesus accepts the cup given by the Father.
+V betrayal | n | 2-5 |
+V nonviolence | d | 11 |
+P betrayal-arrest; peter 10-11; violence-retaliation 10-11
+H kingship-redefined
+
+@ 18:12-27 | Interrogation and Peter's denials | =peter-denial
+T refuse-injustice | d | 20-23 | Jesus asks for testimony of any actual wrong instead of being struck without a demonstrated offense.
+V dishonesty | n | 17,25-27 |
+V desertion | n | 17,25-27 | the earlier denial prediction is realized
+V injustice | n | 22-23 | Jesus directly challenges the unwarranted blow
+P trial; peter-denial; peter; justice 19-23
+H innocent-condemned; failure-and-restoration 17,25-27
+
+@ 18:28-40 | A Kingdom not from this world | =pilate-trial
+T kingdom-not-of-world | d | 36 | Jesus distinguishes his Kingdom from one defended by armed servants.
+T witnesses-to-jesus | d | 37 | Jesus identifies his mission as bearing witness to truth, heard by those who are of the truth.
+T jesus-innocent | d | 38 | Pilate declares no basis for a charge.
+P trial; herod-rome; jesus-identity 33-37; kingdom 36
+H kingship-redefined; innocent-condemned
+
+@ 19:1-16 | Authority and the unjust sentence
+T authority-from-above | d | 10-11 | Pilate's authority is received, not autonomous; Jesus still assigns moral responsibility for handing him over.
+T jesus-innocent | d | 4,6 | Pilate again declares no basis for a charge before yielding.
+V violence | n | 1-3 |
+V cowardice | n | 12-16 | political threats precede Pilate's surrender to the execution demand
+V injustice | n | 4-16 |
+P trial; herod-rome; justice; jesus-identity 7,14-15
+H innocent-condemned; kingship-redefined
+
+@ 19:17-30 | The cross, Scripture and care for Jesus' mother | =crucifixion
+T scripture-fulfilled | d | 24,28 | Clothing and thirst are explicitly connected with Scripture's fulfillment.
+T honor-parents | n | 26-27 | Jesus entrusts his mother to the beloved disciple, who takes her into his household.
+V family-duty | n | 26-27 | explicit commissioning and the fulfilled care mark the narrative example
+P crucifixion; scripture 24,28; jesus-family 25-27; family 26-27
+H promise-fulfilled
+
+@ 19:31-42 | Pierced side, testimony and burial | =burial
+T scripture-fulfilled | d | 36-37 | The narrator connects unbroken bones and the piercing to Scripture.
+T witnesses-to-jesus | d | 35 | The eyewitness explicitly offers reliable testimony to support belief.
+V cowardice | n | 38 | the narrator names the fear behind Joseph's formerly secret discipleship
+P burial; scripture 36-37; mission 35; sabbath 31
+H promise-fulfilled; witness-chain
+
+@ 20:1-10 | The empty tomb and the unfinished understanding | =empty-tomb
+T jesus-risen | d | 9 | The narrator identifies resurrection as the still-ununderstood scriptural necessity.
+V faith | n | 8 | the beloved disciple sees and believes
+P resurrection-appearances; women 1-2; peter 3-9; scripture 9
+H witness-chain; slow-disciples 9
+
+@ 20:11-18 | Mary recognizes Jesus and carries the message
+T jesus-risen | n | 14-18 | Jesus speaks Mary's name and she recognizes the living teacher.
+T testify | d | 17-18 | Jesus sends Mary to tell the disciples of his coming ascent.
+V witness | n | 18 |
+P resurrection-appearances; women; mission 17-18
+H witness-chain
+
+@ 20:19-23 | Sending, the Spirit and forgiveness
+T proclaim-good-news | d | 21 | Jesus sends the disciples as the Father sent him.
+T spirit-promised | d | 22 | Jesus breathes on them and tells them to receive the Holy Spirit.
+T forgive-retain-sins | d | 23 | He commissions them concerning forgiveness and retention of sins.
+T jesus-gives-peace | d | 19,21 | Peace accompanies his appearance and commission.
+P resurrection-appearances; mission; holy-spirit 22; sins-forgiven 23
+H witness-chain; failure-and-restoration 19-22
+
+@ 20:24-31 | Thomas and the Gospel's purpose
+T believe-without-seeing | d | 27-29 | Jesus invites Thomas to believe and blesses those who believe without seeing.
+T jesus-son-of-god | d | 31 | The written signs aim at belief that Jesus is Christ, God's Son.
+T believe-eternal-life | d | 31 | Belief is linked to life in Jesus' name.
+V faith | n | 28 |
+V unbelief | d | 25,27 | the demanded test is answered by a call from unbelief to belief
+P resurrection-appearances; faith; jesus-identity 28,31; mission 30-31
+H signs-and-response; witness-chain
+
+@ 21:1-14 | The catch and shared breakfast
+T authority-over-nature | n | 5-11 | The abundant catch follows Jesus' instruction after a fruitless night.
+T jesus-risen | n | 14 | The narrator identifies this as a third post-resurrection appearance.
+P resurrection-appearances; nature-miracles; meals-hospitality 9-13; peter 7-11
+H abundance
+
+@ 21:15-19 | Peter entrusted with the flock
+T feed-my-sheep | d | 15-17 | Peter's declarations of love are answered with commands to tend Jesus' sheep.
+T follow-jesus | d | 18-19 | The call to follow includes a prediction of death that will glorify God.
+T failure-restored | n | 15-19 | The previously denying Peter receives renewed responsibility rather than final rejection.
+V service | d | 15-17 |
+V devotion | n | 15-17 |
+P peter; leadership; discipleship-cost 18-19; mission 15-17
+H failure-and-restoration; hearing-and-doing 15-17
+
+@ 21:20-25 | Follow without speculating about another's future
+T follow-jesus | d | 21-22 | Peter must attend to his own following rather than another disciple's possible fate.
+T witnesses-to-jesus | d | 24 | The closing testimony affirms the witness behind this account.
+P peter 20-22; mission 24-25; honesty-speech 23-24
+H witness-chain

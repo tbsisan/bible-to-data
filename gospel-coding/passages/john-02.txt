@@ -1,0 +1,143 @@
+# John 6–10. Coder: Codex. Polemical statements concern characters in these scenes, not ethnic groups as a whole.
+
+@ 6:1-15 | Bread for the crowd and refused forced kingship | =feeding-five-thousand
+T authority-over-nature | n | 10-13 | The loaves and fish satisfy the crowd with twelve baskets remaining.
+T kingdom-not-of-world | n | 15 | Jesus withdraws when the crowd would forcibly make him king.
+P feeding-miracles; jesus-identity 14-15; festivals 4
+H abundance; kingship-redefined 15
+
+@ 6:16-21 | Reassurance on the water | =walking-water
+T authority-over-nature | n | 19-21 | Jesus approaches on the sea and the boat reaches land.
+T do-not-fear | d | 20 | Jesus tells the frightened disciples not to fear his approach.
+V fear | n | 19-20 |
+P nature-miracles; faith 19-20
+H faith-vs-fear
+
+@ 6:22-40 | Seek the food that lasts
+T seek-kingdom-first | d | 26-29 | Seek the Son's enduring food rather than pursuing him only for another meal.
+T believe-in-jesus | d | 29 | The work of God is belief in the one he sent.
+T jesus-gives-life | p | 32-35 | Jesus identifies himself as the true bread from heaven giving life.
+T believe-eternal-life | d | 37-40 | Believers received by Jesus are promised eternal life and resurrection.
+P life-images; faith; eternal-life; feeding-miracles 26
+H signs-and-response; father-son-unity 37-40
+
+@ 6:41-59 | The Father's drawing and the living bread
+T father-draws | d | 44-45 | Coming to Jesus depends on the Father's drawing and teaching.
+T believe-eternal-life | d | 47 | Believing brings eternal life.
+T life-through-flesh-blood | d | 51-58 | Jesus connects eating his flesh and drinking his blood with life, mutual abiding and last-day resurrection.
+P life-images; eternal-life; resurrection-dead 44,54; father-son 44-46
+H life-through-death 51
+
+@ 6:60-71 | Departure and Peter's confession
+T father-draws | d | 65 | Coming to Jesus requires the Father's gift.
+T jesus-gives-life | d | 63,68 | Jesus' words are spirit and life; Peter recognizes words of eternal life.
+T jesus-son-of-god | d | 69 | Peter confesses the Christ, Son of the living God, in this edition.
+V desertion | n | 64-66 | unbelieving followers depart after the hard saying
+V faith | n | 68-69 |
+P faith; disciples-failings 60-66; peter 68-69; judas 70-71
+H divided-response
+
+@ 7:1-13 | The feast and public fear
+V unbelief | n | 5 | the narrator explicitly says Jesus' brothers do not believe
+V cowardice | n | 13 | fear prevents open speech
+P festivals; jesus-family 3-5; opposition; jesus-identity 12
+H divided-response
+
+@ 7:14-24 | The sender's teaching and righteous judgment
+T jesus-sent-by-father | d | 16-18 | Jesus attributes his teaching to the sender and contrasts seeking that sender's glory with self-promotion.
+T mercy-over-ritual | d | 22-23 | Sabbath circumcision illustrates the inconsistency of anger at making a whole person well.
+T judge-justly | d | 24 | Judge with righteous judgment rather than appearances.
+V justice | d | 24 |
+P jesus-authority; sabbath 22-23; judging 24; law-moses 19,22-23
+H mercy-over-rule; father-son-unity 16-18
+
+@ 7:25-36 | Origin, authority and departure
+T jesus-sent-by-father | d | 28-29 | Jesus' true origin lies with the one who sent him.
+T jesus-exalted | d | 33 | Jesus announces returning to the sender, not a merely geographical escape.
+P jesus-identity; opposition; father-son 28-29,33
+H hidden-and-revealed; divided-response
+
+@ 7:37-52 | Living water and a fair hearing
+T spirit-promised | d | 37-39 | The narrator identifies rivers of living water with the Spirit believers will receive.
+T hear-before-judging | d | 50-51 | Nicodemus asks that a man be heard and his deeds known before judgment.
+V justice | d | 51 |
+P holy-spirit 37-39; life-images 37-38; judging 50-51; opposition 40-52
+H divided-response; witness-chain 45-46
+
+@ 7:53-8:11 | Accusers and the woman facing stoning
+T examine-self-first | d | 8:7-9 | Jesus confronts accusers with their own sin before they cast a stone.
+T spare-others | n | 8:10-11 | Jesus declines condemnation while directing the woman to leave sin.
+T stop-wrongdoing | d | 8:11 | Do not continue in sin after being spared.
+V mercy | n | 8:10-11 |
+V judgmentalism | n | 8:3-9 | the testing accusation is exposed by the accusers' consciences
+P judging 8:3-11; marriage-divorce 8:3-5; forgiveness 8:10-11; women 8:3-11
+H mercy-over-rule 8:5-11
+
+@ 8:12-30 | Light, testimony and the sender
+T jesus-light | d | 12 | Following Jesus brings the light of life rather than darkness.
+T witnesses-to-jesus | d | 14-18 | Jesus appeals to his knowledge of origin and the Father's testimony.
+T jesus-reveals-father | d | 19 | Knowing Jesus means knowing the Father.
+T believe-in-jesus | d | 24 | Jesus warns these hearers that unbelief leaves them in their sins.
+T jesus-sent-by-father | d | 26-29 | He speaks the Father's teaching and acts to please him.
+P light-darkness 12; father-son; jesus-identity; judgment 21,24
+H father-son-unity; light-vs-darkness
+
+@ 8:31-47 | Abiding, freedom and truthful descent
+T keep-jesus-word | d | 31 | Remaining in Jesus' word marks real discipleship.
+T truth-frees-from-sin | d | 32-36 | The Son's truth frees those enslaved by sin.
+T no-presuming-heritage | d | 39-42 | These opponents' claimed ancestry must be tested against their conduct.
+T speak-truthfully | d | 40,44-46 | Truth is contrasted with the devil's lying and murderous desires in this dispute.
+T no-murder | d | 37,40,44 | Jesus rebukes the attempt to kill the truth-speaker and characterizes the devil as a murderer.
+V dishonesty | d | 44 | lying is characterized as evil, not attributed to an ethnic population generally
+V violence | d | 40,44 | intent to kill the truth-speaker is condemned
+P discipleship-cost 31; honesty-speech; sin-temptation 34; genealogy 39-42
+H hearing-and-doing 31,39-42; true-family 39-44
+
+@ 8:48-59 | The promise of life and the claim before Abraham
+T keep-jesus-word | d | 51 | Keeping Jesus' word is connected with not seeing death.
+T before-abraham | d | 56-58 | Jesus speaks of Abraham seeing his day and claims I AM before Abraham came to be.
+P jesus-identity; eternal-life 51-53; opposition 48,59
+H authority-contested
+
+@ 9:1-7 | Blindness without inherited blame
+T suffering-not-guilt | d | 2-3 | Jesus refuses to blame either this man's or his parents' sin for the congenital blindness.
+T jesus-light | d | 5 | Jesus calls himself the world's light while in the world.
+T authority-over-illness | n | 6-7 | The man washes and returns seeing.
+P healing; sin-temptation 2-3; light-darkness 5
+H power-over-what-binds
+
+@ 9:8-34 | Witness, intimidation and expulsion
+T witnesses-to-jesus | d | 30-33 | The healed man argues that this unprecedented healing points to God's work through Jesus.
+V courage | n | 25-34 | the man's testimony persists under insult and ends in expulsion
+V cowardice | n | 21-23 | the narrator names the parents' fear of exclusion
+V legalism | n | 14-16 | Sabbath objections oppose the healing testimony
+P healing; sabbath 14-16; mission 25-33; opposition; family 18-23
+H witness-chain; signs-and-response
+
+@ 9:35-41 | Sight, belief and claimed insight
+T believe-in-jesus | d | 35-38 | Jesus invites the expelled man to believe in the Son of God and identifies himself.
+T jesus-judge | p | 39-41 | The sight/blindness saying exposes the guilt of those claiming to see while refusing him.
+V faith | n | 38 |
+V reverence | n | 38 |
+P faith; revelation; judging 39-41
+H hidden-and-revealed; reversal 39
+
+@ 10:1-21 | The door and the good shepherd
+T jesus-good-shepherd | p | 11-16 | Jesus knows his sheep and lays down his life rather than abandoning them like a hireling.
+T jesus-only-way | p | 7-10 | Jesus identifies himself as the saving door for the sheep.
+T life-given-for-others | d | 15,17-18 | Jesus freely gives his life for the sheep; this is not recoded as the distinct ransom metaphor.
+P life-images; jesus-identity; passion-predictions 15,17-18
+H life-through-death; divided-response 19-21
+
+@ 10:22-39 | Secure sheep and unity with the Father
+T sheep-kept-secure | d | 27-29 | Jesus' listening sheep have enduring life and cannot be snatched from either hand.
+T father-son-one | d | 30,38 | Jesus speaks of being one with and mutually indwelling the Father.
+T jesus-son-of-god | d | 36 | Jesus defends speaking of himself as God's Son.
+T witnesses-to-jesus | d | 25,32,37-38 | His Father's works support recognition even where his words are refused.
+P father-son; eternal-life 27-29; jesus-identity; opposition 31-39
+H father-son-unity; authority-contested
+
+@ 10:40-42 | Belief beyond the Jordan
+V faith | n | 41-42 | people recognize John's testimony and believe
+P john-baptist; faith; ministry-summary
+H witness-chain

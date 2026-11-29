@@ -1,0 +1,142 @@
+# Luke 21–24. Coder: Codex.
+
+@ 21:1-4 | A widow's whole livelihood | =widows-offering
+T sacrificial-giving | d | 3-4 | Jesus values the widow's gift by its cost to her livelihood rather than its small amount.
+V generosity | n | 2-4 |
+P giving; wealth-poverty; temple
+H reversal
+
+@ 21:5-33 | Jerusalem's siege and the coming Son of Man | =olivet-discourse
+T jerusalem-destruction | d | 6,20-24 | Armies encircle Jerusalem; hearers are warned to flee rather than enter the besieged city.
+T beware-deceivers | d | 8 | Do not follow claimants announcing themselves or a supposedly immediate time.
+T endure-persecution | d | 12-19 | Endure betrayal and hatred as a setting for testimony.
+T jesus-gives-testimony | d | 14-15 | Jesus promises words and wisdom in trial; Luke here names Jesus as giver, not explicitly the Spirit.
+T son-of-man-returns | d | 25-28 | The Son of Man is seen in glory and the disciples' redemption draws near.
+T authority-in-teaching | d | 33 | Jesus' words remain though heaven and earth pass.
+V perseverance | d | 19 |
+P jerusalem-fate; persecution 12-19; second-coming 25-33; mission 13-15
+H suffering-before-glory; readiness 29-32
+
+@ 21:34-38 | Watchfulness rather than dulled hearts
+T stay-ready | d | 34-36 | Avoid a heart weighed down by indulgence and cares; watch and pray for the coming day.
+T avoid-drunkenness | d | 34 | Guard against carousing and drunkenness weighing down the heart as the day approaches.
+V self-indulgence | d | 34 |
+V watchfulness | d | 36 |
+V worldliness | d | 34 |
+P watchfulness; prayer 36; second-coming 34-36; ministry-summary 37-38
+H readiness
+
+@ 22:1-6 | A plot and Judas' agreement | =judas-bargain
+V betrayal | n | 3-6 |
+P judas; betrayal-arrest; opposition; festivals
+
+@ 22:7-23 | Passover and the covenant meal | =last-supper
+T lords-supper | d | 17-19 | Share the cup and repeat the bread in remembrance of Jesus.
+T covenant-blood | d | 20 | The covenant cup is his blood poured out for the disciples.
+T no-betrayal | d | 21-22 | The determined path of the Son of Man does not excuse the betrayer.
+P last-supper; festivals; betrayal-arrest 21-23
+H suffering-before-glory
+
+@ 22:24-30 | Service at the table
+T serve-others | d | 25-27 | Leaders among disciples must be as servers rather than dominating benefactors.
+T reward-for-faithful | d | 28-30 | Continued companionship in trials is answered with Kingdom fellowship and responsibility.
+V pride | n | 24-26 | the greatness dispute receives corrective teaching
+V service | d | 26-27 |
+V domination | d | 25-26 |
+P leadership; humility-greatness; reward 28-30
+H greatness-as-service
+
+@ 22:31-38 | Peter warned and the mission's changed conditions | =peter-denial-predicted
+T failure-restored | d | 31-32 | Jesus prays for Peter and commissions him to strengthen others after turning again.
+T human-weakness | d | 33-34 | Readiness to die is answered with a prediction of denial.
+T prepare-for-hostility | d | 35-38 | Jesus contrasts the earlier unprovided mission with carrying purse, bag and a sword; its scope must be read with the arrest response.
+T scripture-fulfilled | d | 37 | Being counted among transgressors is to be completed in Jesus.
+V complacency | n | 33-34 |
+P peter; disciples-failings 31-34; mission 35-38; scripture 37
+H failure-and-restoration 31-34; old-and-new 35-38
+
+@ 22:39-46 | Prayer on the Mount of Olives | =gethsemane
+T watch-and-pray | d | 40,46 | Pray not to enter temptation.
+T do-gods-will | n | 42 | Jesus subjects his requested release to the Father's will.
+V obedience | n | 42 |
+V prayerfulness | n | 41-44 |
+P gethsemane; prayer; disciples-failings 45-46; father-son 42
+H suffering-before-glory
+
+@ 22:47-53 | Betrayal, a sword and a healed ear | =arrest
+T no-betrayal | d | 48 | Jesus exposes the contradiction of a disciple's kiss used for betrayal.
+T renounce-violence | n | 49-51 | Jesus halts the sword assault and heals the wounded servant; Luke does not include Matthew's sword proverb.
+V betrayal | n | 47-48 |
+V nonviolence | n | 50-51 |
+P betrayal-arrest; violence-retaliation 49-51; healing 51
+H kingship-redefined
+
+@ 22:54-62 | Peter's denial | =peter-denial
+T human-weakness | n | 60-62 | The remembered prediction and bitter weeping mark the collapse of Peter's earlier confidence.
+V dishonesty | n | 57-60 |
+V desertion | n | 57-62 |
+P peter-denial; peter; disciples-failings
+H failure-and-restoration
+
+@ 22:63-71 | Mockery and the council's question | =council-trial
+T jesus-exalted | d | 69 | The Son of Man will be seated at God's right hand.
+T jesus-son-of-god | d | 70 | Jesus affirms the question about his divine sonship.
+V violence | n | 63-65 |
+P trial; priests-elders; jesus-identity 67-70
+H authority-contested
+
+@ 23:1-25 | Pilate, Herod and an unjust verdict | =pilate-trial
+T jesus-innocent | d | 4,14-15,22 | Pilate repeatedly declares no basis for a capital charge, but yields to the demands.
+V injustice | n | 22-25 |
+V violence | n | 11 | humiliation by Herod's soldiers
+P trial; herod-rome; justice; crowds 18-25
+H innocent-condemned
+
+@ 23:26-43 | Crucifixion, pardon and Paradise | =crucifixion
+T jerusalem-destruction | d | 28-31 | Jesus redirects the women's lament toward the city's coming distress.
+T faith-saves | n | 40-43 | The criminal's admission of guilt and appeal to Jesus receive the promise of Paradise.
+T jesus-innocent | d | 41 | The other condemned man declares Jesus has done nothing wrong.
+T pray-for-persecutors | n | 34 | Jesus' request that the Father forgive those executing him is a narrative example of prayer for persecutors.
+V forgiveness | n | 34 |
+V repentance | n | 40-42 |
+V faith | n | 42-43 |
+P crucifixion; forgiveness 34; afterlife 43; repentance 40-42; jerusalem-fate 28-31
+H innocent-condemned; grace-and-resentment 39-43
+
+@ 23:44-49 | Death and the righteous man | =jesus-death
+T jesus-innocent | d | 47 | The centurion calls Jesus righteous rather than using Mark's and Matthew's Son-of-God wording.
+V faith | n | 46 | Jesus entrusts his spirit to the Father at death
+P crucifixion; temple 45; god-father 46
+H innocent-condemned
+
+@ 23:50-56 | Joseph's dissent and the burial | =burial
+T refuse-injustice | n | 50-51 | Joseph's refusal to consent to the council's deed is expressly described alongside his goodness and righteousness.
+V justice | n | 50-51 | dissent from the council's wrongful decision
+P burial; women 55-56; sabbath 54,56
+
+@ 24:1-12 | The women report the empty tomb | =empty-tomb
+T jesus-risen | d | 5-7 | The messengers recall Jesus' prediction and announce resurrection.
+T must-suffer-and-rise | d | 7 | Crucifixion and third-day resurrection belong together in the recalled saying.
+V unbelief | n | 11 | the apostles dismiss the women's account as nonsense
+P resurrection-appearances; women; disciples-failings 11; angels 4-7
+H witness-chain; slow-disciples 11
+
+@ 24:13-35 | Recognition on the Emmaus road
+T must-suffer-and-rise | d | 25-27 | The Christ's path to glory through suffering is explained through Scripture.
+T jesus-risen | n | 30-35 | Recognition at the meal leads the travelers back with their witness.
+V dullness | d | 25 |
+P resurrection-appearances; scripture 25-27,32; meals-hospitality 29-31
+H suffering-before-glory; witness-chain 33-35
+
+@ 24:36-49 | Embodied life and a worldwide commission
+T bodily-resurrection | d | 38-43 | Touch and eating distinguish Jesus' risen presence from a spirit.
+T scripture-fulfilled | d | 44-46 | Law, prophets and psalms are interpreted in relation to his suffering and resurrection.
+T proclaim-good-news | d | 47-48 | Repentance and forgiveness are to be proclaimed in his name to all nations.
+T spirit-promised | d | 49 | Wait for the Father's promised power from on high.
+P resurrection-appearances; scripture 44-46; mission 47-49; israel-nations 47
+H suffering-before-glory; witness-chain
+
+@ 24:50-53 | Ascension and joyful worship
+T jesus-exalted | n | 50-51 | Jesus blesses the disciples and is carried into heaven.
+V reverence | n | 52-53 |
+P commission-ascension; worship; temple 53

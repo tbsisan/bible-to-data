@@ -5,3 +5,13 @@
 
 # Local credentials and machine-specific environment settings.
 /.env.local
+
+# Local design captures and Python runtime caches.
+/.impeccable/
+__pycache__/
+
+# Local text conversions of third-party editions and commentary.
+/external-data/derived/The Inclusive Bible -- Priests for Equality*.txt
+/external-data/derived/The New Interpreter's Bible One-Volume Commentary-*.txt
+/external-data/derived/The New Testament_ A Translation -- David Bentley Hart-*.txt
+/external-data/derived/The Voice Bible, eBook _ Step Into the Story of Scripture --*.txt

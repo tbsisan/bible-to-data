@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-24",
+  "reviewer": "Claude Opus 5.5 (claude-opus-5-5), reading the WEB source text directly; no other models or APIs",
+  "scope": "Conduct (How to live) teaching taxonomy, with the closest review in the compassion space. God & faith groups are unchanged except for the seven realm moves listed.",
+  "policy": "One home per teaching, chosen by the act the hearer is asked to do or avoid; the ordered decision key is in taxonomy/conduct-taxonomy.md. No multi-categorization. Item edits apply the new code definitions; every other passage assignment and all evidence is unchanged. Backup of the prior state: external-data/derived-untracked/gospel-explorer/pre-taxonomy-v3-20261124/.",
+  "realm_moves": [
+    {"code": "pray-for-persecutors", "to": "world/love-goodwill", "reason": "Its object is the enemy; it sits beside blessing persecutors and doing good to haters."},
+    {"code": "no-blasphemy", "to": "world/truth", "reason": "In the Matthew 15:19 and Mark 7:22 vice lists, beside false testimony and theft, most modern translations render the word 'slander'. Relabeled; ID kept for audit continuity."},
+    {"code": "do-not-neglect-faith", "to": "world/faithfulness", "reason": "Matthew 23:23 names it beside justice and mercy; most modern translations read 'faithfulness'. Relabeled; ID kept."},
+    {"code": "celibacy-gift", "to": "world/family", "reason": "The subject is marriage and singleness."},
+    {"code": "suffering-not-guilt", "to": "world/judging", "reason": "Luke 13:2 and John 9:2-3 rebuke blaming victims, which is a way of regarding other people."},
+    {"code": "wisdom-vindicated", "to": "god/doctrine/jesus-mission", "reason": "Matthew 11:16-19 and Luke 7:31-35 concern the generation's rejection of John and Jesus, not a conduct instruction."},
+    {"code": "discern-moral-urgency", "to": "god/devotion/repentance", "reason": "Luke 12:56 'interpret this time': the time to recognize is God's."}
+  ],
+  "new_codes": [
+    {"code": "do-good-to-enemies", "reason": "Matthew 5:44 and Luke 6:27, 35 name doing good to haters separately from loving, blessing and praying; it was bundled inside love-enemies."},
+    {"code": "do-not-hinder-children", "reason": "Letting children come to Jesus (Matthew 19:14; Mark 10:14; Luke 18:16) is a different teaching from receiving a child in his name (Matthew 18:5; Mark 9:37; Luke 9:48)."},
+    {"code": "no-abusing-dependents", "reason": "The steward who beats fellow servants (Matthew 24:49; Luke 12:45) abuses authority; it is not the financial predation on widows that do-not-exploit now means."}
+  ],
+  "edits": [
+    {"book": "Matthew", "start": "5:43", "add": ["T do-good-to-enemies | d | 44 | Do good to those who hate you."], "remove": [], "reason": "Named duty split out of love-enemies; love-enemies statement narrowed to the attitude."},
+    {"book": "Luke", "start": "6:27", "add": ["T do-good-to-enemies | d | 27,33,35 | Do good to those who hate you, not only to those who do good to you."], "remove": [], "reason": "As Matthew 5:44."},
+    {"book": "Luke", "start": "23:26", "add": [], "remove": ["T love-enemies"], "reason": "Jesus' prayer for his executioners is one act, already coded pray-for-persecutors, which now sits in the same category. Coding it twice would double-count it."},
+    {"book": "Matthew", "start": "19:13", "add": ["T do-not-hinder-children | d | 13-15 | Do not obstruct children coming to Jesus; the Kingdom belongs to such as these."], "remove": ["T welcome-children"], "reason": "Recoded to the blessing-scene teaching."},
+    {"book": "Mark", "start": "10:13", "add": ["T do-not-hinder-children | d | 14 | Jesus rebukes the obstruction and invites the children."], "remove": ["T welcome-children"], "reason": "As Matthew 19:13-15."},
+    {"book": "Luke", "start": "18:15", "add": ["T do-not-hinder-children | d | 16 | Do not hinder children from coming."], "remove": ["T welcome-children"], "reason": "As Matthew 19:13-15."},
+    {"book": "Matthew", "start": "24:45", "add": ["T no-abusing-dependents | p | 48-51 | Delayed accountability does not license abusing fellow servants."], "remove": ["T do-not-exploit"], "reason": "Beating fellow servants is abuse of authority."},
+    {"book": "Luke", "start": "12:35", "add": ["T no-abusing-dependents | p | 45-46 | A master's delay does not excuse abusing servants and self-indulgence."], "remove": ["T do-not-exploit"], "reason": "As Matthew 24:45-51."},
+    {"book": "Matthew", "start": "21:12", "add": [], "remove": ["T do-not-exploit"], "reason": "'Den of robbers' condemns what the temple has become; the cited verses name no exploited victim. house-of-prayer remains."},
+    {"book": "Mark", "start": "11:12", "add": [], "remove": ["T do-not-exploit"], "reason": "As Matthew 21:12-17."},
+    {"book": "Luke", "start": "19:45", "add": [], "remove": ["T do-not-exploit"], "reason": "As Matthew 21:12-17."},
+    {"book": "Matthew", "start": "10:40", "add": [], "remove": ["T show-compassion"], "reason": "The cup of water given to a disciple is already coded give-drink; the text names no suffering and no compassion."},
+    {"book": "Luke", "start": "3:1", "add": [], "remove": ["T give-to-poor"], "reason": "Luke 3:11 names two gifts, a coat and food, both already coded; a third, generic code double-counted them."},
+    {"book": "Luke", "start": "8:19", "add": [], "remove": ["T deeds-not-words"], "reason": "'Those who hear the word of God and do it' (8:21) defines Jesus' family; no talk is contrasted with deeds. do-gods-will remains."}
+  ],
+  "open_calls": [
+    "feed-hungry counts five feeding miracles (Matthew 14, 15; Mark 6, 8; Luke 9) beside the two explicit instructions (Matthew 25:35; Luke 3:11). The compassion in those scenes is coded separately.",
+    "give-to-poor on Mark 14:7 ('whenever you want to, you can do them good') is an affirmation, not an instruction.",
+    "no-murder and speak-truthfully on John 8:31-47 come from Jesus' polemic about the devil, not instruction.",
+    "riches-endanger, cannot-serve-money and renounce-possessions stay in conduct (Money & possessions); each can also be read as a God & faith claim."
+  ]
+}

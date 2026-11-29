@@ -1,0 +1,211 @@
+# Luke 9–12. Coder: Codex.
+
+@ 9:1-6 | The Twelve sent to preach and heal | =twelve-commissioned
+T delegates-healing | d | 1-2 | Jesus authorizes the Twelve over disease and demons.
+T proclaim-good-news | d | 2 | Their task is proclaiming God's Kingdom and healing.
+T travel-light | d | 3-4 | Travel without staff, supplies or money and stay with a welcoming household.
+T shake-dust | d | 5 | Shake off dust as testimony where the message is refused.
+P the-twelve; mission; healing; meals-hospitality 4-5
+
+@ 9:7-9 | Herod wonders who Jesus is
+P herod-rome; jesus-identity; john-baptist
+
+@ 9:10-17 | Bread shared with the crowd | =feeding-five-thousand
+T authority-over-nature | n | 13-17 | Jesus distributes five loaves and two fish until the whole crowd is filled.
+T feed-hungry | d | 12-13 | Jesus tells the Twelve to give the crowd something to eat rather than dismiss it to obtain food.
+P feeding-miracles; healing 11; kingdom 11; crowds
+H abundance
+
+@ 9:18-21 | Peter names the Christ | =peters-confession
+T jesus-messiah | d | 20 | Peter calls Jesus the Christ of God.
+P jesus-identity; peter; prayer 18
+
+@ 9:22-27 | Suffering, cross and costly life | =first-passion-cross
+T must-suffer-and-rise | d | 22 | Rejection, death and resurrection are announced as necessary.
+T deny-self-cross | d | 23-25 | Following Jesus means self-denial and losing life for his sake rather than gaining the world.
+T acknowledge-jesus | d | 26 | Shame toward Jesus and his words will be answered at his coming.
+T kingdom-seen-in-lifetime | d | 27 | Some present will live to see God's Kingdom.
+V self-denial | d | 23-24 |
+P passion-predictions; discipleship-cost; second-coming 26-27
+H life-through-death; suffering-before-glory
+
+@ 9:28-36 | Glory and the coming departure | =transfiguration
+T jesus-son-of-god | d | 35 | The heavenly voice calls Jesus Son and commands listening.
+T must-suffer-and-rise | n | 30-31 | Moses and Elijah speak of Jesus' coming departure at Jerusalem.
+P transfiguration; prayer 28-29; passion-predictions 31; father-son 35
+H suffering-before-glory
+
+@ 9:37-43 | The boy restored | =boy-delivered
+T authority-over-demons | n | 42 | Jesus rebukes the spirit and returns the healed boy to his father.
+V unbelief | d | 41 | Jesus' rebuke calls the generation faithless
+P exorcism; disciples-failings 40; faith 41
+H power-over-what-binds
+
+@ 9:44-45 | Betrayal announced but not understood | =second-passion-prediction
+T must-suffer-and-rise | d | 44 | Jesus asks the disciples to absorb the prediction of his delivery into human hands.
+V dullness | n | 45 | the narrator explicitly records their failure to understand
+P passion-predictions; disciples-failings
+H slow-disciples
+
+@ 9:46-50 | Children, greatness and an outside worker
+T childlike-humility | d | 47-48 | The least is great; a child is Jesus' example against competition for rank.
+T welcome-children | d | 48 | Receiving the child in Jesus' name receives Jesus and his sender.
+T accept-outsiders-good | d | 49-50 | Do not forbid a worker merely because he is outside your following group.
+V pride | n | 46-48 |
+V inclusiveness | d | 50 |
+P humility-greatness; children; community 49-50
+H reversal; greatness-as-service 46-48
+
+@ 9:51-56 | Refusing vengeance on a Samaritan village
+T no-retaliation | n | 54-56 | Jesus rebukes the disciples' wish to destroy an unwelcoming village and moves on.
+V vengefulness | n | 54-55 | the proposed fire is explicitly rebuked
+V nonviolence | n | 55-56 |
+P gentiles-samaritans; violence-retaliation; disciples-failings 54-55
+H slow-disciples
+
+@ 9:57-62 | No looking back | =would-be-followers
+T follow-jesus | d | 57-60 | Following Jesus takes priority despite lack of security.
+T jesus-above-family | d | 59-61 | Burial and farewell requests are subordinated to proclaiming the Kingdom.
+T count-cost | p | 62 | The plowman image warns against divided or backward-looking commitment.
+P discipleship-cost; family 59-61; mission 60
+H cost-and-reward
+
+@ 10:1-16 | The seventy sent ahead
+T workers-needed | d | 2 | Pray for laborers for the abundant harvest.
+T travel-light | d | 3-8 | Go vulnerably, without reserves, remaining with and eating from welcoming hosts.
+T proclaim-good-news | d | 9 | Heal and announce the Kingdom's nearness.
+T shake-dust | d | 10-11 | Publicly wipe off the dust where rejected, without denying the Kingdom's nearness.
+T judgment-on-unrepentant | d | 12-15 | Rejection brings a warning of judgment stricter than Sodom's.
+T receive-messengers | d | 16 | Hearing or rejecting the messengers reaches Jesus and his sender.
+P mission; prayer 2; meals-hospitality 5-8; judgment 12-15
+H witness-chain 16; outsiders-respond 13-14
+
+@ 10:17-24 | Joy, revelation and knowing the Father
+T satan-defeated | p | 18-19 | Jesus pictures Satan's fall and affirms power over the enemy.
+T reward-for-faithful | d | 20 | Rejoice in belonging in heaven rather than spiritual power.
+T revealed-to-simple | d | 21 | The Father reveals what is hidden from the wise to little children.
+T jesus-reveals-father | d | 22 | Only the Son knows and reveals the Father.
+P mission; satan 18-19; revelation 21-24; father-son 21-22
+H hidden-and-revealed
+
+@ 10:25-37 | Becoming a neighbor through practical compassion
+T love-god | d | 27-28 | Jesus affirms the lawyer's command to love God wholeheartedly.
+T love-neighbor | d | 27-28 | Love the neighbor as oneself and act on it.
+T neighbor-without-borders | p | 30-37 | The helpful Samaritan, not ethnic or religious rank, defines being a neighbor.
+T show-compassion | p | 33-37 | The approved example binds wounds, transports the victim and pays for continuing care.
+V compassion | p | 33-35 |
+V generosity | p | 34-35 |
+V indifference | p | 31-32 | passing by is contrasted with the model Jesus tells the hearer to imitate
+V inclusiveness | p | 33-37 |
+P love; mercy-compassion; gentiles-samaritans; giving 34-35; parable-method
+H outsiders-respond; hearing-and-doing 28,37
+
+@ 10:38-42 | Mary's listening and Martha's distraction
+T one-thing-needed | d | 39-42 | Jesus defends Mary's listening rather than treating anxious busyness as the only good service.
+V anxiety | d | 41 |
+V receptiveness | n | 39,42 | Mary chooses what Jesus explicitly calls the good part
+P women; meals-hospitality 38-40; hearing-doing 39,42
+
+@ 11:1-13 | Prayer and the persistent midnight visitor
+T pray-persistently | p | 5-10 | The midnight visitor and asking sayings encourage continued prayer.
+T spirit-promised | d | 13 | The heavenly Father gives the Holy Spirit to those asking him.
+T pray-to-father | d | 2 | Address God as Father in prayer.
+T pray-hallowed-name | d | 2 | Pray that God's name be kept holy.
+T pray-kingdom | d | 2 | Pray for God's Kingdom to come.
+T pray-gods-will | d | 2 | This edition includes prayer for God's will to be done on earth as in heaven.
+T pray-daily-bread | d | 3 | Ask for daily bread day by day.
+T pray-forgiveness | d | 4 | Ask forgiveness of sins while expressing forgiveness toward debtors.
+T forgive-others | d | 4 | The model prayer explicitly expresses forgiving everyone indebted to us.
+T pray-against-temptation | d | 4 | Pray not to be brought into temptation.
+T pray-deliverance-from-evil | d | 4 | This edition includes prayer for deliverance from the evil one.
+V prayerfulness | d | 5-10 |
+P prayer; god-father; holy-spirit 13; parable-method 5-8
+H persistence-rewarded
+
+@ 11:14-26 | Deliverance and the returning spirit | =beelzebul
+T authority-over-demons | n | 14 | A delivered man regains speech.
+T satan-defeated | p | 17-22 | Division and the stronger attacker explain the defeat of the armed enemy.
+T kingdom-near | d | 20 | Deliverance by God's finger manifests the Kingdom's arrival.
+T spiritual-relapse | p | 24-26 | The returning-spirit figure warns of a condition becoming worse after apparent release.
+P exorcism; opposition 15-16; kingdom 20; satan 17-26
+H authority-contested; power-over-what-binds
+
+@ 11:27-36 | Blessed hearing, Jonah and inner light | =sign-of-jonah
+T hear-and-keep-word | d | 28 | Blessedness lies in hearing and keeping God's word, not merely biological connection.
+T do-not-test-god | d | 29-30 | Jonah is the sign given to the sign-seeking generation.
+T jesus-greater | d | 31-32 | Jesus is greater than Solomon and Jonah.
+T sound-spiritual-sight | p | 33-36 | Attend to whether the body's apparent light is actually darkness.
+V sign-seeking | d | 29 |
+P hearing-doing 28; signs-demanded 29-32; light-darkness 33-36
+H inner-over-outer 33-36; outsiders-respond 31-32
+
+@ 11:37-54 | Inner corruption and burdensome leadership
+T heart-source | p | 39-41 | Outward cleansing cannot conceal inner extortion; giving to the needy contrasts with it.
+T give-to-poor | d | 41 | Jesus directs giving to the needy rather than inward greed.
+T no-status-seeking | d | 43 | Prestige and public greetings are denounced.
+T no-heavy-burdens | d | 46 | Do not impose burdens you refuse to help carry.
+T prophet-rejected | d | 47-51 | Honoring prophets' tombs does not excuse continued rejection of God's messengers.
+T weightier-matters | d | 42 | Do not let meticulous tithing displace more important duties.
+T practice-justice | d | 42 | Justice is individually named as a neglected obligation.
+T love-god | d | 42 | Jesus rebukes bypassing God's love rather than attending to it alongside other duties.
+T no-extortion | d | 39 | Jesus explicitly rebukes the extortion concealed beneath outward cleanliness.
+V hypocrisy | d | 39-44 |
+V injustice | d | 39,46 |
+V pride | d | 43 |
+P hypocrisy; leadership; justice 39,42,46; persecution 47-51; giving 41
+H inner-over-outer; prophets-rejected 47-51
+
+@ 12:1-12 | Hypocrisy, courage and the Spirit's help
+T no-hypocrisy | d | 1-3 | Hidden speech will be disclosed; beware hypocrisy's yeast.
+T fear-god-not-men | d | 4-7 | Fear God's authority rather than bodily killers, while trusting the Father's intimate care.
+T acknowledge-jesus | d | 8-9 | Acknowledgment or denial before people is answered before God's angels.
+T unforgivable-sin | d | 10 | Blaspheming the Spirit is distinguished from forgivable speech against the Son.
+T spirit-gives-words | d | 11-12 | The Spirit will teach testimony under interrogation.
+V hypocrisy | d | 1 |
+V witness | d | 8 |
+P persecution; hypocrisy 1-3; holy-spirit 10-12; god-father 6-7
+H hidden-and-revealed 1-3; faith-vs-fear 4-7
+
+@ 12:13-21 | The rich fool's overflowing barns
+T seek-kingdom-first | d | 21 | Being rich toward God matters more than storing for oneself.
+T no-greed | d | 15 | Guard against covetousness; a person's life does not consist in abundant possessions.
+T no-hoarding | p | 16-21 | The rich fool's accumulation for himself is exposed by his death and failure to be rich toward God.
+V greed | d | 15 |
+V folly | p | 19-20 | God explicitly calls the secure accumulator foolish
+P wealth-poverty; parable-method; judgment 20
+H wealth-vs-kingdom
+
+@ 12:22-34 | Trusting provision and giving possessions
+T do-not-worry | d | 22-30 | Do not be ruled by food and clothing anxiety; the Father knows these needs.
+T god-father-cares | p | 24-30 | Ravens and lilies illustrate God's provision.
+T seek-kingdom-first | d | 31-32 | Seek the Kingdom the Father delights to give.
+T give-to-poor | d | 33-34 | Sell and give to the needy, storing unfailing heavenly treasure.
+V anxiety | d | 22-30 |
+V generosity | d | 33 |
+P anxiety; god-father; wealth-poverty 33-34; giving 33
+H faith-vs-fear; wealth-vs-kingdom 33-34
+
+@ 12:35-48 | Vigilant servants and accountable stewardship | =faithful-steward
+T stay-ready | p | 35-40 | Be prepared for an unexpected return rather than reasoning from delay.
+T faithful-stewardship | p | 42-44 | The responsible steward continues feeding the household.
+T no-abusing-dependents | p | 45-46 | A master's delay does not excuse abusing servants and self-indulgence.
+T avoid-drunkenness | p | 45-46 | The unfaithful steward uses the delay to get drunk as well as to beat the servants.
+T more-given-more-required | d | 47-48 | Knowledge and entrusted responsibility increase accountability.
+V watchfulness | p | 35-38 |
+V trustworthiness | p | 42-44 |
+V violence | p | 45 |
+V self-indulgence | p | 45 |
+P watchfulness; work-stewardship; judgment 46-48; leadership 42-46
+H readiness; reckoning
+
+@ 12:49-53 | Division within households
+T jesus-above-family | d | 51-53 | Jesus' coming can divide even close family relationships; allegiance is not a guarantee of domestic peace.
+P family; discipleship-cost
+H divided-response
+
+@ 12:54-59 | Reading the time and settling disputes
+T discern-moral-urgency | p | 54-57 | Skill at weather prediction should be matched by recognizing this time and judging what is right.
+T reconcile-quickly | d | 58-59 | Settle with an adversary before the dispute reaches harsher judgment.
+V prudence | d | 57-59 |
+P anger-conflict; judging 57; judgment 58-59
+H hearing-and-doing

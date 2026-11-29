@@ -1,0 +1,125 @@
+# Matthew 21–23. Coder: Codex.
+
+@ 21:1-11 | A humble king enters Jerusalem | =entry-jerusalem
+T jesus-messiah | d | 4-5,9 | The entry presents Jesus as the promised king and son of David.
+T scripture-fulfilled | d | 4-5 | The donkey entry fulfills the prophecy of Zion's humble king.
+V humility | d | 5 | the quoted prophecy explicitly calls the king humble
+P entry-jerusalem; scripture 4-5; jesus-identity 9-11
+H kingship-redefined; promise-fulfilled 4-5
+
+@ 21:12-17 | The temple, healing and children's praise | =temple-cleansing
+T house-of-prayer | d | 12-13 | Jesus contrasts a house of prayer with the den of robbers it has become.
+T authority-over-illness | n | 14 | Blind and lame people are healed in the temple.
+V irreverence | d | 13 | the den-of-robbers accusation marks the misuse of worship
+P temple-cleansing; children 15-16; healing 14; worship 15-16
+H authority-contested 15-16
+
+@ 21:18-22 | The fig tree and believing prayer
+T faith-moves-mountains | p | 21 | Jesus uses the mountain image to urge undoubting faith.
+T ask-in-faith | d | 22 | Believe when asking in prayer.
+V faith | d | 21-22 |
+P prayer; faith; nature-miracles 19-20
+
+@ 21:23-27 | Authorities evade the question about John | =authority-question
+V dishonesty | n | 25-27 | they calculate the consequences instead of answering what they believe
+V cowardice | n | 26 | fear of the crowd shapes their answer
+P jesus-authority; priests-elders; john-baptist 25-26
+H authority-contested
+
+@ 21:28-32 | The sons who speak and act differently
+T deeds-not-words | p | 28-31 | The son who changes course and works, not the one who only promises, does the father's will.
+T do-gods-will | p | 31-32 | Responsive sinners enter the Kingdom ahead of leaders who refused John's call.
+T repent | d | 32 | Seeing others respond should have led the hearers to repent and believe.
+V repentance | p | 29-32 |
+V hypocrisy | p | 30 | willing words without action
+V hard-heartedness | d | 32 |
+P hearing-doing; repentance 29,32; tax-collectors-sinners 31-32; kingdom 31
+H hearing-and-doing; outsiders-respond 31-32
+
+@ 21:33-46 | The murderous tenants and rejected stone | =wicked-tenants
+T prophet-rejected | p | 34-39 | Tenants' violence against servants and son pictures rejection of God's envoys.
+T rejected-cornerstone | d | 42 | God establishes the rejected stone as the cornerstone.
+T judgment-on-unrepentant | d | 43-44 | The Kingdom is taken from the unfruitful and given to people producing fruit.
+V violence | p | 35-39 |
+V greed | p | 38 | killing the heir to seize the inheritance
+P parable-method; opposition 45-46; kingdom 43; scripture 42; judgment 40-44
+H prophets-rejected; reckoning 40-44
+
+@ 22:1-14 | Refusing the wedding invitation
+T judgment-on-unrepentant | p | 3-14 | Refused invitations and the unprepared guest warn that calling is not secure participation.
+T kingdom-open-to-outsiders | p | 8-10 | Rejected invitations lead the servants to gather people from the roads.
+V worldliness | p | 5 | business and farm displace the invitation
+V violence | p | 6 | invitees murder the servants
+P parable-method; kingdom; judgment 7,11-14
+H outsiders-respond 8-10; reckoning 11-14
+
+@ 22:15-22 | Caesar's coin and God's due | =caesar-tax
+T render-caesar | d | 19-21 | Give Caesar what belongs to Caesar.
+T render-to-god | d | 21 | Separately, give God what belongs to God.
+V hypocrisy | d | 18 | Jesus explicitly identifies the testers' duplicity
+P taxes-state; pharisees-scribes; honesty-speech 15-18
+H authority-contested
+
+@ 22:23-33 | Resurrection and the living God | =resurrection-question
+T resurrection-of-dead | d | 29-32 | God is God of the living; resurrected life does not reproduce earthly marriage.
+P resurrection-dead; marriage-divorce 24-30; scripture 31-32; priests-elders 23
+
+@ 22:34-40 | Love God and love your neighbor | =greatest-commandments
+T love-god | d | 37-38 | Love God with all heart, soul and mind.
+T love-neighbor | d | 39-40 | Love your neighbor as yourself; the Law and Prophets depend on these two loves.
+V devotion | d | 37-38 |
+V love | d | 39 |
+P love; law-moses; worship 37
+H love-as-fulfillment
+
+@ 22:41-46 | David's son and Lord | =davids-lord
+T david-lord | d | 43-45 | Jesus asks how David's Lord can be understood simply as his son.
+P jesus-identity; scripture 43-44
+H hidden-and-revealed
+
+@ 23:1-12 | Practice, burdens and honor
+T deeds-not-words | d | 3 | Hearers are told to practice sound instruction without imitating leaders who say but do not do.
+T no-heavy-burdens | d | 4 | Loading burdens on others without helping is condemned.
+T no-show-piety | d | 5 | Doing religious works to be seen is condemned.
+T no-status-seeking | d | 6-10 | Disciples are siblings under one teacher, not competitors for honorific rank.
+T serve-others | d | 11 | The greatest must serve.
+T humble-yourself | d | 12 | Self-exaltation ends in humiliation; humility in exaltation.
+V hypocrisy | d | 3,5 |
+V pride | d | 6-10 |
+V service | d | 11 |
+P hypocrisy; leadership; humility-greatness 6-12; hearing-doing 3
+H greatness-as-service 8-12; hearing-and-doing 3-5
+
+@ 23:13-22 | Exploitation, obstruction and oath evasions
+T do-not-exploit | d | 13 | Devouring widows' homes under cover of long prayers brings greater condemnation.
+T no-hypocrisy | d | 14-15 | Leaders who obstruct the Kingdom and corrupt converts are denounced as hypocrites.
+T speak-truthfully | d | 16-22 | Oath distinctions do not excuse deceit: altar, temple and heaven implicate what they stand for.
+V injustice | d | 13 |
+V corrupting-others | d | 14-15 |
+V dishonesty | d | 16-22 |
+P hypocrisy; oaths 16-22; justice 13; kingdom 14-15
+H true-and-false-piety
+
+@ 23:23-28 | Weightier obligations and inward cleansing
+T heart-source | p | 25-26 | Clean the inner cup, where extortion and unrighteousness reside.
+T no-hypocrisy | p | 27-28 | Beautiful tombs picture outward righteousness concealing inner corruption.
+T weightier-matters | d | 23-24 | Do not let attention to minute tithing rules displace weightier obligations.
+T practice-justice | d | 23 | Justice is individually named as a duty that must not be neglected.
+T show-mercy | d | 23 | Mercy is individually named as a duty that must not be neglected.
+T do-not-neglect-faith | d | 23 | This source individually names faith among the neglected duties; the faith/faithfulness sense remains open.
+T no-extortion | p | 25-26 | The inner-cup rebuke names extortion as corruption requiring cleansing.
+V justice | d | 23 |
+V mercy | d | 23 |
+V hypocrisy | p | 25-28 |
+V injustice | d | 25 | extortion within
+P justice; hypocrisy; tradition-purity 25-28; law-moses 23
+H inner-over-outer; mercy-over-rule 23-24
+
+@ 23:29-39 | Rejected prophets and lament over Jerusalem
+T prophet-rejected | d | 29-35 | Honoring dead prophets does not excuse participating in the persecution of new messengers.
+T judgment-on-unrepentant | d | 33-36 | Responsibility for righteous blood brings judgment upon the generation addressed.
+T jerusalem-destruction | d | 37-38 | Jerusalem's refusal to be gathered ends in a desolate house.
+V hypocrisy | d | 29-32 |
+V violence | d | 34-35 |
+P persecution; jerusalem-fate 37-39; judgment 33-36
+H prophets-rejected; divided-response 37

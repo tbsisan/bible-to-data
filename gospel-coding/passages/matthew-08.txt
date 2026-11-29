@@ -1,0 +1,60 @@
+# Matthew 24–25. Coder: Codex.
+@ 24:1-35 | Temple destruction, distress and the Son of Man | =olivet-discourse
+T jerusalem-destruction | d | 1-2,15-22 | Jesus predicts the temple's fall and warns those in Judea to flee the coming distress.
+T beware-deceivers | d | 4-5,11,23-26 | Do not follow messianic claimants or let impressive signs deceive you.
+T endure-persecution | d | 9-13 | Endure hatred and persecution without joining betrayal or the loss of love.
+T good-news-for-all | d | 14 | The Kingdom's good news will be proclaimed among all nations.
+T son-of-man-returns | d | 27-31 | The Son of Man's coming is pictured as public, glorious and accompanied by gathering angels.
+T authority-in-teaching | d | 35 | Jesus' words outlast heaven and earth.
+V perseverance | d | 13 |
+V betrayal | d | 10 | followers betray one another under pressure
+P jerusalem-fate 1-2,15-22; second-coming 27-35; persecution 9-13; mission 14
+H suffering-before-glory; readiness 32-35
+
+@ 24:36-44 | An unknown hour
+T stay-ready | p | 36-44 | Neither ordinary routines nor a presumed timetable remove the need for readiness.
+T son-of-man-returns | d | 36,44 | The Father alone knows the hour; the arrival is unexpected.
+V watchfulness | d | 42-44 |
+V complacency | p | 37-39 |
+P second-coming; watchfulness; parable-method 37-43
+H readiness
+
+@ 24:45-51 | The steward who feeds or abuses the household | =faithful-steward
+T faithful-stewardship | p | 45-47 | The faithful steward keeps providing food while the master is away.
+T no-abusing-dependents | p | 48-51 | Delayed accountability does not license abusing fellow servants.
+T judged-by-deeds | p | 46-51 | The master's return exposes what each servant actually did.
+V trustworthiness | p | 45-47 |
+V violence | p | 49 | the abusive steward beats fellow servants
+V self-indulgence | p | 49 |
+P work-stewardship; leadership; judgment 50-51
+H reckoning; readiness
+
+@ 25:1-13 | Prepared and unprepared bridesmaids
+T stay-ready | p | 1-13 | Bring what is needed for a delayed arrival; the closing command is to watch because the hour is unknown.
+V prudence | p | 2-4 | wisdom is shown by preparation
+V folly | p | 2-3,8-12 | lack of preparation leaves the foolish outside
+P watchfulness; second-coming 13; parable-method
+H readiness
+
+@ 25:14-30 | Entrusted money and the returning master
+T faithful-stewardship | p | 14-23,26-27 | Use what is entrusted responsibly rather than burying it in inactivity.
+T reward-for-faithful | p | 21,23 | Faithfulness over a few things brings greater responsibility and shared joy.
+T judged-by-deeds | p | 19-30 | The returning master judges the servants' use of the trust.
+V trustworthiness | p | 16-17,21-23 |
+V negligence | p | 18,26-30 | the master's rebuke explicitly condemns inactivity
+P work-stewardship; parable-method; judgment 19-30; reward 21,23
+H reckoning
+
+@ 25:31-46 | Care for the least and final judgment
+T judged-by-deeds | d | 34-46 | Acts and omissions of care are the stated grounds of the separation.
+T feed-hungry | d | 35,37,40,42,45 | Feeding the hungry is commended; withholding food is condemned in the King's judgment.
+T give-drink | d | 35,37,40,42,45 | Giving drink to the thirsty is commended; withholding it is condemned.
+T welcome-strangers | d | 35,38,40,43,45 | Taking in a stranger is commended; refusing welcome is condemned.
+T clothe-needy | d | 36,38,40,43,45 | Clothing the naked is commended; withholding clothing is condemned.
+T visit-sick | d | 36,39,40,43,45 | Visiting the sick is commended; failing to visit is condemned.
+T visit-prisoners | d | 36,39,40,43,45 | Visiting those in prison is separately commended; failing to visit is condemned.
+V compassion | d | 35-40 |
+V hospitality | d | 35,38,43 |
+V indifference | d | 42-45 |
+P mercy-compassion; giving 35-36; meals-hospitality 35,38; judgment; eternal-life 46
+H reckoning; reciprocity 40,45

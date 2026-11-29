@@ -1,0 +1,121 @@
+# Luke 1–4. Coder: Codex.
+
+@ 1:1-4 | An ordered account from witnesses
+P mission; revelation
+H witness-chain 2-4
+
+@ 1:5-25 | John's birth promised
+T john-forerunner | d | 15-17 | John will turn people back and prepare them for the Lord in Elijah's power.
+T god-keeps-promises | d | 20 | The angel says God's words will be fulfilled at their appointed time.
+V obedience | n | 6 | the parents are explicitly called righteous and blameless
+V unbelief | d | 18-20 | the angel identifies Zacharias' failure to believe
+P john-baptist; angels 11-20; prayer 10,13; holy-spirit 15
+H promise-fulfilled
+
+@ 1:26-38 | Jesus' birth announced
+T jesus-son-of-god | d | 32,35 | The promised child will be called Son of the Most High and Son of God.
+T jesus-messiah | d | 32-33 | He receives David's throne and an unending reign.
+T all-possible-with-god | d | 36-37 | Elizabeth's conception illustrates that nothing God speaks is impossible.
+V obedience | n | 38 | Mary accepts the promised word as God's servant
+P birth-infancy; angels; holy-spirit 35; jesus-identity 32-35
+H promise-fulfilled
+
+@ 1:39-56 | Elizabeth's blessing and Mary's song
+T god-lifts-lowly | d | 48,51-53 | Mary's song contrasts the humbled powerful and rich with the raised lowly and fed hungry.
+T god-merciful | d | 50,54 | God's mercy extends across generations and to Israel.
+T god-keeps-promises | d | 54-55 | The help for Israel remembers the promise to Abraham.
+V faith | d | 45 | Elizabeth calls Mary's belief blessed
+V gratitude | n | 46-49 | Mary names the good done for her and praises God
+P birth-infancy; women; wealth-poverty 51-53; worship 46-55
+H reversal 48-53; promise-fulfilled 54-55
+
+@ 1:57-80 | John named and his calling sung
+T god-keeps-promises | d | 68-75 | Zacharias interprets redemption as remembering covenant and prophetic promises.
+T john-forerunner | d | 76-77 | John will prepare the Lord's ways and give knowledge of forgiveness.
+T god-merciful | d | 77-79 | Tender mercy brings forgiveness and light to people in darkness.
+V reverence | n | 64,68 | restored speech becomes blessing of God
+P john-baptist; holy-spirit 67; sins-forgiven 77; light-darkness 78-79; scripture 70-73
+H promise-fulfilled
+
+@ 2:1-20 | The birth and the shepherds' news
+T jesus-messiah | d | 10-11 | The angel announces a Savior, Christ the Lord, with good news for the people.
+V witness | n | 17-18,20 | reporting what they saw is followed by praise for its confirmation
+V reverence | n | 20 |
+P birth-infancy; angels 9-14; mission 17-18; worship 13-14,20
+H witness-chain 17-20
+
+@ 2:21-40 | Simeon and Anna in the temple
+T good-news-for-all | d | 30-32 | Simeon sees salvation prepared for all peoples, light to nations and glory for Israel.
+T jesus-messiah | d | 26-32 | The child fulfills Simeon's expectation of the Lord's Christ.
+V devotion | n | 25,37-38 | Simeon is called devout and Anna's constant worship is emphasized
+V gratitude | n | 38 |
+P birth-infancy; temple; israel-nations 30-32; women 36-38; holy-spirit 25-27
+H promise-fulfilled 26-32; divided-response 34-35
+
+@ 2:41-52 | Jesus in his Father's house
+T jesus-son-of-god | d | 49 | Jesus explains his temple presence in relation to his Father.
+V family-duty | n | 51-52 | submission to parents is followed by the positive growth and favor summary
+P birth-infancy; jesus-family; temple; law-moses 46-47
+H hidden-and-revealed 49-50
+
+@ 3:1-20 | Repentance expressed in sharing and fair dealing | =john-preaching
+T repent | d | 3,8 | John's baptismal call requires returning to God and confession in a changed life.
+T fruits-of-repentance | d | 8-9 | Produce fruit rather than rely on descent from Abraham.
+T no-presuming-heritage | d | 8 | Ancestry cannot replace repentance.
+T no-false-accusation | d | 14 | Soldiers must not wrongfully accuse people.
+T be-content | d | 14 | Soldiers are told to be content with their wages.
+T jesus-greater | d | 16 | The stronger coming one baptizes with the Spirit and fire.
+T john-forerunner | d | 4-6 | Isaiah's voice preparing the Lord's way is applied to John's ministry.
+T judgment-coming | p | 9,17 | Ax and winnowing images warn of coming separation.
+T no-extortion | d | 3:14 | Soldiers must not extort through violence.
+T no-defraud | d | 3:13 | Tax collectors must not collect more than the appointed amount.
+T clothe-needy | d | 3:11 | Give a spare coat to someone who has none.
+T feed-hungry | d | 3:11 | Likewise share food with someone who has none.
+V generosity | d | 11 |
+V justice | d | 13-14 |
+V contentment | d | 14 |
+V repentance | d | 8 |
+P john-baptist; repentance; giving 10-11; justice 12-14; judgment 7-9,17
+H hearing-and-doing 8-14
+
+@ 3:21-22 | Jesus' baptism | =baptism-of-jesus
+T spirit-on-jesus | d | 21-22 | The Spirit descends during Jesus' prayer and the voice names the beloved Son.
+T jesus-son-of-god | d | 22 | God addresses Jesus as his Son.
+P baptism-of-jesus; holy-spirit; prayer 21; father-son 22
+
+@ 3:23-38 | Jesus' ancestry to Adam
+P genealogy; jesus-identity
+
+@ 4:1-13 | Temptation and Scripture | =temptation
+T resist-temptation | n | 4,8,12 | Jesus answers each temptation with Scripture.
+T not-by-bread-alone | d | 4 | Human life depends on God's word, not bread alone.
+T worship-god-alone | d | 8 | Worship and serve only God.
+T do-not-test-god | d | 12 | Do not put God to the test.
+V obedience | n | 4,8,12 |
+P temptation; satan; scripture 4,8,10-12
+H kingship-redefined 5-8
+
+@ 4:14-30 | Nazareth hears release and rejects the speaker | =nazareth-rejection
+T spirit-mission-release | d | 18-21 | Jesus applies Isaiah's good news to the poor and liberation of the afflicted to his present mission.
+T scripture-fulfilled | d | 21 | He says the reading is fulfilled in their hearing.
+T prophet-rejected | d | 24 | No prophet is accepted in his hometown.
+T good-news-for-all | d | 25-27 | Jesus recalls God's benefits to a foreign widow and a Syrian leper.
+V violence | n | 28-29 | the crowd's wrath becomes an attempt to throw Jesus off a cliff
+P scripture; opposition; gentiles-samaritans 25-27; sabbath 16; mercy-compassion 18
+H outsiders-respond 25-29; prophets-rejected
+
+@ 4:31-37 | Teaching and exorcism in Capernaum
+T authority-in-teaching | n | 32,36 | Jesus' authoritative word amazes the listeners.
+T authority-over-demons | n | 35-36 | The spirit leaves the man at Jesus' rebuke.
+P exorcism; jesus-authority; sabbath 31
+H power-over-what-binds
+
+@ 4:38-41 | Fever and many other healings | =peters-house-healings
+T authority-over-illness | n | 38-40 | A rebuked fever and many other illnesses yield to Jesus.
+T authority-over-demons | n | 41 | Demons depart under rebuke.
+T jesus-son-of-god | d | 41 | The demons name Jesus as God's Son and Christ.
+P healing; exorcism 41; peter 38
+
+@ 4:42-44 | Sent to other cities
+T proclaim-good-news | d | 43 | Jesus says he was sent to announce God's Kingdom to other cities too.
+P mission; ministry-summary; kingdom 43

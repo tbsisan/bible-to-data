@@ -1,0 +1,128 @@
+# John 1–5. Coder: Codex.
+
+@ 1:1-18 | The Word, light and God's children
+T jesus-divine-word | d | 1-2,14 | The Word was with God, was God, and became flesh among people.
+T word-creator | d | 3 | Everything made came into being through the Word.
+T jesus-light | d | 4-9 | Life in the Word is the light shining against darkness.
+T gods-children-by-reception | d | 12-13 | Reception and belief bring divine childship rather than birth through human descent.
+T jesus-reveals-father | d | 18 | The Son declares the God no one has seen.
+P jesus-identity; father-son; light-darkness; glory 14; revelation 18
+H light-vs-darkness; father-son-unity
+
+@ 1:19-28 | John identifies his preparatory role
+T john-forerunner | d | 20-23 | John denies being Christ and identifies his role with Isaiah's wilderness voice.
+T jesus-greater | d | 26-27 | The unknown coming one outranks John.
+V humility | d | 27 | John counts himself unworthy to loosen the sandal
+P john-baptist; baptism; scripture 23
+H witness-chain
+
+@ 1:29-34 | The Lamb and the abiding Spirit
+T lamb-removes-sin | d | 29 | John identifies Jesus as the Lamb taking away the world's sin.
+T spirit-on-jesus | d | 32-33 | The Spirit's remaining identifies the one who baptizes with the Spirit.
+T jesus-son-of-god | d | 34 | John testifies that Jesus is God's Son.
+P john-baptist; jesus-identity; holy-spirit; baptism
+H witness-chain
+
+@ 1:35-42 | Andrew brings Simon
+T jesus-messiah | d | 41 | Andrew announces that he has found the Messiah.
+P calling-disciples; peter; john-baptist 35-37; mission 41-42
+H witness-chain
+
+@ 1:43-51 | Philip, Nathanael and guileless reception
+T follow-jesus | d | 43 | Jesus directly calls Philip to follow.
+T jesus-son-of-god | d | 49 | Nathanael confesses Jesus as Son of God and King of Israel.
+V honesty | d | 47 | Jesus explicitly praises Nathanael as without deceit
+P calling-disciples; jesus-identity; revelation 48-51; scripture 45
+H witness-chain; hidden-and-revealed 48-51
+
+@ 2:1-11 | The Cana sign
+T authority-over-nature | n | 7-11 | Water becomes wine in the sign revealing Jesus' glory and prompting belief.
+V faith | n | 11 | the narrator expressly connects the sign to disciples' belief
+P nature-miracles; glory 11; faith 11; jesus-family 1-5
+H signs-and-response; abundance
+
+@ 2:12-22 | The Father's house and the temple of his body
+T house-of-prayer | d | 16 | Jesus calls the temple his Father's house and rejects its use as a marketplace; John does not quote the house-of-prayer saying here.
+T must-suffer-and-rise | p | 19-22 | The temple destroyed and raised in three days is explicitly explained as Jesus' body.
+T witnesses-to-jesus | n | 22 | Remembered Scripture and Jesus' saying support belief after resurrection.
+P temple-cleansing; scripture 17,22; resurrection-appearances 22; jesus-authority 18
+H authority-contested; suffering-before-glory 19-22
+
+@ 2:23-25 | Signs and knowledge of people
+T god-knows-hearts | d | 24-25 | Jesus does not entrust himself to sign-based believers because he knows what is in people.
+P faith; revelation; glory 23
+H signs-and-response; inner-over-outer
+
+@ 3:1-21 | New birth, divine love and the light
+T born-again | d | 3-8 | Entry to the Kingdom requires birth of water and Spirit, not merely physical rebirth.
+T believe-eternal-life | d | 14-18 | Believing in the lifted-up Son brings life rather than condemnation.
+T god-loves-world | d | 16-17 | God gives and sends the Son for the world's salvation.
+T jesus-light | d | 19-21 | Response to light exposes evil or deeds done in God.
+V unbelief | d | 18-20 |
+P holy-spirit 5-8; eternal-life 14-18; light-darkness 19-21; god-father 16-17
+H light-vs-darkness; hidden-and-revealed
+
+@ 3:22-36 | The friend yields to the bridegroom
+T john-forerunner | d | 27-30 | John rejoices as the bridegroom's friend, insisting Jesus must increase while he decreases.
+T jesus-sent-by-father | d | 31-35 | The heavenly one speaks God's words and receives all things from the Father.
+T believe-eternal-life | d | 36 | Belief in the Son gives life; disobedience leaves wrath abiding.
+V humility | d | 27-30 |
+P john-baptist; baptism; father-son 31-36; eternal-life 36
+H witness-chain; father-son-unity 31-35
+
+@ 4:1-3 | Leaving Judea
+P ministry-summary; baptism
+
+@ 4:4-30 | Living water and worship across boundaries
+T jesus-gives-life | p | 10-14 | Jesus offers living water welling up into eternal life, unlike water that leaves thirst returning.
+T worship-in-spirit | d | 21-24 | The Father seeks worship in spirit and truth rather than exclusive attachment to a sacred location.
+T jesus-messiah | d | 25-26 | Jesus identifies himself with the Messiah expected by the woman.
+V honesty | d | 17-18 | Jesus explicitly calls the woman's answer true
+V inclusiveness | n | 9,27 | narrator and characters mark the unexpected crossing of Samaritan and gender barriers
+P gentiles-samaritans; women; worship 20-24; life-images 10-14; eternal-life 14
+H outsiders-respond; witness-chain 28-30
+
+@ 4:31-38 | The ready harvest
+T do-gods-will | d | 34 | Jesus' food is to accomplish the sender's will.
+T proclaim-good-news | p | 35-38 | Look now at ready fields and share in the labor others began.
+P mission; father-son 34; eternal-life 36
+H witness-chain
+
+@ 4:39-42 | The Samaritans hear for themselves
+T good-news-for-all | d | 42 | The Samaritans confess Jesus as Savior of the world.
+V faith | n | 39-42 | belief develops from the woman's testimony to personal hearing
+P gentiles-samaritans; faith; mission
+H outsiders-respond; witness-chain
+
+@ 4:43-54 | The official trusts Jesus' word
+T prophet-rejected | d | 44 | Jesus' lack of honor in his own country is recalled.
+T authority-over-illness | n | 50-53 | The child recovers at the time of Jesus' spoken assurance.
+T have-faith | n | 50-53 | The official goes on the strength of the word before seeing the outcome.
+V faith | n | 50,53 |
+P healing; faith; signs-demanded 48
+H signs-and-response
+
+@ 5:1-15 | Healing at the pool and a warning
+T authority-over-illness | n | 8-9 | A man ill for thirty-eight years rises at Jesus' word.
+T stop-wrongdoing | d | 14 | Jesus tells this man to sin no more lest something worse happen.
+P healing; sabbath 9-12; sin-temptation 14
+H authority-contested 10-12
+
+@ 5:16-30 | The Son's work, life and judgment
+T jesus-sent-by-father | d | 17-21,30 | The Son acts in accord with the Father's work and will, not independently.
+T honor-son | d | 22-23 | All are to honor the Son as they honor his Father.
+T jesus-judge | d | 22,27 | The Father entrusts judgment to the Son.
+T believe-eternal-life | d | 24 | Hearing and believing passes from death into life.
+T resurrection-of-dead | d | 28-29 | All in tombs will rise, to life or judgment according to their deeds.
+T judged-by-deeds | d | 29 | The resurrection's outcomes distinguish good from evil deeds.
+P father-son; judgment; eternal-life; resurrection-dead 28-29; sabbath 16-18
+H father-son-unity; reckoning 28-29
+
+@ 5:31-47 | Witnesses and the refusal to come
+T witnesses-to-jesus | d | 31-39,45-47 | John, works, the Father and Moses' writings provide testimony to Jesus.
+T believe-in-jesus | d | 38-40,46-47 | Scripture's witness calls for coming to Jesus, not study without response.
+T fear-god-not-men | d | 41-44 | Seeking one another's glory rather than God's obstructs belief.
+V unbelief | d | 38-40,46-47 |
+V pride | d | 44 | receiving honor from one another displaces God's honor
+P scripture; mission 31-39; faith; revelation
+H witness-chain; hearing-and-doing 39-40

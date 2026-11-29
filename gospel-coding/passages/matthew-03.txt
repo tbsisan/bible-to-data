@@ -1,0 +1,137 @@
+# Matthew 8–10. Coder: Codex; direct WEB reading.
+
+@ 8:1-4 | A man with leprosy | =leper-cleansed
+T authority-over-illness | n | 2-3 | Jesus willingly touches and cleanses the man who asks him.
+P healing; law-moses 4; faith 2
+H power-over-what-binds
+
+@ 8:5-13 | The centurion's servant | =centurion-servant
+T outsider-faith | d | 8-10 | Jesus praises the centurion's faith as greater than any found in Israel.
+T kingdom-open-to-outsiders | d | 11-12 | Outsiders will join the patriarchs while presumed heirs may be excluded.
+T authority-over-illness | n | 13 | Jesus heals the servant from a distance.
+V faith | n | 8-10 |
+V humility | n | 8 | the centurion calls himself unworthy to receive Jesus
+P healing; gentiles-samaritans 5-10; kingdom 11-12; faith 8-13
+H outsiders-respond 10-12
+
+@ 8:14-17 | Healing in Peter's house | =peters-house-healings
+T authority-over-illness | n | 14-16 | Jesus heals Peter's mother-in-law and others brought to him.
+T authority-over-demons | n | 16 | Jesus expels spirits with a word.
+T scripture-fulfilled | d | 17 | The narrator connects these healings to Isaiah's suffering servant.
+P healing; exorcism 16; scripture 17; peter 14
+H promise-fulfilled 17
+
+@ 8:18-22 | Following without security | =would-be-followers
+T follow-jesus | d | 19-22 | Following the homeless Son of Man takes priority even over the requested burial duty.
+T jesus-above-family | d | 21-22 | Jesus tells this disciple to follow rather than first return to bury his father.
+P discipleship-cost; calling-disciples
+H cost-and-reward 19-22
+
+@ 8:23-27 | The storm stilled | =storm-stilled
+T authority-over-nature | n | 26-27 | Wind and sea obey Jesus' rebuke.
+T do-not-fear | d | 26 | Jesus challenges the disciples' fear as little faith.
+V fear | n | 25-26 |
+P nature-miracles; faith 25-27; disciples-failings 26
+H faith-vs-fear; power-over-what-binds 26-27
+
+@ 8:28-34 | Deliverance in the Gergesenes | =gerasene-deliverance
+T authority-over-demons | n | 29-32 | The demons recognize Jesus and must ask his permission to depart.
+T jesus-son-of-god | d | 29 | The demons address Jesus as Son of God.
+P exorcism; satan 29-32; crowds 33-34
+H signs-and-response 32-34
+
+@ 9:1-8 | Forgiveness and the paralyzed man | =paralytic-forgiven
+T authority-to-forgive | d | 2-6 | Healing is offered as evidence of the Son of Man's authority to forgive sins.
+T authority-over-illness | n | 6-7 | The man rises and carries his mat.
+V faith | n | 2 | Jesus explicitly notices their faith
+V reverence | n | 8 | the crowd glorifies God
+P healing; sins-forgiven; jesus-authority; pharisees-scribes 3-4
+H authority-contested 3-8
+
+@ 9:9-13 | Matthew and the table of sinners | =levi-called
+T follow-jesus | d | 9 | Matthew rises from the tax office at Jesus' call.
+T welcome-outcasts | n | 10-13 | Jesus defends eating with people criticized as sinners.
+T mercy-over-ritual | d | 13 | Jesus tells critics to learn why God desires mercy rather than sacrifice.
+T came-for-sinners | d | 12-13 | His call is directed to sinners, like a physician's care to the sick.
+V inclusiveness | n | 10-13 |
+V legalism | n | 11-13 | criticism of the meal is answered with mercy over sacrifice
+P calling-disciples 9; tax-collectors-sinners 9-13; meals-hospitality 10-13; mercy-compassion 13
+H mercy-over-rule 11-13
+
+@ 9:14-17 | Fasting, cloth and wineskins | =fasting-new-wine
+T fasting-in-season | p | 14-15 | Fasting will fit the bridegroom's absence, not his present celebration.
+T new-wine | p | 16-17 | Fresh wine and cloth illustrate why the new cannot simply be fitted into old forms.
+P fasting 14-15; parable-method 16-17
+H old-and-new
+
+@ 9:18-26 | A daughter raised and a woman healed | =daughter-and-bleeding-woman
+T have-faith | d | 21-22 | Jesus credits the woman's faith in her restoration.
+T authority-over-illness | n | 20-22 | The woman is healed after touching Jesus' garment.
+T authority-over-death | n | 23-25 | Jesus takes the dead girl by the hand and she rises.
+V faith | n | 18,21-22 |
+P healing 20-22; raising-dead 18,23-26; women 20-22; faith 18,21-22
+H power-over-what-binds
+
+@ 9:27-31 | Two blind men receive sight
+T have-faith | d | 28-29 | Jesus asks whether the men believe he can heal, and responds according to their faith.
+T authority-over-illness | n | 29-30 | Their eyes are opened.
+V faith | n | 28-29 |
+P healing; faith 28-29; jesus-identity 27
+
+@ 9:32-34 | A mute man speaks
+T authority-over-demons | n | 32-33 | Expulsion of the demon restores the man's speech.
+P exorcism; opposition 34; crowds 33
+H signs-and-response 33-34
+
+@ 9:35-38 | Compassion and the need for workers
+T show-compassion | n | 36 | Jesus' explicitly stated compassion responds to harassed and scattered people.
+T workers-needed | d | 37-38 | The harvest needs workers; ask its Lord to send them.
+V compassion | n | 36 | Jesus is moved with compassion
+P ministry-summary 35; mercy-compassion 36; mission 37-38; prayer 38
+H compassion-in-action 35-38
+
+@ 10:1-15 | The Twelve commissioned | =twelve-commissioned
+T delegates-healing | d | 1,8 | Jesus gives these Twelve authority over illness and unclean spirits.
+T proclaim-good-news | d | 5-7 | This mission is specifically to Israel, announcing the Kingdom's nearness.
+T give-without-payment | d | 8 | They should give freely rather than sell what they freely received.
+T travel-light | d | 9-13 | They are to travel without reserves, relying on a household's welcome and food.
+T shake-dust | d | 14 | Leave the dust behind where people reject the message.
+T judgment-on-unrepentant | d | 15 | Refusing the mission brings a warning of judgment worse than Sodom's.
+V generosity | d | 8 |
+P the-twelve 1-4; mission 5-15; healing 1,8; meals-hospitality 10-13; judgment 15
+H cost-and-reward 8-10
+
+@ 10:16-25 | Vulnerable witnesses under persecution
+T be-shrewd | p | 16 | Be discerning as serpents and harmless as doves amid hostile people.
+T endure-persecution | d | 17-18,21-25 | Expect opposition, even from family, and endure; flight to another town is permitted.
+T spirit-gives-words | d | 19-20 | The Father's Spirit will supply testimony when they are delivered up.
+T be-innocent | d | 16 | Alongside serpent-like wisdom, Jesus separately requires dove-like harmlessness.
+V prudence | d | 16-17 |
+V perseverance | d | 22 |
+P persecution; mission 18; holy-spirit 19-20; family 21
+H cost-and-reward 21-25
+
+@ 10:26-33 | Courage to acknowledge Jesus
+T fear-god-not-men | d | 26-28 | Proclaim openly and fear God's judgment rather than human killers.
+T god-father-cares | p | 29-31 | The Father's care extends to sparrows and the hairs of their heads.
+T acknowledge-jesus | d | 32-33 | Public acknowledgment or denial of Jesus will be answered before the Father.
+V witness | d | 27,32 |
+V faith | d | 29-31 |
+P persecution 26-28; mission 27,32-33; god-father 28-33
+H hidden-and-revealed 26-27; faith-vs-fear 28-31
+
+@ 10:34-39 | Divided households and costly allegiance
+T jesus-above-family | d | 34-37 | Allegiance to Jesus may divide households and must outrank family attachment.
+T deny-self-cross | d | 38-39 | Take the cross; life lost for Jesus is found rather than finally lost.
+V devotion | d | 37 |
+V self-denial | d | 38-39 |
+P discipleship-cost; family 34-37
+H divided-response 34-36; life-through-death 38-39
+
+@ 10:40-42 | Welcoming messengers and small acts of care
+T receive-messengers | d | 40-41 | Receiving Jesus' emissaries receives Jesus and the one who sent him.
+T reward-for-faithful | d | 41-42 | Even a cup of water given as welcome to a disciple has its reward.
+T give-drink | d | 42 | A cup of cold water given to a little disciple is explicitly commended and promised reward.
+V hospitality | d | 40-42 |
+P mission; meals-hospitality; reward 41-42
+H reciprocity 40-42

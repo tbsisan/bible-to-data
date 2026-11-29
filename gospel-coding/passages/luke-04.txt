@@ -1,0 +1,114 @@
+# Luke 13–16. Coder: Codex.
+
+@ 13:1-9 | Victims, repentance and another growing season
+T suffering-not-guilt | d | 2-5 | Neither massacre nor a falling tower proves the victims worse sinners than their neighbors.
+T repent | d | 3,5 | Jesus turns the question back into a call for every hearer's repentance.
+T opportunity-to-repent | p | 6-9 | The gardener's extra year gives a fruitless tree an opportunity, not an indefinite exemption.
+P repentance; judgment; parable-method 6-9
+H hearing-and-doing; reckoning 6-9
+
+@ 13:10-17 | A woman freed on the Sabbath
+T mercy-over-ritual | d | 15-16 | If an animal may be untied for water, a bound daughter of Abraham should be freed on the Sabbath.
+T authority-over-illness | n | 12-13 | The woman is straightened after eighteen years.
+V legalism | n | 14-17 | the objection is answered and the adversaries put to shame
+V hypocrisy | d | 15 |
+P sabbath; healing; women; mercy-compassion 15-16
+H mercy-over-rule; power-over-what-binds
+
+@ 13:18-21 | Mustard and yeast
+T kingdom-grows | p | 18-21 | A tiny seed and hidden yeast picture the Kingdom's expansive effect.
+P kingdom; parable-method
+H small-beginnings
+
+@ 13:22-30 | The narrow door and outsiders at the table
+T narrow-gate | p | 24-27 | Strive to enter; a past association with the master does not guarantee access after the door closes.
+T kingdom-open-to-outsiders | d | 28-29 | People from every direction join the patriarchs while presumed participants may be excluded.
+T kingdom-reversal | d | 30 | First and last exchange places.
+P kingdom; eternal-life 23-24; judgment 25-28
+H outsiders-respond; reversal
+
+@ 13:31-35 | Jerusalem refuses gathering
+T prophet-rejected | d | 33-34 | Jerusalem's killing of prophets stands behind Jesus' lament and coming death.
+T jerusalem-destruction | d | 35 | The refusing city's house is left desolate.
+P jerusalem-fate; opposition; herod-rome 31-32
+H prophets-rejected
+
+@ 14:1-6 | Healing at a Sabbath meal
+T mercy-over-ritual | d | 3-5 | Immediate rescue of a son or ox exposes the inconsistency of refusing a person's healing.
+T authority-over-illness | n | 4 | Jesus heals and releases the man.
+P healing; sabbath; meals-hospitality
+H mercy-over-rule
+
+@ 14:7-14 | Low places and guests who cannot repay
+T humble-yourself | p | 7-11 | Take the low place rather than claiming honor for yourself.
+T no-status-seeking | d | 8-10 | Do not choose the best seat at a feast.
+T host-those-who-cannot-repay | d | 12-14 | Invite poor and disabled people rather than only those able to return the favor.
+V humility | d | 10-11 |
+V hospitality | d | 12-14 |
+V generosity | d | 13-14 |
+P meals-hospitality; humility-greatness 7-11; wealth-poverty 12-14; reward 14
+H reversal 11; reciprocity 12-14
+
+@ 14:15-24 | A banquet filled from the streets
+T kingdom-open-to-outsiders | p | 21-23 | The excluded and people on the roads replace those refusing the invitation.
+T judgment-on-unrepentant | p | 18-24 | Property and domestic excuses exclude the original invitees from the feast.
+V worldliness | p | 18-20 | competing possessions and commitments displace the invitation
+P kingdom; parable-method; meals-hospitality; wealth-poverty 18-21
+H outsiders-respond
+
+@ 14:25-35 | Count the cost of discipleship
+T jesus-above-family | d | 26 | Jesus requires allegiance above kin and even one's own life.
+T deny-self-cross | d | 27 | A disciple must carry the cross and follow.
+T count-cost | p | 28-32 | Builder and king illustrate considering the demands before committing.
+T renounce-possessions | d | 33 | Jesus tells these would-be disciples they must relinquish all they have.
+V prudence | p | 28-32 |
+V self-denial | d | 26-27,33 |
+P discipleship-cost; family 26; wealth-poverty 33; parable-method 28-32
+H cost-and-reward
+
+@ 15:1-10 | Lost sheep and a lost coin
+T welcome-outcasts | n | 1-3 | Jesus answers criticism of his welcome of sinners with stories of joyous recovery.
+T god-seeks-lost | p | 4-10 | The search for sheep and coin pictures heaven's joy over a repenting sinner.
+V inclusiveness | n | 1-3 |
+P repentance; tax-collectors-sinners 1-2; parable-method
+H lost-and-found
+
+@ 15:11-32 | A returning son and a resentful brother
+T god-seeks-lost | p | 20-24,31-32 | The father welcomes the returning lost son and invites celebration.
+T repent | p | 17-21 | The younger son admits sin, abandons his ruinous course and returns.
+T restore-relationship | p | 20-24 | The father restores the returning son rather than reducing him to a hired servant.
+V repentance | p | 17-21 |
+V mercy | p | 20-24 |
+V self-indulgence | p | 13-16 | wasteful living ends in destitution
+V envy | p | 28-32 | the brother resents the restored son's celebration
+P repentance; forgiveness; family; parable-method
+H lost-and-found; grace-and-resentment
+
+@ 16:1-13 | A shrewd manager and trustworthy money use
+T be-shrewd | p | 3-8 | The manager is commended for foresight, not presented as permission for fraud.
+T faithful-stewardship | d | 10-12 | Reliability with little and with ordinary money matters for greater trusts.
+T cannot-serve-money | d | 13 | Service to God cannot coexist with wealth as rival master.
+T wealth-for-others | d | 9 | Use money to form relationships and lasting welcome; trustworthiness in its use is coded separately.
+V prudence | p | 8 | the explicitly commended aspect is shrewd preparation
+V dishonesty | p | 8,10 | dishonesty is named, not endorsed by the commendation of foresight
+V trustworthiness | d | 10-12 |
+P work-stewardship; wealth-poverty; parable-method
+H wealth-vs-kingdom; reckoning 1-2
+
+@ 16:14-18 | Human approval, God's knowledge and marriage
+T god-knows-hearts | d | 15 | Social self-justification cannot hide the heart from God.
+T law-endures | d | 16-17 | Kingdom proclamation does not make the Law's smallest stroke fall away.
+T no-divorce | d | 18 | Luke gives a divorce-remarriage warning without stating Matthew's exception.
+V greed | n | 14 | the narrator calls the scoffers lovers of money
+V fidelity | d | 18 |
+P wealth-poverty 14-15; law-moses 16-17; marriage-divorce 18
+H inner-over-outer 15; old-and-new 16-17
+
+@ 16:19-31 | The rich man and Lazarus
+T afterlife-reversal | p | 22-26 | The destitute beggar is comforted while the luxurious rich man suffers across an impassable gulf.
+T give-to-poor | p | 19-25 | The gate-side beggar and reversal expose the neglect of need amid abundance.
+T hear-and-keep-word | p | 29-31 | Hear Moses and the prophets rather than demand a risen messenger as a substitute.
+V indifference | p | 19-25 | hunger at the gate is contrasted with luxury and its outcome
+V self-indulgence | p | 19 |
+P wealth-poverty; afterlife; parable-method; scripture 29-31
+H reversal; wealth-vs-kingdom

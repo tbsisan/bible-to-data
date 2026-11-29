@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-26",
+  "basis": "Reader review; navigation-only checkpoint before evidence changes. No realm transfers in this release.",
+  "edits": [
+    {
+      "reference": "Matthew 1:18–25",
+      "remove": "T show-mercy | n | 19 | Joseph, called righteous, chooses to spare Mary public disgrace.",
+      "add": "T spare-others | n | 19 | Joseph, called righteous, chooses to spare Mary public disgrace.",
+      "reason": "Joseph spares Mary public disgrace; the text does not establish guilt."
+    },
+    {
+      "reference": "Matthew 18:21–35",
+      "remove": "T show-mercy | p | 27,32-33 | The pardoned debtor should extend the same mercy to a fellow servant.",
+      "add": "T spare-others | p | 27,32-33 | The pardoned debtor should extend the same mercy to a fellow servant.",
+      "reason": "The parable explicitly concerns releasing a debt."
+    },
+    {
+      "reference": "John 7:53–8:11",
+      "remove": "T show-mercy | n | 8:10-11 | Jesus declines condemnation while directing the woman to leave sin.",
+      "add": "T spare-others | n | 8:10-11 | Jesus declines condemnation while directing the woman to leave sin.",
+      "reason": "Jesus declines to condemn."
+    },
+    {
+      "reference": "Luke 15:11–32",
+      "remove": "T show-mercy | p | 20-24 | The father restores the returning son rather than reducing him to a hired servant.",
+      "add": "T restore-relationship | p | 20-24 | The father restores the returning son rather than reducing him to a hired servant.",
+      "reason": "The father embraces his returning son and restores his place in the household."
+    },
+    {
+      "reference": "John 11:28–45",
+      "remove": "T show-compassion | n | 33-36 | Jesus' tears and distress are expressly recognized as affection amid the mourners' grief.",
+      "add": null,
+      "reason": "Tears and affection are named; the cited lines do not teach practical relief."
+    },
+    {
+      "reference": "Mark 14:3–9",
+      "remove": "T give-to-poor | d | 7 | Jesus affirms that opportunities to do good to the poor remain, not permission to neglect them.",
+      "add": null,
+      "reason": "The opportunity to do good is affirmed while defending the anointing, not prescribed here."
+    },
+    {
+      "reference": "Luke 6:20–26",
+      "remove": "T riches-endanger | d | 24-25 | Wealth and present fullness receive woe, not congratulation.",
+      "add": null,
+      "reason": "The woe reverses present consolation; it is not a saying about entering the kingdom. god-lifts-lowly remains."
+    },
+    {
+      "reference": "Luke 6:27–38",
+      "remove": null,
+      "add": "T give-generously | d | 38 | Give, with the measure returned linked to the measure used; no recipient is specified.",
+      "reason": "An explicit imperative distinct from giving to a person who asks in verse 30."
+    },
+    {
+      "reference": "Luke 21:34–38",
+      "remove": null,
+      "add": "T avoid-drunkenness | d | 34 | Guard against carousing and drunkenness weighing down the heart as the day approaches.",
+      "reason": "A named caution alongside vigilance."
+    },
+    {
+      "reference": "Luke 12:35–48",
+      "remove": null,
+      "add": "T avoid-drunkenness | p | 45-46 | The unfaithful steward uses the delay to get drunk as well as to beat the servants.",
+      "reason": "The condemned example explicitly depicts getting drunk. Matthew 24:49 names drinking with drunkards, not the steward getting drunk."
+    }
+  ],
+  "evidence_contexts": {
+    "feed-hungry": {
+      "General teaching": [
+        "Luke 3:1–20",
+        "Matthew 25:31–46"
+      ],
+      "Instruction to the disciples in this event": [
+        "Matthew 14:13–21",
+        "Mark 6:30–44",
+        "Luke 9:10–17"
+      ],
+      "Narrated example": [
+        "Matthew 15:29–39",
+        "Mark 8:1–9"
+      ]
+    },
+    "no-murder": {
+      "Rebuke in a specific dispute": [
+        "John 8:31–47"
+      ]
+    },
+    "speak-truthfully": {
+      "Contrast in a specific dispute": [
+        "John 8:31–47"
+      ]
+    }
+  }
+}

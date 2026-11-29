@@ -1,0 +1,140 @@
+# Mark 5–8. Coder: Codex.
+
+@ 5:1-20 | Legion and the restored witness | =gerasene-deliverance
+T authority-over-demons | n | 8-15 | The spirits depart at Jesus' permission and the man is restored.
+T jesus-son-of-god | d | 7 | The unclean spirit addresses Jesus as Son of the Most High.
+T testify | d | 19-20 | Jesus sends the restored man to tell his own people about the Lord's mercy.
+V witness | n | 19-20 | his proclamation fulfills Jesus' instruction
+P exorcism; mission 19-20; gentiles-samaritans 20
+H power-over-what-binds; witness-chain 19-20
+
+@ 5:21-43 | Jairus' daughter and the bleeding woman | =daughter-and-bleeding-woman
+T have-faith | d | 34 | Jesus credits the woman's faith in her healing.
+T do-not-fear | d | 36 | Jairus is told not to fear but to believe after news of death.
+T authority-over-illness | n | 28-34 | The woman's longstanding condition is healed.
+T authority-over-death | n | 39-42 | Jesus takes the girl's hand and she rises.
+V faith | n | 28,34 |
+P healing 25-34; raising-dead 35-43; faith 34,36; women 25-34
+H faith-vs-fear; power-over-what-binds
+
+@ 6:1-6 | Unbelief in Nazareth | =nazareth-rejection
+T prophet-rejected | d | 4 | A prophet is dishonored especially at home.
+V unbelief | n | 5-6 | Jesus marvels at the unbelief
+P opposition; jesus-family 3; faith 5-6
+H prophets-rejected
+
+@ 6:7-13 | The Twelve sent in pairs | =twelve-commissioned
+T delegates-healing | d | 7 | Jesus authorizes the Twelve against unclean spirits.
+T travel-light | d | 8-10 | Travel without food or money, with a staff and sandals permitted, relying on hospitality.
+T shake-dust | d | 11 | Leave a testimony against those refusing to receive or hear them.
+T repent | n | 12 | Their commissioned preaching calls people to repentance.
+T judgment-on-unrepentant | d | 11 | This edition includes a Sodom comparison for the rejecting town.
+P the-twelve; mission; meals-hospitality 10-11; repentance 12; healing 13
+H cost-and-reward 8-11
+
+@ 6:14-29 | John dies at Herod's banquet | =john-executed
+T prophet-rejected | n | 17-20,26-28 | The righteous John is imprisoned and killed after opposing an unlawful marriage.
+V courage | n | 18-20 | rebuke alongside the narrator's recognition of John's righteousness
+V cowardice | n | 26 | Herod's regret gives way to concern for guests and oath
+V violence | n | 24-28 |
+P john-baptist; herod-rome; oaths 23,26; marriage-divorce 17-18
+H innocent-condemned; prophets-rejected
+
+@ 6:30-44 | Rest, compassion and feeding | =feeding-five-thousand
+T allow-needed-rest | d | 31 | Jesus invites returning workers to rest because they have lacked time even to eat.
+T show-compassion | n | 34,37 | Named compassion leads to teaching and a direction to feed the crowd.
+T authority-over-nature | n | 38-44 | The loaves and fish feed the five thousand with leftovers.
+T feed-hungry | d | 35-37 | Jesus tells the disciples to give the crowd something to eat rather than dismiss it to find food.
+V compassion | n | 34 |
+P feeding-miracles; mercy-compassion 34; ministry-summary 30-32
+H compassion-in-action; abundance 38-44
+
+@ 6:45-52 | On the water, with uncomprehending disciples | =walking-water
+T authority-over-nature | n | 48-51 | Jesus walks to the boat and the wind ceases.
+T do-not-fear | d | 50 | His reassurance tells the terrified disciples not to fear.
+V fear | n | 49-50 |
+V dullness | n | 52 | the narrator connects their astonishment to failure to understand the loaves
+P nature-miracles; prayer 46; disciples-failings 52; faith 49-50
+H faith-vs-fear; slow-disciples 52
+
+@ 6:53-56 | Healings at Gennesaret | =gennesaret-healings
+T authority-over-illness | n | 55-56 | People brought on mats and those touching the garment are healed.
+P healing; ministry-summary
+
+@ 7:1-23 | Tradition, Corban and the heart | =tradition-and-defilement
+T commands-over-tradition | d | 6-13 | Human rules must not cancel God's command or justify neglecting parents.
+T honor-parents | d | 10-12 | A Corban declaration cannot excuse withholding a parent's support.
+T no-hypocrisy | d | 6-8 | Honoring God with lips while the heart is distant is empty worship.
+T heart-source | d | 14-23 | Moral defilement comes from evil acts and desires within, not food entering from outside.
+T reject-evil-intentions | d | 21 | Evil thoughts are individually named among the defiling evils.
+T no-adultery | d | 21 | Adulteries are individually named among the defiling evils.
+T no-sexual-immorality | d | 21 | Sexual sins are named separately from adulteries and lustful desires.
+T no-murder | d | 21 | Murders are individually named among the defiling evils.
+T no-theft | d | 21 | Thefts are individually named among the defiling evils.
+T no-greed | d | 22 | Covetings are individually named among the defiling evils.
+T stop-wrongdoing | d | 22 | Wickedness itself is named in the condemned list.
+T no-deceit | d | 22 | Deceit is individually named among the defiling evils.
+T no-lust | d | 22 | Lustful desires are individually named among the defiling evils.
+T no-envy | d | 22 | The condemned evil-eye expression is kept visible as a warning against begrudging others.
+T no-blasphemy | d | 22 | Blasphemy is individually named among the defiling evils.
+T humble-yourself | d | 22 | Pride is explicitly condemned rather than treated as a virtue.
+T avoid-folly | d | 22 | Foolishness is individually named among the defiling evils.
+V hypocrisy | d | 6-8 |
+V family-duty | d | 10-12 |
+V greed | d | 22 |
+V dishonesty | d | 22 |
+V pride | d | 22 |
+V folly | d | 22 |
+V violence | d | 21 | murder among explicitly condemned evils
+V lust | d | 22 | lustful desires are specifically named
+V adultery | d | 21 | adultery is specifically named
+V sexual-immorality | d | 21 | sexual sins are separately named
+P tradition-purity; family 10-13; law-moses 8-13; honesty-speech 22; sin-temptation 21-23
+H tradition-vs-command; inner-over-outer
+
+@ 7:24-30 | The Syrophoenician woman's reply | =syrophoenician-woman
+T authority-over-demons | n | 29-30 | Jesus' reply announces the daughter's deliverance, confirmed at home.
+P gentiles-samaritans; women; exorcism
+H outsiders-respond 26-30; persistence-rewarded 27-30
+
+@ 7:31-37 | A deaf man hears and speaks
+T authority-over-illness | n | 34-37 | The healing's witnesses acclaim Jesus' good work for deaf and mute people.
+P healing; gentiles-samaritans 31
+H power-over-what-binds
+
+@ 8:1-9 | Compassion feeds four thousand | =feeding-four-thousand
+T show-compassion | d | 2-3 | Jesus names compassion for hunger and the risk of fainting on the journey.
+T authority-over-nature | n | 5-9 | Food is shared until all eat, with seven baskets left.
+T feed-hungry | n | 2-3,6-8 | Jesus' explicitly stated compassion for people without food leads to serving a meal rather than sending them away faint.
+V compassion | n | 2-3 |
+P feeding-miracles; mercy-compassion 2-3
+H compassion-in-action; abundance
+
+@ 8:10-13 | A refused demand for a sign
+T do-not-test-god | d | 11-12 | Jesus rejects the testing demand for a heavenly sign; Mark gives no Jonah exception here.
+V sign-seeking | n | 11-12 |
+P signs-demanded; pharisees-scribes
+H signs-and-response
+
+@ 8:14-21 | Yeast, loaves and failure to understand | =yeast-warning
+T beware-corrupt-teaching | p | 15 | Jesus warns against the yeast of the Pharisees and Herod.
+V dullness | d | 17-21 | the rebuke concerns failed perception and remembrance
+P disciples-failings; pharisees-scribes 15; herod-rome 15
+H slow-disciples
+
+@ 8:22-26 | Sight restored in stages
+T authority-over-illness | n | 23-25 | Jesus' second touch brings the man's sight into focus.
+P healing
+
+@ 8:27-30 | Peter confesses the Christ | =peters-confession
+T jesus-messiah | d | 29 | Peter calls Jesus the Christ.
+P jesus-identity; peter
+
+@ 8:31-38 | Suffering, the cross and acknowledgment | =first-passion-cross
+T must-suffer-and-rise | d | 31 | Rejection, death and resurrection are announced as necessary.
+T deny-self-cross | d | 34-37 | Followers must deny self; losing life for Jesus and the good news saves it.
+T acknowledge-jesus | d | 38 | Shame toward Jesus and his words will be answered by the Son of Man.
+V self-denial | d | 34-35 |
+V dullness | n | 32-33 | Peter rejects the suffering announcement and is rebuked
+P passion-predictions 31-33; discipleship-cost 34-38
+H suffering-before-glory; life-through-death 34-37

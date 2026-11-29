@@ -1,0 +1,121 @@
+# Matthew 14–17. Coder: Codex.
+
+@ 14:1-12 | Herod's oath and John's death | =john-executed
+T prophet-rejected | n | 3-10 | John's rebuke of an unlawful marriage leads to imprisonment and execution.
+V courage | n | 4 | John confronts the ruler's unlawful marriage
+V cowardice | n | 9 | Herod's guests and oath override his own grief
+V violence | n | 8-11 | a demanded execution destroys the imprisoned prophet
+P john-baptist; herod-rome; oaths 7,9; marriage-divorce 3-4
+H prophets-rejected; innocent-condemned 9-10
+
+@ 14:13-21 | Feeding five thousand | =feeding-five-thousand
+T show-compassion | n | 14-16 | Explicit compassion leads Jesus to heal and tell disciples to feed the crowd.
+T authority-over-nature | n | 19-21 | Five loaves and two fish feed the multitude with leftovers.
+T feed-hungry | d | 15-16 | Rather than dismiss the crowd to find food, Jesus tells the disciples to give them something to eat.
+V compassion | n | 14 | the narrator names Jesus' motive
+P feeding-miracles; healing 14; mercy-compassion 14-16; crowds
+H compassion-in-action; abundance 17-21
+
+@ 14:22-33 | Jesus and Peter on the water | =walking-water
+T do-not-fear | d | 27 | Jesus reassures the frightened disciples with his presence.
+T have-faith | d | 30-31 | Peter's sinking prompts Jesus' question about doubt and little faith.
+T authority-over-nature | n | 25,29,32 | Jesus walks on water and the wind ceases when he enters the boat.
+T jesus-son-of-god | d | 33 | The disciples worship and confess Jesus as God's Son.
+V fear | n | 26,30 |
+V unbelief | n | 31 | Peter's doubt is explicitly reproved
+V reverence | n | 33 |
+P nature-miracles; faith 27-31; peter 28-31; jesus-identity 33; prayer 23
+H faith-vs-fear
+
+@ 14:34-36 | Healings at Gennesaret | =gennesaret-healings
+T authority-over-illness | n | 35-36 | Those brought to Jesus are restored, including those touching his garment.
+P healing; crowds
+
+@ 15:1-20 | Tradition, parents and defilement | =tradition-and-defilement
+T commands-over-tradition | d | 3-9 | A dedication rule must not nullify the duty to support parents.
+T honor-parents | d | 4-6 | Parents must not be deprived of help by invoking a religious gift.
+T no-hypocrisy | d | 7-9 | Lip-service can conceal a heart far from God.
+T heart-source | d | 11,17-20 | Harmful speech and deeds arise from the heart, not unwashed hands.
+T reject-evil-intentions | d | 19 | Evil thoughts are explicitly named among the things that defile a person.
+T no-murder | d | 19 | Murders are individually named among the defiling evils.
+T no-adultery | d | 19 | Adulteries are individually named among the defiling evils.
+T no-sexual-immorality | d | 19 | Sexual sins are separately named, without specifying all the acts intended.
+T no-theft | d | 19 | Thefts are individually named among the defiling evils.
+T no-false-accusation | d | 19 | False testimony is individually named among the defiling evils.
+T no-blasphemy | d | 19 | The source's blasphemies are individually named among the defiling evils.
+V hypocrisy | d | 7-9 |
+V family-duty | d | 4-6 |
+V dishonesty | d | 19 | false testimony among the evils from within
+V adultery | d | 19 | adultery is specifically condemned
+V sexual-immorality | d | 19 | sexual sins are separately named
+P tradition-purity; family 4-6; honesty-speech 18-20; law-moses 3-6; hypocrisy 7-9
+H tradition-vs-command 3-9; inner-over-outer 11-20
+
+@ 15:21-28 | The Canaanite woman's faith | =syrophoenician-woman
+T outsider-faith | d | 27-28 | Jesus explicitly praises a Canaanite woman's great faith.
+T authority-over-demons | n | 22,28 | Her afflicted daughter is healed at Jesus' word.
+V faith | n | 25-28 | persistence culminates in Jesus' praise
+P gentiles-samaritans; faith; exorcism 22,28; women
+H outsiders-respond; persistence-rewarded
+
+@ 15:29-39 | Healings and feeding four thousand | =feeding-four-thousand
+T authority-over-illness | n | 30-31 | The crowd sees disability and illness healed and glorifies God.
+T show-compassion | d | 32 | Jesus names compassion as his reason not to send the hungry away.
+T authority-over-nature | n | 34-38 | The available food feeds the multitude with seven baskets remaining.
+T feed-hungry | n | 32,36-37 | Explicit compassion for a crowd with nothing to eat leads to feeding rather than sending it away faint.
+V compassion | n | 32 |
+V reverence | n | 31 | the crowd glorifies God
+P healing 29-31; feeding-miracles 32-39; mercy-compassion 32
+H compassion-in-action 32-38; abundance 34-38
+
+@ 16:1-4 | Testing Jesus for a sign
+T do-not-test-god | d | 1-4 | Jesus refuses those testing him with a demand for a heavenly sign.
+V sign-seeking | n | 1-4 |
+P signs-demanded; pharisees-scribes 1; priests-elders 1
+H signs-and-response
+
+@ 16:5-12 | The yeast of corrupt teaching | =yeast-warning
+T beware-corrupt-teaching | p | 6,11-12 | Beware the Pharisees' and Sadducees' teaching, not literal bread yeast.
+V dullness | n | 7-12 | disciples mistake a teaching warning for a shortage of food
+P disciples-failings; pharisees-scribes; faith 8
+H slow-disciples
+
+@ 16:13-20 | Peter's confession and entrusted authority | =peters-confession
+T jesus-messiah | d | 16-17 | Peter's confession of the Christ is affirmed as revelation from the Father.
+T jesus-son-of-god | d | 16 | Peter names Jesus Son of the living God.
+T binding-loosing | d | 18-19 | Jesus promises Peter keys and binding/loosing authority in relation to his assembly.
+P jesus-identity; peter; community 18-19; revelation 17
+H hidden-and-revealed 17
+
+@ 16:21-28 | Suffering, the cross and recompense | =first-passion-cross
+T must-suffer-and-rise | d | 21 | Jesus says he must suffer, be killed and rise on the third day.
+T deny-self-cross | d | 24-26 | Following Jesus involves denying self; gaining the world cannot compensate for lost life.
+T judged-by-deeds | d | 27 | The Son of Man will repay each person according to deeds.
+V dullness | n | 22-23 | Peter rejects the announced suffering and is rebuked
+V self-denial | d | 24-26 |
+P passion-predictions; discipleship-cost 24-26; peter 22-23; judgment 27
+H suffering-before-glory 21-27; life-through-death 24-26
+
+@ 17:1-13 | Transfiguration and Elijah | =transfiguration
+T jesus-son-of-god | d | 5 | The heavenly voice calls Jesus the beloved Son and commands listening to him.
+T john-forerunner | d | 11-13 | Jesus identifies the already-rejected Elijah with John the Baptist.
+T must-suffer-and-rise | d | 9,12 | Resurrection and suffering frame the vision and its explanation.
+P transfiguration; father-son 5; john-baptist 11-13; passion-predictions 9,12
+H suffering-before-glory; prophets-rejected 12-13
+
+@ 17:14-21 | The disciples' inability and a boy's deliverance | =boy-delivered
+T authority-over-demons | n | 18 | Jesus' rebuke delivers and heals the boy.
+T faith-moves-mountains | p | 19-20 | Jesus answers the disciples' failure with the mustard-seed image of faith.
+T prayer-for-deliverance | d | 21 | This edition includes prayer and fasting as necessary for this kind of deliverance, not a general cure rule.
+V unbelief | d | 17,20 |
+P exorcism; disciples-failings 16,19-20; faith 17,20; prayer 21
+H slow-disciples; power-over-what-binds 18
+
+@ 17:22-23 | Another prediction of death and resurrection | =second-passion-prediction
+T must-suffer-and-rise | d | 22-23 | Betrayal into human hands, death and third-day resurrection are announced together.
+P passion-predictions
+H suffering-before-glory
+
+@ 17:24-27 | Paying the temple tax without insisting on exemption
+T waive-rights-for-peace | d | 25-27 | Though children are exempt in Jesus' analogy, he arranges payment to avoid causing offense.
+P taxes-state; peter; temple 24

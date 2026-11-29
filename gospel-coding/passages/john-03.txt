@@ -1,0 +1,135 @@
+# John 11–15. Coder: Codex.
+
+@ 11:1-16 | Lazarus' death and the journey into danger
+T witnesses-to-jesus | d | 4,14-15 | Jesus interprets the sickness and coming sign as occasion for God's glory and disciples' belief.
+V dullness | n | 12-14 | disciples misunderstand sleep as recovery rather than death
+P raising-dead; disciples-failings 12-14; glory 4; opposition 8
+H signs-and-response; suffering-before-glory
+
+@ 11:17-27 | Resurrection and life
+T jesus-gives-life | d | 25-26 | Jesus declares himself resurrection and life, promising life despite death to believers.
+T believe-eternal-life | d | 25-26 | Living belief is connected with life death cannot finally end.
+T jesus-messiah | d | 27 | Martha confesses the Christ who comes into the world.
+T jesus-son-of-god | d | 27 | Her confession names Jesus as God's Son.
+V faith | n | 22,27 |
+P eternal-life; resurrection-dead; jesus-identity; women 20-27
+H life-through-death
+
+@ 11:28-45 | Tears and Lazarus' restoration
+T authority-over-death | n | 43-44 | Lazarus emerges from his tomb at Jesus' call.
+V compassion | n | 33-36 |
+V faith | n | 45 | many witnesses believe in response
+P raising-dead; mercy-compassion 33-36; glory 40; faith 40,45
+H power-over-what-binds; signs-and-response
+
+@ 11:46-57 | Political calculation and a gathering death
+T death-gathers-people | d | 50-52 | The narrator interprets the proposed death for the nation as gathering scattered children of God.
+V injustice | n | 47-53 | fear for national position motivates the decision to kill the sign-giver
+P opposition; priests-elders; passion-predictions 50-52; festivals 55
+H innocent-condemned; life-through-death 50-52
+
+@ 12:1-11 | Mary's anointing and Judas' false concern | =bethany-anointing
+T costly-devotion | d | 7-8 | Jesus defends Mary's anointing in relation to his burial.
+T no-theft | n | 6 | The narrator exposes Judas' professed concern for the poor as covering his theft from the money box.
+V devotion | n | 3,7 |
+V hypocrisy | n | 4-6 | concern for the poor is explicitly described as a pretense
+V greed | n | 6 | the narrator names Judas' theft from the common purse
+P anointing; women 3; judas 4-6; giving 5-6; opposition 10-11
+H true-and-false-piety 4-6
+
+@ 12:12-19 | Entry and belated understanding | =entry-jerusalem
+T jesus-messiah | d | 13-15 | Acclamation and the quoted prophecy name the arriving King of Israel.
+T scripture-fulfilled | d | 14-16 | Disciples later recognize the entry's scriptural pattern.
+V dullness | n | 16 | the narrator notes the initial lack of understanding
+P entry-jerusalem; scripture 14-16; jesus-identity 13-15
+H kingship-redefined; witness-chain 17-18
+
+@ 12:20-36 | The dying grain and the lifted-up Son
+T life-given-for-others | p | 24,32-33 | A grain's fruitful death interprets Jesus' coming crucifixion and drawing of people.
+T deny-self-cross | d | 25-26 | Follow and serve Jesus rather than grasping at life in this world.
+T satan-defeated | d | 31 | The world's ruler is to be cast out.
+T believe-in-jesus | p | 35-36 | Believe and walk in the available light rather than be overtaken by darkness.
+V self-denial | d | 25-26 |
+P passion-predictions; discipleship-cost 25-26; gentiles-samaritans 20-22; light-darkness 35-36
+H life-through-death; suffering-before-glory
+
+@ 12:37-50 | Unbelief, human praise and the judging word
+T scripture-fulfilled | d | 37-41 | The narrator interprets refusal of the signs through Isaiah's words.
+T fear-god-not-men | n | 42-43 | Some rulers conceal belief because they prefer human praise to God's.
+T jesus-reveals-father | d | 44-45 | Belief and sight directed to Jesus reach the sender.
+T jesus-light | d | 46 | Jesus comes as light to rescue believers from darkness.
+T jesus-judge | d | 47-50 | His saving mission does not eliminate last-day judgment by the word he received from the Father.
+V cowardice | n | 42-43 |
+V unbelief | n | 37 |
+P faith; scripture 38-41; judgment 47-50; father-son 44-50
+H light-vs-darkness; signs-and-response 37-43
+
+@ 13:1-20 | Washing feet as an example
+T serve-others | n | 12-16 | Jesus explicitly turns his lowly act into an example for disciples to imitate.
+T deeds-not-words | d | 17 | Knowing the example is blessed when put into practice.
+T receive-messengers | d | 20 | Receiving Jesus' sent ones receives him and the Father.
+V service | n | 4-5,12-15 |
+V humility | n | 13-16 | Lord and Teacher takes the serving role
+P leadership; humility-greatness; community; hearing-doing 17
+H greatness-as-service; hearing-and-doing 17
+
+@ 13:21-30 | The betrayer leaves the table
+V betrayal | n | 21,26-30 |
+P judas; betrayal-arrest; last-supper
+H light-vs-darkness 30
+
+@ 13:31-35 | The new commandment of mutual love
+T love-one-another | d | 34-35 | Jesus' own love becomes the model and public identifying mark of his disciples.
+V love | d | 34-35 |
+P love; community; glory 31-32
+H greatness-as-service 34
+
+@ 13:36-38 | Peter's promise and the predicted denial | =peter-denial-predicted
+T human-weakness | d | 37-38 | Peter's promise to lay down his life receives the prediction of repeated denial.
+V complacency | n | 37-38 |
+P peter; disciples-failings; peter-denial
+H slow-disciples
+
+@ 14:1-14 | The prepared place, the way and the Father's works
+T do-not-fear | d | 1 | Trust God and Jesus rather than remain troubled.
+T jesus-prepares-place | d | 2-3 | Jesus promises preparation and reunion in his Father's house.
+T jesus-only-way | d | 6 | Jesus is the way, truth and life; access to the Father is through him.
+T jesus-reveals-father | d | 7-9 | Knowing and seeing Jesus means knowing and seeing the Father.
+T father-son-one | d | 10-11 | The Father is in Jesus and Jesus in the Father.
+T greater-works | d | 12 | Believers are promised his works and greater works because of his departure to the Father.
+T ask-in-jesus-name | d | 13-14 | Jesus promises to act on requests made in his name, for the Father's glory in the Son.
+V faith | d | 1,11 |
+P father-son; eternal-life 2-6; prayer 13-14; faith 1,10-12
+H father-son-unity
+
+@ 14:15-31 | Love, obedience, the Counselor and peace
+T keep-jesus-word | d | 15,21-24 | Love for Jesus is shown by keeping his commandments, not by affection alone.
+T spirit-promised | d | 16-17,26 | The Counselor will dwell with disciples, teach and remind them.
+T jesus-with-followers | d | 18-20,23 | Jesus will not abandon them as orphans; Father and Son will make a home with the obedient.
+T jesus-gives-peace | d | 27 | Jesus gives his distinctive peace and tells them not to fear.
+T do-gods-will | n | 31 | Jesus identifies his coming action with love and obedience to the Father.
+V obedience | d | 15,21-24 |
+V devotion | d | 21,23 |
+P holy-spirit; father-son; community 18-23; faith 27-29
+H hearing-and-doing; father-son-unity
+
+@ 15:1-17 | The vine, friendship and self-giving love
+T abide-in-jesus | p | 1-8 | Fruit depends on remaining in the vine; detached branches cannot bear it.
+T keep-jesus-word | d | 9-10,14 | Keeping Jesus' commands expresses abiding love and friendship.
+T love-one-another | d | 12,17 | Love one another according to Jesus' example.
+T lay-down-life-friends | d | 13 | Giving one's life for friends is the greatest expression of love.
+T ask-while-abiding | d | 7 | The promise concerning requests explicitly depends on remaining in Jesus and his words remaining in the disciples.
+T ask-in-jesus-name | d | 16 | Jesus speaks of the Father giving what the appointed disciples ask in his name.
+V love | d | 12-13,17 |
+V obedience | d | 10,14 |
+P life-images; love; prayer 7,16; community
+H hearing-and-doing; life-through-death 13
+
+@ 15:18-27 | Hatred and the testimony to come
+T endure-persecution | d | 18-21 | Disciples should expect the rejection faced by their master.
+T spirit-promised | d | 26 | The Spirit of truth will testify about Jesus.
+T testify | d | 27 | The disciples too must testify from their companionship with Jesus.
+T scripture-fulfilled | d | 25 | Uncaused hatred is connected to Scripture.
+V witness | d | 27 |
+P persecution; holy-spirit 26; mission 26-27; scripture 25
+H prophets-rejected; witness-chain

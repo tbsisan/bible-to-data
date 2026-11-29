@@ -1,0 +1,240 @@
+{
+  "reviewer": "Codex assistant, direct review of the local WEB source; no external model calls",
+  "scope": "Named commandment and vice lists, concrete acts of care, and other explicit instruction bundles. This is not a complete independent semantic re-audit of every doctrine or narrative.",
+  "policy": [
+    "Code each independently supported instruction or condemned wrongdoing, even when several occur in one verse.",
+    "Retain a general principle only when it is stated in its own right; never use it as a substitute for enumerated teachings or infer unspecified children.",
+    "Do not split a logically joint condition into unsupported independent promises.",
+    "Count each code once per passage; repeated statements or evidence within that passage do not add occurrences.",
+    "By user decision, divorce/remarriage applications remain under no-divorce and do not enter no-adultery. Their source wording is not altered.",
+    "A rejected speaker's claim or a mere accusation is not automatically an endorsed prohibition."
+  ],
+  "adultery_passages": [
+    ["Matthew", "5:27"], ["Matthew", "15:1"], ["Matthew", "19:16"],
+    ["Mark", "7:1"], ["Mark", "10:17"], ["Luke", "18:18"]
+  ],
+  "excluded_adultery_applications": [
+    ["Matthew", "5:31"], ["Matthew", "19:1"], ["Mark", "10:1"], ["Luke", "16:14"]
+  ],
+  "edits": [
+    {"book":"Matthew","start":"5:21","remove":["T no-anger-contempt"],"add":[
+      "T no-murder | d | 21 | The prohibition of murder is explicitly recalled before Jesus addresses anger.",
+      "T no-destructive-anger | d | 22 | Jesus warns against anger toward a brother; this edition includes the qualification without a cause.",
+      "T no-insults | d | 22 | Contemptuous insults against a brother are separately warned against."
+    ]},
+    {"book":"Matthew","start":"5:27","remove":["T no-lust-adultery","V lust"],"add":[
+      "T no-adultery | d | 27 | The command not to commit adultery is explicitly recalled.",
+      "T no-lust | d | 28 | Looking with adulterous intent is treated as adultery in the heart.",
+      "V lust | d | 28 | adulterous intent in the gaze",
+      "V adultery | d | 27 | the act is explicitly prohibited"
+    ]},
+    {"book":"Matthew","start":"5:33","remove":["T speak-truthfully"],"add":[
+      "T speak-truthfully | d | 37 | Let yes mean yes and no mean no.",
+      "T avoid-oaths | d | 34-36 | Jesus separately instructs hearers not to swear by heaven, earth, Jerusalem or their own head."
+    ]},
+    {"book":"Matthew","start":"5:38","remove":["T lend-give-freely"],"add":[
+      "T give-to-askers | d | 42 | Give to the person who asks for help.",
+      "T lend-willingly | d | 42 | Do not turn away someone who wants to borrow; this verse does not explicitly waive repayment."
+    ]},
+    {"book":"Matthew","start":"5:43","remove":[],"add":[
+      "T bless-persecutors | d | 44 | Bless those who curse you.",
+      "T pray-for-persecutors | d | 44 | Pray for those who mistreat and persecute you."
+    ]},
+    {"book":"Matthew","start":"6:5","remove":["T lords-prayer"],"add":[
+      "T avoid-empty-prayer | d | 7-8 | Do not rely on vain repetitions or many words, as though the Father did not know your needs.",
+      "T pray-to-father | d | 6,9 | Pray to God as your Father rather than perform for an audience.",
+      "T pray-hallowed-name | d | 9 | Pray that the Father's name be kept holy.",
+      "T pray-kingdom | d | 10 | Pray for God's Kingdom to come.",
+      "T pray-gods-will | d | 10 | Pray for God's will to be done on earth as in heaven.",
+      "T pray-daily-bread | d | 11 | Ask God for today's daily bread.",
+      "T pray-forgiveness | d | 12 | Ask for forgiveness of debts in the context of forgiving one's own debtors.",
+      "T forgive-others | d | 12 | The model prayer expresses forgiving one's own debtors alongside the request for forgiveness.",
+      "T pray-against-temptation | d | 13 | Pray not to be brought into temptation.",
+      "T pray-deliverance-from-evil | d | 13 | Pray for deliverance from the evil one."
+    ]},
+    {"book":"Matthew","start":"10:16","remove":[],"add":[
+      "T be-innocent | d | 16 | Alongside serpent-like wisdom, Jesus separately requires dove-like harmlessness."
+    ]},
+    {"book":"Matthew","start":"10:40","remove":[],"add":[
+      "T give-drink | d | 42 | A cup of cold water given to a little disciple is explicitly commended and promised reward."
+    ]},
+    {"book":"Matthew","start":"14:13","remove":[],"add":[
+      "T feed-hungry | d | 15-16 | Rather than dismiss the crowd to find food, Jesus tells the disciples to give them something to eat."
+    ]},
+    {"book":"Matthew","start":"15:1","remove":["V lust"],"add":[
+      "T reject-evil-intentions | d | 19 | Evil thoughts are explicitly named among the things that defile a person.",
+      "T no-murder | d | 19 | Murders are individually named among the defiling evils.",
+      "T no-adultery | d | 19 | Adulteries are individually named among the defiling evils.",
+      "T no-sexual-immorality | d | 19 | Sexual sins are separately named, without specifying all the acts intended.",
+      "T no-theft | d | 19 | Thefts are individually named among the defiling evils.",
+      "T no-false-accusation | d | 19 | False testimony is individually named among the defiling evils.",
+      "T no-blasphemy | d | 19 | The source's blasphemies are individually named among the defiling evils.",
+      "V adultery | d | 19 | adultery is specifically condemned",
+      "V sexual-immorality | d | 19 | sexual sins are separately named"
+    ]},
+    {"book":"Matthew","start":"15:29","remove":[],"add":[
+      "T feed-hungry | n | 32,36-37 | Explicit compassion for a crowd with nothing to eat leads to feeding rather than sending it away faint."
+    ]},
+    {"book":"Matthew","start":"18:15","remove":["T ask-in-faith"],"add":[
+      "T pray-in-agreement | d | 19 | Jesus connects the promise of an answer with two people agreeing in their request.",
+      "T jesus-with-followers | d | 20 | Jesus promises his presence where two or three gather in his name."
+    ]},
+    {"book":"Matthew","start":"19:16","remove":["T keep-commandments"],"add":[
+      "T keep-commandments | d | 17 | Jesus explicitly tells the questioner to keep the commandments.",
+      "T no-murder | d | 18 | Jesus individually names the command not to murder.",
+      "T no-adultery | d | 18 | Jesus individually names the command not to commit adultery.",
+      "T no-theft | d | 18 | Jesus individually names the command not to steal.",
+      "T no-false-accusation | d | 18 | Jesus individually names the command not to offer false testimony.",
+      "T honor-parents | d | 19 | Jesus individually names honoring father and mother.",
+      "T love-neighbor | d | 19 | Jesus individually names loving the neighbor as oneself.",
+      "V adultery | d | 18 | the act is explicitly prohibited"
+    ]},
+    {"book":"Matthew","start":"20:1","remove":[],"add":[
+      "T no-envy | p | 11-15 | The master's reply challenges resentment of the generosity shown to later workers."
+    ]},
+    {"book":"Matthew","start":"22:15","remove":["T render-caesar"],"add":[
+      "T render-caesar | d | 19-21 | Give Caesar what belongs to Caesar.",
+      "T render-to-god | d | 21 | Separately, give God what belongs to God."
+    ]},
+    {"book":"Matthew","start":"23:23","remove":["T weightier-matters"],"add":[
+      "T weightier-matters | d | 23-24 | Do not let attention to minute tithing rules displace weightier obligations.",
+      "T practice-justice | d | 23 | Justice is individually named as a duty that must not be neglected.",
+      "T show-mercy | d | 23 | Mercy is individually named as a duty that must not be neglected.",
+      "T do-not-neglect-faith | d | 23 | This source individually names faith among the neglected duties; the faith/faithfulness sense remains open.",
+      "T no-extortion | p | 25-26 | The inner-cup rebuke names extortion as corruption requiring cleansing."
+    ]},
+    {"book":"Matthew","start":"25:31","remove":["T care-for-least"],"add":[
+      "T feed-hungry | d | 35,37,40,42,45 | Feeding the hungry is commended; withholding food is condemned in the King's judgment.",
+      "T give-drink | d | 35,37,40,42,45 | Giving drink to the thirsty is commended; withholding it is condemned.",
+      "T welcome-strangers | d | 35,38,40,43,45 | Taking in a stranger is commended; refusing welcome is condemned.",
+      "T clothe-needy | d | 36,38,40,43,45 | Clothing the naked is commended; withholding clothing is condemned.",
+      "T visit-sick | d | 36,39,40,43,45 | Visiting the sick is commended; failing to visit is condemned.",
+      "T visit-prisoners | d | 36,39,40,43,45 | Visiting those in prison is separately commended; failing to visit is condemned."
+    ]},
+    {"book":"Matthew","start":"26:57","remove":[],"add":[
+      "T no-false-accusation | n | 59-61 | The narrator explicitly identifies false testimony being sought and supplied to secure Jesus' death."
+    ]},
+    {"book":"Matthew","start":"28:16","remove":["T proclaim-good-news"],"add":[
+      "T make-disciples | d | 19 | Make disciples of all nations.",
+      "T baptize-disciples | d | 19 | Baptize them in the name of the Father, the Son and the Holy Spirit.",
+      "T teach-obedience | d | 20 | Teach them to observe all that Jesus commanded."
+    ]},
+    {"book":"Mark","start":"6:30","remove":[],"add":[
+      "T feed-hungry | d | 35-37 | Jesus tells the disciples to give the crowd something to eat rather than dismiss it to find food."
+    ]},
+    {"book":"Mark","start":"7:1","remove":["V lust"],"add":[
+      "T reject-evil-intentions | d | 21 | Evil thoughts are individually named among the defiling evils.",
+      "T no-adultery | d | 21 | Adulteries are individually named among the defiling evils.",
+      "T no-sexual-immorality | d | 21 | Sexual sins are named separately from adulteries and lustful desires.",
+      "T no-murder | d | 21 | Murders are individually named among the defiling evils.",
+      "T no-theft | d | 21 | Thefts are individually named among the defiling evils.",
+      "T no-greed | d | 22 | Covetings are individually named among the defiling evils.",
+      "T stop-wrongdoing | d | 22 | Wickedness itself is named in the condemned list.",
+      "T no-deceit | d | 22 | Deceit is individually named among the defiling evils.",
+      "T no-lust | d | 22 | Lustful desires are individually named among the defiling evils.",
+      "T no-envy | d | 22 | The condemned evil-eye expression is kept visible as a warning against begrudging others.",
+      "T no-blasphemy | d | 22 | Blasphemy is individually named among the defiling evils.",
+      "T humble-yourself | d | 22 | Pride is explicitly condemned rather than treated as a virtue.",
+      "T avoid-folly | d | 22 | Foolishness is individually named among the defiling evils.",
+      "V lust | d | 22 | lustful desires are specifically named",
+      "V adultery | d | 21 | adultery is specifically named",
+      "V sexual-immorality | d | 21 | sexual sins are separately named"
+    ]},
+    {"book":"Mark","start":"8:1","remove":[],"add":[
+      "T feed-hungry | n | 2-3,6-8 | Jesus' explicitly stated compassion for people without food leads to serving a meal rather than sending them away faint."
+    ]},
+    {"book":"Mark","start":"9:38","remove":[],"add":[
+      "T give-drink | d | 41 | Giving a cup of water to Christ's followers is explicitly promised reward."
+    ]},
+    {"book":"Mark","start":"10:17","remove":["T keep-commandments"],"add":[
+      "T no-murder | d | 19 | Jesus individually names the command not to murder.",
+      "T no-adultery | d | 19 | Jesus individually names the command not to commit adultery.",
+      "T no-theft | d | 19 | Jesus individually names the command not to steal.",
+      "T no-false-accusation | d | 19 | Jesus individually names the command not to give false testimony.",
+      "T no-defraud | d | 19 | Jesus separately names the command not to defraud.",
+      "T honor-parents | d | 19 | Jesus individually names honoring father and mother.",
+      "V adultery | d | 19 | the act is explicitly prohibited"
+    ]},
+    {"book":"Mark","start":"12:13","remove":["T render-caesar"],"add":[
+      "T render-caesar | d | 16-17 | Give Caesar what belongs to Caesar.",
+      "T render-to-god | d | 17 | Separately, give God what belongs to God."
+    ]},
+    {"book":"Mark","start":"14:53","remove":[],"add":[
+      "T no-false-accusation | n | 55-59 | The narrator marks the witnesses' testimony as false and inconsistent in the proceeding against Jesus."
+    ]},
+    {"book":"Luke","start":"3:1","remove":["T no-extortion"],"add":[
+      "T no-extortion | d | 3:14 | Soldiers must not extort through violence.",
+      "T no-defraud | d | 3:13 | Tax collectors must not collect more than the appointed amount.",
+      "T clothe-needy | d | 3:11 | Give a spare coat to someone who has none.",
+      "T feed-hungry | d | 3:11 | Likewise share food with someone who has none."
+    ]},
+    {"book":"Luke","start":"6:27","remove":["T lend-give-freely"],"add":[
+      "T give-to-askers | d | 30 | Give to everyone who asks.",
+      "T lend-without-return | d | 34-35 | Lend without expecting repayment rather than help only people who can return it.",
+      "T bless-persecutors | d | 28 | Bless those who curse you.",
+      "T pray-for-persecutors | d | 28 | Pray for those who mistreat you.",
+      "T forgive-others | d | 37 | Alongside warnings against judging and condemning, Jesus instructs hearers to release others."
+    ]},
+    {"book":"Luke","start":"9:10","remove":[],"add":[
+      "T feed-hungry | d | 12-13 | Jesus tells the Twelve to give the crowd something to eat rather than dismiss it to obtain food."
+    ]},
+    {"book":"Luke","start":"11:1","remove":["T lords-prayer"],"add":[
+      "T pray-to-father | d | 2 | Address God as Father in prayer.",
+      "T pray-hallowed-name | d | 2 | Pray that God's name be kept holy.",
+      "T pray-kingdom | d | 2 | Pray for God's Kingdom to come.",
+      "T pray-gods-will | d | 2 | This edition includes prayer for God's will to be done on earth as in heaven.",
+      "T pray-daily-bread | d | 3 | Ask for daily bread day by day.",
+      "T pray-forgiveness | d | 4 | Ask forgiveness of sins while expressing forgiveness toward debtors.",
+      "T forgive-others | d | 4 | The model prayer explicitly expresses forgiving everyone indebted to us.",
+      "T pray-against-temptation | d | 4 | Pray not to be brought into temptation.",
+      "T pray-deliverance-from-evil | d | 4 | This edition includes prayer for deliverance from the evil one."
+    ]},
+    {"book":"Luke","start":"11:37","remove":["T weightier-matters"],"add":[
+      "T weightier-matters | d | 42 | Do not let meticulous tithing displace more important duties.",
+      "T practice-justice | d | 42 | Justice is individually named as a neglected obligation.",
+      "T love-god | d | 42 | Jesus rebukes bypassing God's love rather than attending to it alongside other duties.",
+      "T no-extortion | d | 39 | Jesus explicitly rebukes the extortion concealed beneath outward cleanliness."
+    ]},
+    {"book":"Luke","start":"12:13","remove":["T no-hoarding"],"add":[
+      "T no-greed | d | 15 | Guard against covetousness; a person's life does not consist in abundant possessions.",
+      "T no-hoarding | p | 16-21 | The rich fool's accumulation for himself is exposed by his death and failure to be rich toward God."
+    ]},
+    {"book":"Luke","start":"16:1","remove":["T wealth-for-others"],"add":[
+      "T wealth-for-others | d | 9 | Use money to form relationships and lasting welcome; trustworthiness in its use is coded separately."
+    ]},
+    {"book":"Luke","start":"18:9","remove":[],"add":[
+      "T pray-forgiveness | p | 13-14 | The tax collector's plea for mercy as a sinner, not self-congratulation, is followed by justification."
+    ]},
+    {"book":"Luke","start":"18:18","remove":["T keep-commandments"],"add":[
+      "T no-adultery | d | 20 | Jesus individually names the command not to commit adultery.",
+      "T no-murder | d | 20 | Jesus individually names the command not to murder.",
+      "T no-theft | d | 20 | Jesus individually names the command not to steal.",
+      "T no-false-accusation | d | 20 | Jesus individually names the command not to give false testimony.",
+      "T honor-parents | d | 20 | Jesus individually names honoring father and mother.",
+      "V adultery | d | 20 | the act is explicitly prohibited"
+    ]},
+    {"book":"Luke","start":"20:20","remove":["T render-caesar"],"add":[
+      "T render-caesar | d | 24-25 | Give Caesar what belongs to Caesar.",
+      "T render-to-god | d | 25 | Separately, give God what belongs to God."
+    ]},
+    {"book":"Luke","start":"23:26","remove":[],"add":[
+      "T pray-for-persecutors | n | 34 | Jesus' request that the Father forgive those executing him is a narrative example of prayer for persecutors."
+    ]},
+    {"book":"John","start":"8:31","remove":[],"add":[
+      "T no-murder | d | 37,40,44 | Jesus rebukes the attempt to kill the truth-speaker and characterizes the devil as a murderer."
+    ]},
+    {"book":"John","start":"12:1","remove":[],"add":[
+      "T no-theft | n | 6 | The narrator exposes Judas' professed concern for the poor as covering his theft from the money box."
+    ]},
+    {"book":"John","start":"14:1","remove":["T ask-in-faith"],"add":[
+      "T ask-in-jesus-name | d | 13-14 | Jesus promises to act on requests made in his name, for the Father's glory in the Son."
+    ]},
+    {"book":"John","start":"15:1","remove":["T ask-in-faith"],"add":[
+      "T ask-while-abiding | d | 7 | The promise concerning requests explicitly depends on remaining in Jesus and his words remaining in the disciples.",
+      "T ask-in-jesus-name | d | 16 | Jesus speaks of the Father giving what the appointed disciples ask in his name."
+    ]},
+    {"book":"John","start":"16:16","remove":["T ask-in-faith"],"add":[
+      "T ask-in-jesus-name | d | 23-24,26-27 | The disciples are to ask the Father in Jesus' name, in the stated context of the Father's love and their belief."
+    ]}
+  ]
+}

@@ -1790,3 +1790,174 @@ intake work, including the raw versus structured/layout-aware modes.
   produce identical outputs.
 - Recorded that Calibre and Foliate were verification tools, not the text
   extractors, and that no `pdftotext` or OCR tool was used in these runs.
+
+## 2026-10-04 — local Gospel Atlas first release
+
+### Goal
+
+Ship a data-first local Gospel explorer with a treemap, a second color metric,
+and LLM-consolidated vocabularies bounded at 100 teachings, 500 topics and
+100 themes. Keep important decisions for resuming.
+
+### Result
+
+- Built `gospel-explorer/`: static local app, vendored D3, book filters,
+  searchable taxonomy tabs, proportional treemap, full ranking, original
+  labels and exact verse evidence, CSV export and complete JSON download.
+- Source: public-domain World English Bible Protestant Edition. Parsed USFM
+  with source notes and checksum; partitioned all four Gospels, then extracted
+  in eight-pericope batches with full coverage and citation validation.
+- Published 378 passages and 3,779 verse positions. Preserved 1,070 teaching,
+  896 topic and 403 theme source labels in 100, 110 and 98 canonical families.
+- Changed unreliable whole-vocabulary consolidation to separate family
+  definitions and exact-ID assignment batches. The assistant authored the
+  teaching seed; remote models produced topic/theme vocabularies and all
+  label assignments. No original labels were truncated to satisfy caps.
+- Primary extraction used GPT-4.1 Mini, with Gemini Flash Lite fallbacks.
+  Free Qwen routes completed assignments. Paid consolidation failures and
+  cancellations depleted the account; stopped paid retries and recorded that
+  saved usage artifacts are not a complete invoice.
+- Offline structural/source checks and desktop/mobile browser interactions
+  passed. Independent UI review returned `ship` without material fixes.
+- Opened <http://localhost:8766> in Chrome; localhost-only server left running.
+- Added `gospel-explorer-decisions.md`, product/surface/design documentation,
+  startup/rebuild README, and synchronized state/HANDOFF/AGENTS instructions.
+  Next work is evidence-led human review, not further first-release planning.
+
+## 2026-11-16 — v2 direct recoding and hierarchical explorer
+
+### Goal
+
+Resume `HANDOFF-gospel-v2.md`, replace cap-driven classifications with direct
+source coding, separate conduct from God/faith, add first-class virtues/vices,
+and implement broad-family → specific-teaching → passage-evidence exploration.
+
+### Result
+
+- Completed all four Gospels: 401 pericopes and 3,779 source positions.
+  The handoff's Matthew 1–4 was retained and source-checked; Codex directly
+  read/coded Matthew 5–28, Mark, Luke, and John. No OpenRouter calls, external
+  model spend, or delegated Bible analysis; no numeric code caps.
+- Published 247 specific teachings in 27 families (79 conduct, 168 God/faith),
+  69 virtues/vices, 102 topics and 40 themes, with exact evidence, narrative/
+  direct/parable modes, retained source notes and per-file coder provenance.
+- Rebuilt the static D3 app for hierarchy, conduct default, realm/kind and
+  quality sphere/polarity filters; additive passage/code or evidence-verse
+  weights; opt-in approximate parallel grouping; full-label ranking and CSV.
+- Source-integrity/compiler/provenance checks passed, as did synthetic
+  counting regressions and 1,024 filter combinations. Browser smoke tests
+  passed all main flows, errors/empty states, keyboard tabs and six widths.
+  No JS errors or remote browser requests. Independent UI review: ship.
+- Preserved the existing visual world and design files. Documenter reported
+  uncataloged semantic colors/small type roles without changing the system.
+- Preserved the complete v1 archive. Guarded its old publisher from replacing
+  schema-2 data. Updated README, HANDOFF, original handoff status banner,
+  decisions log, AGENTS, and state. Local server remains on port 8766.
+- Recorded semantic safeguards, actual consistency-pass scope, incomplete
+  parallel keys and lack of independent/human semantic review in
+  `gospel-coding/REVIEW.md`. Next step is evidence-led user review, not another
+  automatic extraction run or continued UI planning.
+
+## 2026-11-17 — atomic instruction counting correction
+
+### Goal
+
+Split bundled teachings into individually counted instructions. Keep
+divorce/remarriage applications outside adultery per the user's choice.
+
+### Result
+
+- Recorded source-backed corrections to 42 pericopes in
+  `gospel-coding/unbundling-2026-11-17.json`: commandments, vice lists,
+  care duties and additional instruction bundles. General principles cannot
+  substitute for named items or imply unspecified commands.
+- Adultery now 6 source pericopes, lust 2, marriage/divorce 4 unchanged.
+  Original source statements remain. Separate adultery/sexual-wrongdoing
+  vice codes replace their conflation with lust.
+- Published 287 teachings (101 conduct, 186 God/faith), 71 qualities,
+  102 topics and 40 themes. Still 401 pericopes / 3,779 source positions;
+  teaching associations 1,036 and conduct associations 294.
+- Added source/assignment/evidence and negative-case regressions, including
+  actual UI metrics. Offline checks, 1,024 filter combinations and browser
+  flows passed. Preserved pre-change snapshot and updated resume documents.
+- No API calls, delegated analysis, UI redesign or commit. This targeted
+  correction is not proof of exhaustive semantic coverage or agreement.
+
+## 2026-11-20 — third-tier teaching navigation
+
+### Goal
+
+Nest welcoming outsiders and protecting the vulnerable under Love &
+compassion, with subcategory treemaps before individual teachings.
+
+### Result
+
+- Added validated display-tree config and generic hierarchical aggregation
+  and navigation. Love & compassion has three branches and 21 teachings;
+  its 78 association weight equals 58 + 7 + 13. The overview now has 11
+  conduct families, without changing any atomic count or code assignment.
+- Baseline comparison verified all original groups, code definitions and
+  entire passage records unchanged. Source unions and additive weights work
+  at every node; duplicate/invalid branches are rejected before publication.
+- Breadcrumbs, keyboard/sidebar navigation, filtering, search, rankings,
+  evidence and CSV respect the third tier. Other families need no extra step.
+- Data/unbundling/hierarchy checks, 1,024 metric combinations and local
+  browser tests passed. Independent UI review: ship, no material fixes.
+  Preserved incumbent styling and pre-change snapshot; no API calls,
+  delegated Bible analysis, semantic recoding or commit.
+
+## 2026-11-20 local — browser cache upgrade correction
+
+- Investigated user's report that Love & compassion still bypassed subcategories.
+  Found missing development cache headers; reproduced the failure with actual
+  cached pre-upgrade scripts, not request interception or a fresh browser.
+- Versioned app/metrics URLs, added server no-store headers, aligned the default
+  port with 8766 and restarted the verified local server detached.
+- Same-context cache regression and live page/header checks passed. Preserved
+  all data/counts/design; updated README, decisions and handoff. Existing user
+  browser was not exposed to connected computer tools, so a fresh-entry URL
+  is provided rather than claiming that their particular tab was refreshed.
+
+## 2026-11-24 — conduct taxonomy review, proposal only
+
+- Read the 294 conduct statements and inspected source passages on disputed
+  boundaries. Drafted a one-home crosswalk and reproducible read-only preview
+  covering every currently used conduct code. Documented four Love branches,
+  representative counterexamples, proposed realm transfers and evidence flags.
+- Live codebook, evidence, counts and explorer unchanged. See
+  `taxonomy/conduct-proposal.md` and the decision log for the approval step.
+
+## 2026-11-24 — conduct taxonomy v3 applied
+
+- Redesigned the How-to-live taxonomy: 9 families and 26 categories, one
+  home per teaching by the act asked, with an ordered decision key. The
+  compassion space is split into goodwill, compassion, giving, welcome and
+  protection, with mercy under forgiveness.
+- Applied the design to the codebook and navigation, along with 7 realm
+  moves, 3 split teachings and 14 source-checked passage corrections. All of
+  them are recorded with reasons. Rebuilt the explorer and updated the checks;
+  offline and browser checks pass.
+- The user should next review the groupings in the explorer and decide the
+  open calls and whether to adopt multi-categorization.
+
+## 2026-11-24 — multi-review synthesis and reader directory, not a release
+
+- Located Gemini's out-of-repo assessment and verified the in-repo copy
+  against it. Compared its backup-based counts with Claude's live v3 files
+  and source-checked disputed placements. Drafted a complete reader-facing
+  directory and a findability test. The default proposed partition preserves
+  every live conduct observation; alternate routes carry no treemap weight.
+- No change to the codebook, passage data, site or backup. The live release
+  remains v3; judgment calls and file links are in `taxonomy/reader-review.md`.
+
+## 2026-11-26 — reader taxonomy implemented
+
+Published the reader directory, alternate routes and reviewed evidence after
+verifying a pre-release backup and an unchanged-evidence navigation checkpoint.
+Five evidence-context buckets distinguish situational and general readings
+across feeding, truth and murder. The coding ledger accounts for every changed
+pair; verse positions, notes, topics, themes and virtues remain intact. UI tests
+exercise both directions of the Samaritan route, scoped evidence, prayer
+across realms, mobile labels, cache recovery and ordinary primary paths.
+Independent UI review scored the mobile label correction resolved. See
+`taxonomy/reader-release.md` for the final numbers, recovery path and checks.

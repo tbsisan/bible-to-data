@@ -1,0 +1,170 @@
+# Luke 17–20. Coder: Codex.
+
+@ 17:1-10 | Stumbling, forgiveness, faith and duty
+T no-stumbling-blocks | d | 1-2 | Do not cause the little ones to stumble.
+T restore-offender | d | 3 | Rebuke a wrongdoer and seek a changed response.
+T forgive-others | d | 3-4 | Repeated repentance calls for repeated forgiveness, even seven times in a day.
+T faith-moves-mountains | p | 5-6 | Mustard-sized faith is pictured as uprooting a sycamore into the sea.
+T duty-without-credit | p | 7-10 | Disciples should recognize fulfilled duty without a claim to special thanks; the household analogy is not a command to enslave.
+V forgiveness | d | 3-4 |
+V humility | p | 10 |
+P forgiveness; sin-temptation 1-2; faith 5-6; work-stewardship 7-10
+H hearing-and-doing 7-10
+
+@ 17:11-19 | One of ten returns to thank
+T authority-over-illness | n | 14 | All ten are cleansed as they go.
+T give-thanks | d | 17-18 | Jesus contrasts the foreigner's return to glorify God with the absent nine.
+T have-faith | d | 19 | Jesus credits the returning man's faith.
+V gratitude | n | 15-18 |
+V ingratitude | n | 17-18 | the unanswered question about the nine marks the contrast
+V faith | d | 19 |
+P healing; gentiles-samaritans 16,18; worship 15-18
+H outsiders-respond
+
+@ 17:20-37 | The present Kingdom and sudden revealing
+T kingdom-present | d | 20-21 | God's Kingdom cannot be pointed out as here or there; this translation says it is within the hearers.
+T beware-deceivers | d | 23 | Do not chase reports locating the Son of Man elsewhere.
+T son-of-man-returns | p | 24,26-30 | The revealing is compared to lightning and the sudden disruptions in Noah's and Lot's days.
+T must-suffer-and-rise | d | 25 | Rejection and suffering come first.
+T stay-ready | d | 31-33 | Do not turn back for possessions when the crisis comes; preserving life is not grasping at it.
+P kingdom 20-21; second-coming 22-37; watchfulness 31-33; passion-predictions 25
+H readiness; life-through-death 33
+
+@ 18:1-8 | The widow's persistence
+T pray-persistently | p | 1-8 | Jesus explicitly applies the widow's repeated appeal to prayer without giving up.
+T god-merciful | d | 7-8 | God will vindicate his crying-out people, unlike the unwilling judge.
+V prayerfulness | d | 1 |
+V perseverance | p | 3-5 |
+V injustice | p | 2,6 | the judge is expressly called unrighteous, not held up as God's moral likeness
+P prayer; justice; parable-method
+H persistence-rewarded
+
+@ 18:9-14 | The Pharisee and the tax collector
+T do-not-despise | p | 9-14 | The parable rebukes confidence in one's righteousness joined to contempt for others.
+T confess-humbly | p | 13-14 | The plea for mercy, not self-congratulation, receives justification.
+T repentant-accepted | d | 14 | The tax collector goes home justified rather than the Pharisee.
+T humble-yourself | d | 14 | Self-exalting and humble people face reversed outcomes.
+T pray-forgiveness | p | 13-14 | The tax collector's plea for mercy as a sinner, not self-congratulation, is followed by justification.
+V self-righteousness | p | 9-12 |
+V humility | p | 13-14 |
+V repentance | p | 13 |
+P judging; prayer; repentance; tax-collectors-sinners
+H reversal; true-and-false-piety
+
+@ 18:15-17 | Babies brought to Jesus | =children-welcomed
+T do-not-hinder-children | d | 16 | Do not hinder children from coming.
+T kingdom-for-lowly | d | 16-17 | God's Kingdom must be received like a child.
+V hospitality | d | 16 |
+P children; kingdom
+H reversal
+
+@ 18:18-27 | The rich ruler | =rich-questioner
+T give-to-poor | d | 22 | This rich ruler is told to distribute his goods to the poor.
+T renounce-possessions | d | 22-23 | Jesus' call confronts the ruler's attachment to his great wealth.
+T follow-jesus | d | 22 | Come and follow after giving.
+T riches-endanger | p | 24-25 | The camel and needle illustrate the obstacle of wealth.
+T all-possible-with-god | d | 27 | God can accomplish the salvation humans cannot.
+T no-adultery | d | 20 | Jesus individually names the command not to commit adultery.
+T no-murder | d | 20 | Jesus individually names the command not to murder.
+T no-theft | d | 20 | Jesus individually names the command not to steal.
+T no-false-accusation | d | 20 | Jesus individually names the command not to give false testimony.
+T honor-parents | d | 20 | Jesus individually names honoring father and mother.
+V worldliness | n | 23 |
+V generosity | d | 22 |
+V adultery | d | 20 | the act is explicitly prohibited
+P wealth-poverty; discipleship-cost; eternal-life 18,26-27; law-moses 20
+H wealth-vs-kingdom
+
+@ 18:28-30 | The followers' promised return
+T reward-for-faithful | d | 29-30 | Leaving household ties for God's Kingdom brings present restoration and future eternal life.
+P discipleship-cost; reward; eternal-life 30
+H cost-and-reward
+
+@ 18:31-34 | Ununderstood passion prediction | =third-passion-prediction
+T must-suffer-and-rise | d | 31-33 | The coming abuse, death and resurrection will complete the prophets' words.
+V dullness | n | 34 |
+P passion-predictions; disciples-failings 34; scripture 31
+H suffering-before-glory; slow-disciples
+
+@ 18:35-43 | The blind beggar near Jericho | =jericho-blind
+T have-faith | d | 42 | Jesus credits the man's faith in healing.
+T authority-over-illness | n | 42-43 | Sight returns immediately.
+V faith | n | 38-42 |
+V gratitude | n | 43 | he follows while glorifying God
+P healing; faith; worship 43
+H persistence-rewarded 38-42
+
+@ 19:1-10 | Zacchaeus' generosity and restitution
+T welcome-outcasts | n | 5-7,9-10 | Jesus defends lodging with the criticized tax collector through his saving mission.
+T came-for-sinners | d | 10 | The Son of Man seeks and saves the lost.
+T give-to-poor | n | 8-9 | Zacchaeus' pledged giving is followed by Jesus' declaration of salvation in the house.
+T restitution | n | 8-9 | Fourfold repayment of wrongful exactions is part of his declared response.
+V generosity | n | 8-9 |
+V justice | n | 8-9 | restitution answers wrongful taking
+V inclusiveness | n | 5-9 |
+P tax-collectors-sinners; wealth-poverty; giving; justice 8
+H lost-and-found; outsiders-respond
+
+@ 19:11-27 | Entrusted minas during the ruler's absence
+T faithful-stewardship | p | 13-26 | The returning ruler commends active fidelity with the entrusted sum and condemns burying the responsibility.
+T more-given-more-required | p | 17-19,24-26 | Proven faithfulness brings responsibility beyond the initial trust.
+T judgment-coming | p | 15-27 | The delayed return ends in accounting; the ruler's violence is not coded as human conduct to imitate.
+V trustworthiness | p | 16-19 |
+V negligence | p | 20-24 |
+P work-stewardship; kingdom 11-12; judgment; parable-method
+H reckoning
+
+@ 19:28-40 | Acclaiming the coming king | =entry-jerusalem
+T jesus-messiah | d | 37-40 | The disciples acclaim the coming king and Jesus refuses to silence them.
+V reverence | n | 37-38 |
+P entry-jerusalem; jesus-identity; worship 37-40
+H kingship-redefined
+
+@ 19:41-44 | Tears for Jerusalem's missed peace
+T jerusalem-destruction | d | 43-44 | Siege and destruction are foretold because the city missed its visitation.
+V compassion | n | 41-42 | Jesus' tears and lament express concern for the threatened city
+P jerusalem-fate; judgment
+H prophets-rejected
+
+@ 19:45-48 | The temple's purpose | =temple-cleansing
+T house-of-prayer | d | 46 | The house of prayer has become a den of robbers.
+P temple-cleansing; opposition 47-48; scripture 46
+H authority-contested
+
+@ 20:1-8 | Leaders evade John's authority | =authority-question
+V dishonesty | n | 5-7 | the answer is calculated to avoid consequences
+V cowardice | n | 6 |
+P jesus-authority; priests-elders; john-baptist 4-6
+H authority-contested
+
+@ 20:9-19 | Tenants who kill the son | =wicked-tenants
+T prophet-rejected | p | 10-15 | Repeatedly abused servants culminate in the beloved son's death.
+T judgment-on-unrepentant | p | 15-16 | The owner removes the murderous tenants.
+T rejected-cornerstone | d | 17-18 | Rejection of the stone does not prevent its decisive place.
+V violence | p | 10-15 |
+V greed | p | 14 |
+P parable-method; opposition 19; judgment 15-18; scripture 17
+H prophets-rejected; reckoning 15-16
+
+@ 20:20-26 | A tax question designed as a trap | =caesar-tax
+T render-caesar | d | 24-25 | Give Caesar what belongs to Caesar.
+T render-to-god | d | 25 | Separately, give God what belongs to God.
+V hypocrisy | n | 20 | spies pretend righteousness to entrap Jesus
+P taxes-state; herod-rome 20; honesty-speech 20-23
+
+@ 20:27-40 | Resurrection and transformed life | =resurrection-question
+T resurrection-of-dead | d | 34-38 | The resurrected neither marry nor die again; God is God of the living.
+P resurrection-dead; marriage-divorce 28-36; scripture 37-38; priests-elders 27
+
+@ 20:41-44 | David's Lord | =davids-lord
+T david-lord | d | 41-44 | David addresses the Christ as Lord, not simply as a descendant.
+P jesus-identity; scripture
+
+@ 20:45-47 | Prestige and exploiting widows
+T no-status-seeking | d | 46 | Beware teachers who cultivate prestige and privileged seats.
+T do-not-exploit | d | 47 | Devouring widows' homes under cover of prayer receives greater condemnation.
+V pride | d | 46 |
+V hypocrisy | d | 47 |
+V injustice | d | 47 |
+P leadership; hypocrisy; justice 47
+H true-and-false-piety

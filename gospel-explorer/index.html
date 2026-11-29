@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f7f8">
+  <title>Gospel Atlas · Bible to Data</title>
+  <link rel="stylesheet" href="styles.css?v=20261126-reader">
+  <script src="vendor/d3.min.js" defer></script>
+  <script src="metrics.js?v=20261126-reader" defer></script>
+  <script src="app.js?v=20261126-reader" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to explorer</a>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Gospel Atlas home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h12v12H2zM16 2h6v7h-6zM16 11h6v11h-6zM2 16h12v6H2z"/></svg> Gospel Atlas <span>Bible to Data</span></a>
+    <div class="header-actions"><span class="status">v2 · source-coded draft</span><button id="method-toggle" aria-expanded="false" aria-controls="method">How to read this</button><button id="export" disabled>Export CSV</button></div>
+  </header>
+  <main id="workspace">
+    <div class="intro"><div><h1>What do the Gospels teach?</h1><p>Start with how to live. Explore families and subcategories, then follow a teaching to its evidence.</p></div><p id="coverage" class="coverage" aria-live="polite">Loading the Gospel dataset…</p></div>
+    <section id="method" class="method" hidden aria-label="Counting method">
+      <h2>Families organize teachings. They do not replace them.</h2>
+      <p>Love &amp; compassion opens into four shelves: loving neighbors &amp; enemies, helping people in need, welcoming people in, and protecting the vulnerable. Each teaching is counted on one shelf. “See also” opens a related teaching on its counted shelf without adding another rectangle, ranking entry or CSV row. Some connections apply to a particular passage only.</p>
+      <p>The default is conduct toward people and the world. God &amp; faith separates claims about God and Jesus from devotion, prayer, and discipleship. A passage may legitimately carry codes in both realms. Virtues and vices have their own world-facing or God-facing sphere.</p>
+      <p>Area counts one association per passage and specific code, after filtering. Family weights sum their children: three different teachings in one passage contribute three associations. Percentages divide by visible associations, not all passages or all Gospel text. Drill down to see the denominator change to that family's total.</p>
+      <p>With <strong>Cited verses</strong>, each code counts its distinct evidence positions. The same verse may support different codes; those associations are not unique text coverage. With <strong>Group marked parallels</strong>, each marked key/code counts once; verse weights use the largest evidence span among its accounts. Keys are approximate and incomplete, not a full Gospel harmonization. Evidence always retains every account.</p>
+      <p>Direct = stated command, saying, blessing or woe; parable = conveyed through a story or figure; narrative = an evaluated example. No automatic moral lesson is inferred from every miracle. Topics index subjects; themes connect ideas. There are no numeric code caps.</p>
+      <p>This is an assistant-coded interpretive draft, not an exhaustive or independently reviewed account. Segmentation, overlapping codes, realm judgments, and the translation all affect the chart. A rare teaching remains distinct; frequency is not importance or agreement.</p>
+      <p id="provenance"></p><a href="https://ebible.org/engwebp/" target="_blank" rel="noopener">Read the World English Bible source</a>
+    </section>
+    <div class="filters">
+      <fieldset id="books"><legend>Gospels</legend><label><input type="checkbox" value="Matthew" checked>Matthew</label><label><input type="checkbox" value="Mark" checked>Mark</label><label><input type="checkbox" value="Luke" checked>Luke</label><label><input type="checkbox" value="John" checked>John</label></fieldset>
+      <label class="search">Search labels <input id="search" type="search" placeholder="Try forgiveness, wealth, faith…" autocomplete="off"></label>
+      <button id="reset">Reset filters</button>
+    </div>
+    <div class="viewbar">
+      <div class="tabs" role="tablist" aria-label="Explore by"><button role="tab" aria-selected="true" id="teachings-tab" aria-controls="distribution" data-dimension="teachings">Teachings <span id="teachings-count">—</span></button><button role="tab" aria-selected="false" id="virtues-tab" aria-controls="distribution" tabindex="-1" data-dimension="virtues">Virtues &amp; vices <span id="virtues-count">—</span></button><button role="tab" aria-selected="false" id="topics-tab" aria-controls="distribution" tabindex="-1" data-dimension="topics">Topics <span id="topics-count">—</span></button><button role="tab" aria-selected="false" id="themes-tab" aria-controls="distribution" tabindex="-1" data-dimension="themes">Themes <span id="themes-count">—</span></button></div>
+    </div>
+    <div class="analysis-controls" aria-label="Analysis filters">
+      <label id="realm-control">Teaching realm <select id="realm"><option value="world">How to live</option><option value="god">God &amp; faith</option><option value="all">Both realms</option></select></label>
+      <label id="kind-control" hidden>God &amp; faith <select id="kind"><option value="all">Doctrine &amp; devotion</option><option value="doctrine">Doctrine</option><option value="devotion">Devotion</option></select></label>
+      <label id="sphere-control" hidden>Sphere <select id="sphere"><option value="world">World-facing</option><option value="god">God-facing</option><option value="all">Both spheres</option></select></label>
+      <label id="polarity-control" hidden>Quality <select id="polarity"><option value="all">Virtues &amp; vices</option><option value="virtue">Virtues</option><option value="vice">Vices</option></select></label>
+      <label id="mode-control">Mode <select id="mode"><option value="all">All modes</option><option value="direct">Direct</option><option value="parable">Parable / figure</option><option value="narrative">Narrative example</option></select></label>
+      <label>Size by <select id="size"><option value="passages">Passage associations</option><option value="verses">Cited verses</option></select></label>
+      <label>Color by <select id="color"><option value="breadth">Gospel coverage</option><option value="direct">Direct-mode share</option><option value="category">Realm / polarity</option></select></label>
+      <label class="parallel-control"><input id="parallels" type="checkbox"> Group marked parallels</label>
+    </div>
+    <section class="workspace-grid" aria-label="Distribution and evidence">
+      <div class="map-panel" role="tabpanel" aria-labelledby="teachings-tab" id="distribution">
+        <nav id="breadcrumbs" class="breadcrumbs" aria-label="Treemap hierarchy"></nav>
+        <div class="map-head"><h2 id="map-title" tabindex="-1">How to live</h2><span id="map-summary" aria-live="polite"></span></div>
+        <div id="treemap" aria-label="Treemap: rectangle area is proportional to passage associations"><p class="loading">Loading passage evidence…</p></div>
+        <div class="map-foot"><span id="area-label">Area = passage × code associations</span><div class="legend" id="legend"></div></div>
+        <p id="dimension-note" class="dimension-note"></p>
+        <section id="related" class="related" aria-label="See also" hidden></section>
+      </div>
+      <aside id="evidence" class="evidence" aria-label="Selected teaching or family evidence"><p class="loading">Select a rectangle to inspect its passages.</p></aside>
+    </section>
+    <section class="ranking" aria-labelledby="ranking-heading">
+      <div class="ranking-head"><h2 id="ranking-heading">The full ranking</h2><span id="ranking-summary"></span></div>
+      <div class="table-wrap"><table><thead><tr><th scope="col" id="label-column">Family</th><th scope="col" id="count-column" aria-sort="descending"><button id="sort-count">Weight ↓</button></th><th scope="col">Share</th><th scope="col">Gospels</th></tr></thead><tbody id="ranking-body"></tbody></table></div>
+    </section>
+    <footer><span>Four Gospels. One translation. Every number has a source.</span><a href="data.json" download>Download dataset JSON</a></footer>
+  </main>
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+</body>
+</html>

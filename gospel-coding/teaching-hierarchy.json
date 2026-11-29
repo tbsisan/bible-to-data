@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "description": "Reader-first conduct taxonomy. Unlisted groups open directly. See also routes are not treemap children.",
+  "nodes": [
+    {
+      "id": "love",
+      "label": "Love & compassion",
+      "description": "Goodwill, meeting needs, welcoming others and safeguarding people with less power.",
+      "children": [
+        {
+          "id": "neighbor",
+          "label": "Loving neighbors & enemies",
+          "group": "neighbor"
+        },
+        {
+          "id": "help",
+          "label": "Helping people in need",
+          "group": "help"
+        },
+        {
+          "id": "welcome",
+          "label": "Welcoming people in",
+          "group": "welcome"
+        },
+        {
+          "id": "protect",
+          "label": "Protecting the vulnerable",
+          "group": "protect"
+        }
+      ]
+    },
+    {
+      "id": "peace",
+      "label": "Conflict, violence & forgiveness",
+      "description": "Restrain harm, release a grievance or repair a relationship.",
+      "children": [
+        {
+          "id": "harm",
+          "label": "Anger, violence & retaliation",
+          "group": "harm"
+        },
+        {
+          "id": "repair",
+          "label": "Mercy, forgiveness & making peace",
+          "group": "repair"
+        }
+      ]
+    },
+    {
+      "id": "justice",
+      "label": "Justice, power & fair dealing",
+      "description": "Respect what others are owed and use authority fairly.",
+      "children": [
+        {
+          "id": "property",
+          "label": "Theft, fraud & repayment",
+          "group": "property"
+        },
+        {
+          "id": "fairness",
+          "label": "Fair judgment & civic duties",
+          "group": "fairness"
+        }
+      ]
+    },
+    {
+      "id": "integrity",
+      "label": "Honesty & integrity",
+      "description": "Speak truthfully, keep trust, and match actions to words.",
+      "children": [
+        {
+          "id": "speech",
+          "label": "Telling the truth",
+          "group": "speech"
+        },
+        {
+          "id": "trust",
+          "label": "Keeping faith & practicing what you preach",
+          "group": "trust"
+        }
+      ]
+    },
+    {
+      "id": "humility",
+      "label": "Humility & service",
+      "description": "Serve others without seeking status or claiming moral superiority.",
+      "children": [
+        {
+          "id": "service",
+          "label": "Serving rather than seeking status",
+          "group": "service"
+        },
+        {
+          "id": "contempt",
+          "label": "Not condemning or looking down on others",
+          "group": "contempt"
+        }
+      ]
+    },
+    {
+      "id": "wisdom",
+      "label": "Wisdom & moral priorities",
+      "description": "Recognize moral priorities and exercise good judgment.",
+      "children": [
+        {
+          "id": "priorities",
+          "label": "When rules conflict with people's needs",
+          "group": "priorities"
+        },
+        {
+          "id": "discernment",
+          "label": "Discernment in everyday decisions",
+          "group": "discernment"
+        }
+      ]
+    }
+  ],
+  "also_find": [
+    {
+      "from": "help",
+      "code": "neighbor-without-borders",
+      "why": "The Samaritan becomes a neighbor precisely by caring for the injured man."
+    },
+    {
+      "from": "neighbor",
+      "code": "show-compassion",
+      "only_in": [
+        "Luke 10:25–37"
+      ],
+      "why": "Go and do likewise explicitly connects this act of care to being a neighbor. Do not imply that every compassion item teaches that connection."
+    },
+    {
+      "from": "repair",
+      "code": "show-mercy",
+      "only_in": [
+        "Matthew 5:1–12",
+        "Matthew 23:23–28",
+        "Luke 6:27–38"
+      ],
+      "why": "These are general calls to mercy, not descriptions of cancelling a debt."
+    },
+    {
+      "from": "welcome",
+      "code": "restore-relationship",
+      "why": "The father welcomes his returning son back into the household."
+    },
+    {
+      "from": "help",
+      "code": "host-those-who-cannot-repay",
+      "why": "The invitees cannot repay the host; the invitation itself is the primary act."
+    },
+    {
+      "from": "help",
+      "code": "welcome-strangers",
+      "why": "Shelter is a practical need as well as an act of welcome."
+    },
+    {
+      "from": "help",
+      "code": "mercy-over-ritual",
+      "only_in": [
+        "Luke 14:1–6"
+      ],
+      "why": "A Sabbath healing makes the competing claim of human need concrete."
+    },
+    {
+      "from": "justice",
+      "code": "do-not-exploit",
+      "why": "Devouring widows' houses is also predatory taking."
+    },
+    {
+      "from": "justice",
+      "code": "no-abusing-dependents",
+      "why": "The overseer abuses delegated authority."
+    },
+    {
+      "from": "justice",
+      "code": "no-heavy-burdens",
+      "why": "Those imposing burdens exercise power over the people bearing them."
+    },
+    {
+      "from": "priorities",
+      "code": "no-heavy-burdens",
+      "why": "Religious authorities impose the burdens; the wrong is refusing to share or ease them."
+    },
+    {
+      "from": "character",
+      "code": "no-stumbling-blocks",
+      "why": "Adjacent sayings address one's own stumbling; this teaching concerns causing another person to stumble."
+    },
+    {
+      "from": "money",
+      "code": "give-to-poor",
+      "why": "Readers looking for uses of money should find gifts to those in need."
+    },
+    {
+      "from": "money",
+      "code": "restitution",
+      "why": "Paying back a wrongful taking is not almsgiving."
+    },
+    {
+      "from": "repair",
+      "code": "restitution",
+      "why": "Repayment also repairs a prior wrong."
+    },
+    {
+      "from": "fairness",
+      "code": "no-false-accusation",
+      "why": "False testimony can deny another person a fair hearing."
+    },
+    {
+      "from": "fairness",
+      "code": "waive-rights-for-peace",
+      "why": "The concrete case concerns payment of the temple tax despite an exemption."
+    },
+    {
+      "from": "trust",
+      "code": "faithful-stewardship",
+      "why": "The steward must be trustworthy with whatever is entrusted, not just money."
+    },
+    {
+      "from": "discernment",
+      "code": "allow-needed-rest",
+      "why": "Jesus invites overworked disciples to rest. This is practical care, not an unlimited rule about withdrawing."
+    },
+    {
+      "from": "prayer",
+      "code": "pray-for-persecutors",
+      "why": "It is genuinely both prayer and a response to enemies."
+    },
+    {
+      "from": "discipleship",
+      "code": "cannot-serve-money",
+      "why": "God and wealth are explicitly rival masters."
+    },
+    {
+      "from": "discipleship",
+      "code": "renounce-possessions",
+      "why": "Relinquishing possessions is stated as a cost of discipleship."
+    },
+    {
+      "from": "kingdom",
+      "code": "riches-endanger",
+      "only_in": [
+        "Matthew 19:16–26",
+        "Mark 10:17–27",
+        "Luke 18:18–27"
+      ],
+      "why": "These three passages concern kingdom entry. Luke 6:24–25 is a reversal woe."
+    },
+    {
+      "from": "discipleship",
+      "code": "keep-commandments",
+      "why": "Obedience to God is the obligation; named duties are counted separately."
+    },
+    {
+      "from": "discipleship",
+      "code": "celibacy-gift",
+      "why": "The saying explicitly limits its application and names the kingdom motive."
+    }
+  ]
+}

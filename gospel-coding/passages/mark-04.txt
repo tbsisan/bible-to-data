@@ -1,0 +1,126 @@
+# Mark 13–16. Coder: Codex.
+
+@ 13:1-31 | Distress, testimony and the coming Son of Man | =olivet-discourse
+T jerusalem-destruction | d | 1-2,14-20 | The temple will fall; people in Judea are warned to flee at the sign of desolation.
+T beware-deceivers | d | 5-6,21-23 | Do not follow false messiahs even when they show impressive signs.
+T endure-persecution | d | 9,12-13 | Endure betrayal and hatred for Jesus' sake.
+T good-news-for-all | d | 10 | The good news must first be proclaimed to all nations.
+T spirit-gives-words | d | 11 | The Spirit will give testimony when witnesses are delivered up.
+T son-of-man-returns | d | 24-27 | The Son of Man comes in glory and gathers his chosen people.
+T authority-in-teaching | d | 31 | Jesus' words endure beyond heaven and earth.
+V perseverance | d | 13 |
+P jerusalem-fate 1-2,14-20; second-coming 24-31; persecution 9-13; mission 9-11
+H suffering-before-glory; readiness 28-30
+
+@ 13:32-37 | The doorkeeper's vigilance
+T stay-ready | p | 32-37 | No one but the Father knows the hour; every servant is called to watch.
+V watchfulness | d | 33,35-37 |
+P second-coming; watchfulness; parable-method 34-36
+H readiness
+
+@ 14:1-2 | Leaders plan a deceptive arrest | =passion-plot
+V dishonesty | n | 1 | deception is the explicitly described means
+P opposition; festivals
+
+@ 14:3-9 | The costly anointing | =bethany-anointing
+T costly-devotion | d | 6-9 | Jesus praises the woman's good work as anointing beforehand for burial.
+V devotion | n | 3,6-9 |
+P anointing; giving 5,7; women; passion-predictions 8
+H cost-and-reward 6-9
+
+@ 14:10-11 | Judas seeks an opportunity | =judas-bargain
+V betrayal | n | 10-11 |
+P judas; betrayal-arrest; wealth-poverty 11
+
+@ 14:12-25 | Preparing and sharing the Passover meal | =last-supper
+T no-betrayal | d | 18-21 | Jesus warns of woe for betrayal even though the Son of Man's path is written.
+T lords-supper | d | 22-23 | Jesus gives bread as his body and a shared cup.
+T covenant-blood | d | 24 | The cup is his covenant blood poured out for many.
+P last-supper; festivals; betrayal-arrest 18-21
+H suffering-before-glory 21-25
+
+@ 14:26-31 | Predicted denial | =peter-denial-predicted
+T human-weakness | d | 27-31 | Jesus predicts all will stumble and Peter will deny him despite their protestations.
+T jesus-risen | d | 28 | After resurrection he will precede them into Galilee.
+V complacency | n | 29-31 | confident promises contrast with Jesus' warning
+P peter; disciples-failings; passion-predictions 27-30
+H slow-disciples
+
+@ 14:32-42 | Gethsemane | =gethsemane
+T do-gods-will | n | 36 | Jesus submits his requested release to the Father's will.
+T watch-and-pray | d | 38 | Watch and pray against entering temptation.
+T human-weakness | d | 38 | Willing intention does not eliminate weakness.
+V obedience | n | 36 |
+V prayerfulness | n | 35-36,39 |
+P gethsemane; prayer; father-son 36; disciples-failings 37-41
+H hearing-and-doing 37-40
+
+@ 14:43-52 | Arrest and flight | =arrest
+T scripture-fulfilled | d | 49 | Jesus relates the unexpected arrest to fulfilled Scripture.
+V betrayal | n | 44-45 | the kiss signals the arrest
+V desertion | n | 50 | all the disciples leave him
+P betrayal-arrest; disciples-failings 50-52; violence-retaliation 47
+H failure-and-restoration 50
+
+@ 14:53-65 | The council's conflicting witnesses | =council-trial
+T jesus-messiah | d | 61-62 | Jesus directly affirms the Christ question and announces the exalted Son of Man.
+T jesus-son-of-god | d | 61-62 | His affirmation answers the Son-of-the-Blessed question too.
+T son-of-man-returns | d | 62 | The Son of Man will be seen coming with clouds.
+T no-false-accusation | n | 55-59 | The narrator marks the witnesses' testimony as false and inconsistent in the proceeding against Jesus.
+V dishonesty | n | 56-59 | the narrator repeatedly names false testimony
+V violence | n | 65 |
+P trial; priests-elders; jesus-identity 61-62; honesty-speech 56-59
+H innocent-condemned
+
+@ 14:66-72 | Peter remembers after denial | =peter-denial
+T human-weakness | n | 72 | The predicted denial is recognized and followed by weeping.
+V dishonesty | n | 68,70-71 |
+V desertion | n | 68-72 |
+P peter-denial; peter; disciples-failings
+H failure-and-restoration
+
+@ 15:1-15 | Pilate chooses the crowd's satisfaction | =pilate-trial
+T jesus-innocent | n | 10,14-15 | Envy motivates the accusation; Pilate yields despite asking what evil Jesus has done.
+V envy | n | 10 |
+V injustice | n | 14-15 |
+V cowardice | n | 15 | pleasing the crowd drives the decision
+P trial; herod-rome; crowds; justice 10-15
+H innocent-condemned
+
+@ 15:16-32 | Mock coronation and crucifixion | =crucifixion
+T scripture-fulfilled | d | 28 | This edition explicitly links crucifixion beside criminals to being numbered with transgressors.
+V violence | n | 16-24 |
+V blasphemy | n | 29-32 | the narrator identifies the abusive taunts as blasphemy
+P crucifixion; herod-rome 16-20; jesus-identity 26,32; scripture 28
+H kingship-redefined; innocent-condemned
+
+@ 15:33-39 | Death and the centurion's recognition | =jesus-death
+T jesus-son-of-god | d | 39 | The centurion confesses Jesus as God's Son after witnessing his death.
+P crucifixion; temple 38; jesus-identity 39
+H suffering-before-glory
+
+@ 15:40-47 | The women and Joseph's burial | =burial
+V courage | n | 43 | the narrator explicitly calls Joseph's approach to Pilate bold
+P burial; women 40-41,47; kingdom 43
+
+@ 16:1-8 | The empty tomb and the women's fear | =empty-tomb
+T jesus-risen | d | 6 | The messenger announces that Jesus has risen.
+T testify | d | 7 | The women are instructed to tell the disciples and Peter about Galilee.
+V fear | n | 8 | fear prevents speech at this point in Mark's account
+P resurrection-appearances; women; angels 5-7; mission 7
+H witness-chain 7-8
+
+@ 16:9-14 | Appearances and rejected testimony
+T jesus-risen | n | 9-14 | The longer ending reports appearances to Mary, two travelers and the eleven.
+V witness | n | 10,13 | the earlier witnesses report what they saw
+V unbelief | d | 11,13-14 | Jesus rebukes the eleven for refusing the witnesses
+P resurrection-appearances; disciples-failings 11-14; women 9-10
+H witness-chain; slow-disciples 11-14
+
+@ 16:15-20 | Mission, signs and exaltation
+T proclaim-good-news | d | 15 | Proclaim the good news to the whole creation.
+T belief-baptism-salvation | d | 16 | This passage connects belief and baptism with salvation and unbelief with condemnation.
+T signs-with-mission | d | 17-18,20 | Signs are promised and then reported as confirming the mission.
+T jesus-exalted | n | 19 | Jesus is received into heaven and sits at God's right hand.
+P commission-ascension; mission; baptism 16; eternal-life 16
+H witness-chain

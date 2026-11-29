@@ -1,0 +1,100 @@
+# Matthew 18–20. Coder: Codex.
+
+@ 18:1-14 | Little ones, stumbling and the lost sheep
+T childlike-humility | d | 3-4 | Kingdom greatness calls for becoming lowly like the child.
+T welcome-children | d | 5 | Receiving a child in Jesus' name receives Jesus.
+T no-stumbling-blocks | d | 6-7 | Causing little believers to stumble carries a severe warning.
+T remove-causes-of-sin | p | 8-9 | Remove what leads you to wrongdoing; the bodily-loss images stress the stakes.
+T do-not-despise | d | 10 | Do not despise any of the little ones.
+T god-seeks-lost | p | 12-14 | The shepherd's search pictures the Father's wish that no little one perish.
+V humility | d | 3-4 |
+V corrupting-others | d | 6-7 |
+V self-control | p | 8-9 |
+P children; humility-greatness 1-4; sin-temptation 6-9; parable-method 12-14; god-father 10,14
+H reversal 1-4; lost-and-found 12-14
+
+@ 18:15-20 | Restoring a wrongdoer and communal responsibility
+T restore-offender | d | 15-17 | Begin privately to regain a wrongdoer, then use witnesses and the assembly if refused.
+T binding-loosing | d | 18 | Binding and loosing is here addressed to the disciple community.
+T pray-in-agreement | d | 19 | Jesus connects the promise of an answer with two people agreeing in their request.
+T jesus-with-followers | d | 20 | Jesus promises his presence where two or three gather in his name.
+P community; forgiveness 15; prayer 19-20
+H hearing-and-doing 15-17
+
+@ 18:21-35 | The forgiven servant who refuses mercy | =unforgiving-servant
+T forgive-others | d | 21-22,35 | Forgiveness is not limited to seven offenses and must be from the heart.
+T spare-others | p | 27,32-33 | The pardoned debtor should extend the same mercy to a fellow servant.
+T judged-by-deeds | p | 32-35 | The master's reckoning warns against receiving mercy while refusing to give it.
+V forgiveness | p | 27 |
+V unforgiveness | p | 28-35 | a forgiven servant refuses a far smaller debtor
+V violence | p | 28 | he seizes his fellow servant by the throat
+P forgiveness; mercy-compassion; judgment 32-35; parable-method
+H forgiven-forgiving; reckoning 23,32-35
+
+@ 19:1-12 | Marriage, divorce and celibacy | =divorce-question
+T no-divorce | d | 4-9 | Do not separate what God joined; Matthew preserves the sexual-immorality exception in the remarriage warning.
+T celibacy-gift | d | 10-12 | Not everyone receives the unmarried way of life; Jesus distinguishes those able to receive it.
+V fidelity | d | 4-9 |
+P marriage-divorce; law-moses 4-9; discipleship-cost 12
+H tradition-vs-command 7-9
+
+@ 19:13-15 | Welcoming the children | =children-welcomed
+T do-not-hinder-children | d | 13-15 | Do not obstruct children coming to Jesus; the Kingdom belongs to such as these.
+T kingdom-for-lowly | d | 14 | Children exemplify the Kingdom's recipients.
+V hospitality | d | 14 |
+P children; kingdom 14
+H reversal 13-14
+
+@ 19:16-26 | Wealth and the rich questioner | =rich-questioner
+T give-to-poor | d | 21 | This wealthy questioner is told to sell and give to the poor.
+T renounce-possessions | d | 21-22 | Jesus asks him to relinquish his possessions and follow; attachment leaves him sorrowful.
+T follow-jesus | d | 21 | The requested giving leads into a call to follow Jesus.
+T riches-endanger | p | 23-24 | The camel and needle warn how wealth obstructs Kingdom entry.
+T all-possible-with-god | d | 25-26 | Salvation's human impossibility is contrasted with God's possibility.
+T keep-commandments | d | 17 | Jesus explicitly tells the questioner to keep the commandments.
+T no-murder | d | 18 | Jesus individually names the command not to murder.
+T no-adultery | d | 18 | Jesus individually names the command not to commit adultery.
+T no-theft | d | 18 | Jesus individually names the command not to steal.
+T no-false-accusation | d | 18 | Jesus individually names the command not to offer false testimony.
+T honor-parents | d | 19 | Jesus individually names honoring father and mother.
+T love-neighbor | d | 19 | Jesus individually names loving the neighbor as oneself.
+V worldliness | n | 22 | possessions prevent accepting Jesus' invitation
+V generosity | d | 21 |
+V adultery | d | 18 | the act is explicitly prohibited
+P wealth-poverty; eternal-life 16-17,25-26; law-moses 17-19; discipleship-cost 21-22
+H wealth-vs-kingdom
+
+@ 19:27-30 | What the followers will receive
+T reward-for-faithful | d | 28-29 | Followers who leave family and property for Jesus are promised life and restoration.
+T kingdom-reversal | d | 30 | Many first will be last, and last first.
+P reward; discipleship-cost; kingdom 28,30
+H cost-and-reward; reversal 30
+
+@ 20:1-16 | Equal pay and resentment of generosity
+T grace-not-earned | p | 9-15 | The master keeps his agreement while freely giving late workers as much as early ones.
+T kingdom-reversal | d | 16 | The last-first saying frames the parable's Kingdom reversal.
+T no-envy | p | 11-15 | The master's reply challenges resentment of the generosity shown to later workers.
+V envy | p | 10-15 | workers resent another's generous treatment
+P parable-method; work-stewardship; kingdom 1,16; giving 14-15
+H grace-and-resentment; reversal 16
+
+@ 20:17-19 | Death and resurrection announced again | =third-passion-prediction
+T must-suffer-and-rise | d | 18-19 | Jesus predicts condemnation, Gentile violence, crucifixion and resurrection.
+P passion-predictions
+H suffering-before-glory
+
+@ 20:20-28 | Greatness without domination | =greatness-and-ransom
+T serve-others | d | 25-28 | Greatness among disciples must be service, not domination like rulers.
+T death-as-ransom | d | 28 | The Son of Man gives his life as a ransom for many.
+V pride | n | 20-24 | the request for privileged seats provokes corrective teaching
+V service | d | 26-28 |
+V domination | d | 25-26 | the rulers' model is explicitly rejected
+P humility-greatness; leadership; discipleship-cost 22-23; passion-predictions 28
+H greatness-as-service
+
+@ 20:29-34 | Compassion for the blind men near Jericho | =jericho-blind
+T show-compassion | n | 32-34 | Explicitly moved with compassion, Jesus stops and restores sight to the men the crowd silenced.
+T authority-over-illness | n | 34 | Their sight returns at his touch.
+V compassion | n | 34 |
+P healing; mercy-compassion 34; crowds 29-31
+H compassion-in-action

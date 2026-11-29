@@ -1,0 +1,136 @@
+# Mark 1–4. Coder: Codex; direct source reading, not copied classifications.
+@ 1:1-8 | John prepares the way | =john-preaching
+T jesus-son-of-god | d | 1 | Mark introduces the good news as concerning Jesus Christ, God's Son.
+T john-forerunner | d | 2-4 | The prophetic messenger prepares the Lord's way through repentance and baptism.
+T repent | d | 4-5 | John proclaims repentance with confession and baptism for forgiveness.
+T jesus-greater | d | 7-8 | The stronger coming one baptizes with the Spirit rather than only water.
+V repentance | n | 5 | confession accompanies baptism
+V humility | d | 7 | John counts himself unworthy to loosen the coming one's sandals
+P john-baptist; repentance; baptism; scripture 2-3
+H promise-fulfilled 2-4
+
+@ 1:9-11 | Jesus baptized | =baptism-of-jesus
+T spirit-on-jesus | d | 10-11 | The Spirit descends and the heavenly voice calls Jesus the beloved Son.
+T jesus-son-of-god | d | 11 | The voice directly addresses Jesus as Son.
+P baptism-of-jesus; holy-spirit 10; father-son 11
+
+@ 1:12-13 | Temptation in the wilderness | =temptation
+P temptation; satan 13; angels 13; holy-spirit 12
+
+@ 1:14-15 | The Kingdom announcement | =galilee-preaching-begins
+T kingdom-near | d | 15 | The fulfilled time brings God's Kingdom near.
+T repent | d | 15 | Repent and believe the good news.
+V repentance | d | 15 |
+P kingdom; repentance; ministry-summary
+
+@ 1:16-20 | Fishermen called | =call-fishermen
+T follow-jesus | d | 17-20 | Jesus calls the brothers, who leave their livelihoods to follow.
+T proclaim-good-news | p | 17 | Jesus will make them fishers for people.
+V self-denial | n | 18,20 | immediate leaving of nets and family is the narrative's contrast
+P calling-disciples; discipleship-cost; peter 16
+
+@ 1:21-28 | Authoritative teaching and deliverance
+T authority-in-teaching | n | 22,27 | The crowd contrasts Jesus' authoritative teaching with the scribes'.
+T authority-over-demons | n | 25-27 | The unclean spirit obeys his command.
+P jesus-authority; exorcism; sabbath 21
+H power-over-what-binds
+
+@ 1:29-34 | Healings in Simon's house | =peters-house-healings
+T authority-over-illness | n | 30-34 | Jesus restores Simon's mother-in-law and many other sick people.
+T authority-over-demons | n | 34 | He expels demons and forbids them to disclose his identity.
+P healing; exorcism 32,34; peter 29-30
+
+@ 1:35-39 | Prayer and wider preaching
+T proclaim-good-news | d | 38 | Jesus explains his movement to new towns by his preaching purpose.
+P prayer 35; mission 38-39; ministry-summary
+
+@ 1:40-45 | Compassion for the man with leprosy | =leper-cleansed
+T authority-over-illness | n | 41-42 | Jesus touches the man and cleanses him.
+T show-compassion | n | 41 | Mark explicitly identifies compassion behind Jesus' touch and response.
+V compassion | n | 41 |
+P healing; mercy-compassion 41; law-moses 44
+H compassion-in-action
+
+@ 2:1-12 | The roof, forgiveness and healing | =paralytic-forgiven
+T authority-to-forgive | d | 5-11 | Jesus heals to demonstrate the Son of Man's authority to forgive sins.
+T authority-over-illness | n | 11-12 | The man carries his mat out before the crowd.
+V faith | n | 5 | Jesus explicitly sees their faith
+V reverence | n | 12 | witnesses glorify God
+P healing; sins-forgiven; jesus-authority; pharisees-scribes 6-8
+H authority-contested
+
+@ 2:13-17 | Levi and the sinners' table | =levi-called
+T follow-jesus | d | 14 | Levi responds to Jesus' call by leaving the tax office.
+T welcome-outcasts | n | 15-17 | Jesus defends sharing meals with sinners rather than rejecting them.
+T came-for-sinners | d | 17 | The physician image explains the mission to sinners.
+V inclusiveness | n | 15-17 |
+P tax-collectors-sinners; meals-hospitality; calling-disciples 14
+H outsiders-respond
+
+@ 2:18-22 | The bridegroom and new wine | =fasting-new-wine
+T fasting-in-season | p | 19-20 | Fasting fits the bridegroom's coming absence, not his presence.
+T new-wine | p | 21-22 | New cloth and wine cannot simply be fitted into old containers.
+P fasting; parable-method
+H old-and-new
+
+@ 2:23-28 | The Sabbath for human beings | =sabbath-grain
+T mercy-over-ritual | d | 25-27 | Human need explains the Sabbath's purpose: it was made for people.
+T lord-of-sabbath | d | 28 | The Son of Man is lord of the Sabbath.
+P sabbath; law-moses 25-26; pharisees-scribes 24
+H mercy-over-rule
+
+@ 3:1-6 | Saving life on the Sabbath | =withered-hand
+T mercy-over-ritual | d | 4 | Jesus asks whether Sabbath observance should save life or harm it.
+T authority-over-illness | n | 5 | The withered hand is restored.
+V legalism | n | 2-6 | concern for accusation is contrasted with doing good
+V hard-heartedness | n | 5 | Jesus' grief explicitly identifies hardened hearts
+P sabbath; healing; opposition 2,6
+H mercy-over-rule
+
+@ 3:7-12 | Crowds and unclean spirits
+T authority-over-illness | n | 10 | Sick people seek Jesus because of his healings.
+T jesus-son-of-god | d | 11 | The unclean spirits identify Jesus as God's Son.
+P ministry-summary; healing 10; exorcism 11-12; crowds
+
+@ 3:13-19 | Appointment of the Twelve
+T delegates-healing | d | 14-15 | Jesus appoints the Twelve to be with him and sends them to preach and expel demons.
+P the-twelve; mission 14-15; calling-disciples 13
+
+@ 3:20-30 | Beelzebul and the Spirit | =beelzebul
+T satan-defeated | p | 23-27 | Jesus' strong-man argument explains why his deliverance is not Satan undoing himself.
+T unforgivable-sin | d | 28-30 | The warning about blaspheming the Spirit responds specifically to calling his work unclean.
+V blasphemy | d | 22,28-30 | the accusation supplies the stated context of the warning
+P exorcism; opposition; holy-spirit 29-30
+H authority-contested; power-over-what-binds 27
+
+@ 3:31-35 | Who is Jesus' family? | =true-family
+T do-gods-will | d | 35 | Those doing God's will are his brother, sister and mother.
+P jesus-family; hearing-doing 35
+H true-family
+
+@ 4:1-20 | The sower and understanding the word | =sower
+T kingdom-secrets | d | 10-13 | The mystery is given to disciples; parables distinguish understanding from unseeing hearing.
+T hear-and-keep-word | p | 14-20 | Genuine reception bears fruit rather than yielding to persecution, cares and riches.
+V receptiveness | p | 20 |
+V perseverance | p | 16-17,20 | endurance distinguishes rooted reception from shallow response
+V worldliness | p | 18-19 |
+P hearing-doing; parable-method; wealth-poverty 19; persecution 17
+H hearing-and-doing; hidden-and-revealed 10-13
+
+@ 4:21-25 | The lamp and the measure
+T attend-to-hearing | p | 21-25 | Hidden things are to come to light; attentive hearing receives more.
+P revelation; hearing-doing; parable-method
+H hidden-and-revealed
+
+@ 4:26-34 | The growing seed and mustard tree
+T kingdom-grows | p | 26-32 | The Kingdom grows beyond human control and from a tiny seed into sheltering branches.
+T kingdom-secrets | n | 33-34 | Public parables contrast with private explanation to disciples.
+P kingdom; parable-method
+H small-beginnings; hidden-and-revealed 33-34
+
+@ 4:35-41 | The storm stilled | =storm-stilled
+T authority-over-nature | n | 39-41 | Wind and sea obey Jesus' command.
+T do-not-fear | d | 40 | Jesus questions fear and the absence of faith.
+V fear | n | 38,40 |
+P nature-miracles; faith; disciples-failings 40
+H faith-vs-fear

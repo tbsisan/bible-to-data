@@ -1,0 +1,180 @@
+# Mark 9–12. Coder: Codex.
+
+@ 9:1-1 | Some will see the Kingdom's power
+T kingdom-seen-in-lifetime | d | 1 | Some present will not die before seeing God's Kingdom come with power.
+P kingdom
+
+@ 9:2-13 | Transfiguration and the rejected Elijah | =transfiguration
+T jesus-son-of-god | d | 7 | The heavenly voice calls Jesus Son and commands listening.
+T must-suffer-and-rise | d | 9,12 | Resurrection and the written suffering of the Son of Man frame the vision.
+T john-forerunner | d | 11-13 | Elijah has already come and suffered rejection; the parallel identifies the forerunner, though Mark does not name John here.
+V dullness | n | 10 | disciples question what resurrection means
+P transfiguration; passion-predictions 9,12; scripture 12-13; father-son 7
+H suffering-before-glory; slow-disciples 10
+
+@ 9:14-29 | A father's mixed faith and his son's deliverance | =boy-delivered
+T have-faith | d | 23-24 | Jesus answers the conditional request with the possibilities of faith; the father asks help for unbelief.
+T authority-over-demons | n | 25-27 | Jesus commands the spirit not to return and raises the boy.
+T prayer-for-deliverance | d | 28-29 | Jesus answers the failed disciples with dependence on prayer and, in this edition, fasting.
+V faith | n | 24 | a candid plea for help despite mixed belief
+V unbelief | d | 19,24 | unbelief is both rebuked and acknowledged
+P exorcism; faith; disciples-failings 18,28-29; prayer 29
+H power-over-what-binds; slow-disciples 18,28-29
+
+@ 9:30-32 | A second announcement of death and resurrection | =second-passion-prediction
+T must-suffer-and-rise | d | 31 | Betrayal, killing and third-day resurrection are announced together.
+V dullness | n | 32 | disciples do not understand and fear asking
+P passion-predictions; disciples-failings 32
+H suffering-before-glory; slow-disciples 32
+
+@ 9:33-37 | Rank and welcoming a child
+T serve-others | d | 35 | Whoever wants first place must become last and servant of all.
+T welcome-children | d | 36-37 | Welcoming a child in Jesus' name welcomes him and his sender.
+V pride | n | 33-35 | the corrective teaching follows argument about rank
+V service | d | 35 |
+V hospitality | d | 37 |
+P humility-greatness; children 36-37; leadership 35
+H greatness-as-service
+
+@ 9:38-50 | Outsiders, stumbling and peace
+T accept-outsiders-good | d | 38-40 | Do not stop someone doing good in Jesus' name merely because he does not follow your group.
+T reward-for-faithful | d | 41 | A cup of water offered to Christ's followers will not lose its reward.
+T no-stumbling-blocks | d | 42 | Do not lead little believers into wrongdoing.
+T remove-causes-of-sin | p | 43-48 | Hand, foot and eye imagery calls for decisive removal of stumbling causes.
+T make-peace | d | 50 | Have salt in yourselves and live at peace with one another.
+T give-drink | d | 41 | Giving a cup of water to Christ's followers is explicitly promised reward.
+V inclusiveness | d | 39-40 |
+V corrupting-others | d | 42 |
+V self-control | p | 43-48 |
+V peacemaking | d | 50 |
+P community; sin-temptation 42-48; anger-conflict 50; reward 41
+H inner-over-outer 49-50
+
+@ 10:1-12 | Marriage and divorce | =divorce-question
+T no-divorce | d | 6-12 | Do not separate the joined couple; Mark applies the remarriage warning to husband and wife and states no exception.
+V fidelity | d | 6-12 |
+P marriage-divorce; law-moses 3-9
+H tradition-vs-command 3-9
+
+@ 10:13-16 | Children welcomed | =children-welcomed
+T do-not-hinder-children | d | 14 | Jesus rebukes the obstruction and invites the children.
+T kingdom-for-lowly | d | 14-15 | Receive God's Kingdom like a child to enter it.
+V hospitality | d | 14 |
+P children; kingdom
+H reversal 14-15
+
+@ 10:17-27 | Riches and the question of life | =rich-questioner
+T give-to-poor | d | 21 | This rich questioner is told to sell and give to the poor.
+T renounce-possessions | d | 21-22 | Attachment to his possessions prevents taking up the offered discipleship.
+T follow-jesus | d | 21 | Giving is joined to Jesus' call to follow.
+T riches-endanger | p | 23-25 | Trust in wealth makes Kingdom entry harder than a camel passing a needle.
+T all-possible-with-god | d | 27 | What salvation makes impossible for humans is possible with God.
+T no-murder | d | 19 | Jesus individually names the command not to murder.
+T no-adultery | d | 19 | Jesus individually names the command not to commit adultery.
+T no-theft | d | 19 | Jesus individually names the command not to steal.
+T no-false-accusation | d | 19 | Jesus individually names the command not to give false testimony.
+T no-defraud | d | 19 | Jesus separately names the command not to defraud.
+T honor-parents | d | 19 | Jesus individually names honoring father and mother.
+V generosity | d | 21 |
+V worldliness | n | 22 |
+V adultery | d | 19 | the act is explicitly prohibited
+P wealth-poverty; eternal-life 17,26-27; discipleship-cost 21-22; law-moses 19
+H wealth-vs-kingdom
+
+@ 10:28-31 | Reward with persecution
+T reward-for-faithful | d | 29-30 | Jesus promises restored community and eternal life, explicitly with persecutions in the present.
+T kingdom-reversal | d | 31 | Many first and last exchange places.
+P discipleship-cost; reward; persecution 30
+H cost-and-reward; reversal 31
+
+@ 10:32-34 | The third passion prediction | =third-passion-prediction
+T must-suffer-and-rise | d | 33-34 | Jesus predicts condemnation, Gentile abuse, killing and third-day resurrection.
+P passion-predictions
+H suffering-before-glory
+
+@ 10:35-45 | James, John and service | =greatness-and-ransom
+T serve-others | d | 42-45 | Followers must serve rather than copy rulers who dominate people.
+T death-as-ransom | d | 45 | Jesus' own service culminates in giving his life as a ransom.
+V pride | n | 35-41 | the privileged-seat request elicits correction
+V domination | d | 42-43 |
+V service | d | 43-45 |
+P leadership; humility-greatness; discipleship-cost 38-39
+H greatness-as-service
+
+@ 10:46-52 | Bartimaeus calls out | =jericho-blind
+T have-faith | d | 52 | Jesus credits Bartimaeus' faith in his restoration.
+T authority-over-illness | n | 52 | The formerly blind man sees and follows.
+V faith | n | 47-52 | he persists despite rebuke and Jesus credits his faith
+P healing; faith; crowds 48
+H persistence-rewarded
+
+@ 11:1-11 | Arrival in Jerusalem | =entry-jerusalem
+T jesus-messiah | n | 9-10 | The entry is acclaimed as the coming Davidic kingdom.
+P entry-jerusalem; jesus-identity 9-10
+H kingship-redefined
+
+@ 11:12-19 | Fig tree and temple disruption | =temple-cleansing
+T house-of-prayer | d | 17 | God's house is to be for all nations' prayer, not robbers' shelter.
+P temple-cleansing; opposition 18; nature-miracles 12-14; israel-nations 17
+H authority-contested 17-18
+
+@ 11:20-26 | Faith, prayer and forgiveness
+T faith-moves-mountains | p | 22-23 | Jesus answers the withered tree with faith in God and the mountain image.
+T ask-in-faith | d | 24 | Believe when asking in prayer.
+T forgive-others | d | 25-26 | Forgive grievances when praying, in relation to the Father's forgiveness.
+V faith | d | 22-24 |
+V forgiveness | d | 25 |
+P prayer; forgiveness; faith
+H forgiven-forgiving 25-26
+
+@ 11:27-33 | Authority and evasive leaders | =authority-question
+V dishonesty | n | 31-33 | the calculated answer evades their actual beliefs
+V cowardice | n | 32 | fear of people prevents a candid response
+P jesus-authority; priests-elders; john-baptist 30-32
+H authority-contested
+
+@ 12:1-12 | Tenants and the rejected son | =wicked-tenants
+T prophet-rejected | p | 2-8 | Tenants abuse successive servants and kill the beloved son.
+T judgment-on-unrepentant | p | 9 | The owner removes the violent tenants and gives the vineyard to others.
+T rejected-cornerstone | d | 10-11 | The rejected stone becomes the chosen cornerstone.
+V violence | p | 3-8 |
+V greed | p | 7 | the heir is killed to seize the inheritance
+P parable-method; opposition 12; scripture 10-11; judgment 9
+H prophets-rejected; reckoning 9
+
+@ 12:13-17 | Caesar's due | =caesar-tax
+T render-caesar | d | 16-17 | Give Caesar what belongs to Caesar.
+T render-to-god | d | 17 | Separately, give God what belongs to God.
+V hypocrisy | n | 13-15 | Jesus explicitly names the trap's hypocrisy
+P taxes-state; pharisees-scribes; herod-rome
+
+@ 12:18-27 | The dead will rise | =resurrection-question
+T resurrection-of-dead | d | 24-27 | Resurrection is not earthly marriage continued; God is God of the living.
+P resurrection-dead; scripture 26; marriage-divorce 19-25; priests-elders 18
+
+@ 12:28-34 | The greatest commandments | =greatest-commandments
+T love-god | d | 29-30 | Love the one God with all heart, soul, mind and strength.
+T love-neighbor | d | 31-34 | Love neighbor as self; Jesus affirms the scribe's priority of these over sacrifices.
+V devotion | d | 30 |
+V love | d | 31-33 |
+P love; law-moses; worship 29-33
+H love-as-fulfillment; mercy-over-rule 33-34
+
+@ 12:35-37 | David's Lord | =davids-lord
+T david-lord | d | 35-37 | David's own address to the Messiah as Lord complicates simple descent.
+P jesus-identity; scripture
+
+@ 12:38-40 | Honor-seeking and exploited widows
+T no-status-seeking | d | 38-39 | Beware teachers who seek public greetings and privileged places.
+T do-not-exploit | d | 40 | Exploiting widows under cover of prayer brings greater condemnation.
+V pride | d | 38-39 |
+V hypocrisy | d | 40 |
+V injustice | d | 40 |
+P leadership; hypocrisy; justice 40; prayer 40
+H true-and-false-piety
+
+@ 12:41-44 | The widow's costly offering | =widows-offering
+T sacrificial-giving | d | 43-44 | Jesus measures the widow's two coins against her whole livelihood, not rich donors' totals.
+V generosity | n | 42-44 | the narrator's action is interpreted by Jesus' comparison
+P giving; wealth-poverty; temple
+H reversal

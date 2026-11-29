@@ -1,0 +1,84 @@
+{
+  "status": "proposal-only",
+  "basis": "One primary home per existing conduct teaching. Shadow counts use the currently published evidence; proposed item corrections are NOT applied. Not an explorer build input.",
+  "families": [
+    {
+      "label": "Love & compassion",
+      "rule": "Seek someone's good, relieve a need, open access, or safeguard someone in a weaker position. An action being loving in a general sense is not enough.",
+      "branches": [
+        {
+          "label": "Neighbor-love & mercy",
+          "rule": "Whose good should I seek, and how should I regard them? Includes goodwill across enmity, general calls for mercy and choosing leniency. Not a second home for every kind act.",
+          "codes": ["love-neighbor", "neighbor-without-borders", "love-enemies", "bless-persecutors", "golden-rule", "love-one-another", "lay-down-life-friends", "show-mercy"]
+        },
+        {
+          "label": "Compassion & practical help",
+          "rule": "Respond to suffering or give someone concrete help: food, clothing, drink, presence, rest, gifts or loans. The aid is the point; no generic compassion credit just because aid is given.",
+          "codes": ["show-compassion", "feed-hungry", "give-drink", "clothe-needy", "visit-sick", "visit-prisoners", "give-to-poor", "give-to-askers", "lend-willingly", "lend-without-return", "allow-needed-rest"]
+        },
+        {
+          "label": "Welcome & belonging",
+          "rule": "Whom do I receive, invite, or stop excluding? Includes access to the group or its work. A meal belongs here when the teaching turns on the guest list, not hunger.",
+          "codes": ["welcome-strangers", "welcome-outcasts", "welcome-children", "host-those-who-cannot-repay", "accept-outsiders-good"]
+        },
+        {
+          "label": "Protecting the vulnerable",
+          "rule": "Do not use an advantage to prey on, burden, or lead into wrongdoing those with less power. Being poor, sick, or young does not by itself put a passage here.",
+          "codes": ["do-not-exploit", "no-heavy-burdens", "no-stumbling-blocks"]
+        }
+      ]
+    },
+    {
+      "label": "Nonviolence, forgiveness & repair",
+      "rule": "Restrain aggression and retaliation, release a grievance, or repair a damaged relationship. Restitution repairs a prior wrong; it is not a gift.",
+      "codes": ["no-murder", "renounce-violence", "no-retaliation", "no-destructive-anger", "no-insults", "make-peace", "forgive-others", "reconcile-quickly", "restore-offender", "restitution", "waive-rights-for-peace"]
+    },
+    {
+      "label": "Justice & fair dealing",
+      "rule": "Judge or refrain from judging fairly, protect what is due to others, and meet civil obligations. A false charge harms the accused; general truth-telling has its own home.",
+      "codes": ["practice-justice", "do-not-judge", "examine-self-first", "judge-justly", "hear-before-judging", "refuse-injustice", "no-false-accusation", "no-extortion", "no-defraud", "no-theft", "render-caesar"]
+    },
+    {
+      "label": "Humility & service",
+      "rule": "How to use or forgo rank, regard others without contempt, and lead by serving. Distinguish the disposition of leaders from a specific prohibition on abusing dependents.",
+      "codes": ["humble-yourself", "childlike-humility", "no-status-seeking", "serve-others", "do-not-despise", "duty-without-credit", "be-gentle"]
+    },
+    {
+      "label": "Possessions & stewardship",
+      "rule": "How to hold, value, charge for, or responsibly use resources entrusted to you. Recipient-focused aid goes under practical help; taking someone else's due goes under justice.",
+      "codes": ["faithful-stewardship", "no-hoarding", "no-greed", "sacrificial-giving", "wealth-for-others", "be-content", "give-without-payment"]
+    },
+    {
+      "label": "Truthfulness & integrity",
+      "rule": "Speak honestly, honor trust and make actions match professions. Includes the contrast between doing visible good for a purpose and performing goodness for admiration.",
+      "codes": ["speak-truthfully", "avoid-oaths", "no-deceit", "no-show-piety", "no-hypocrisy", "deeds-not-words", "no-betrayal", "words-accountable", "salt-light"]
+    },
+    {
+      "label": "Marriage, sexuality & family duties",
+      "rule": "Sexual conduct, marriage bonds and obligations to one's family. Welcoming any child is not a parental duty. Divorce/remarriage does not increment adultery.",
+      "codes": ["no-adultery", "no-lust", "no-sexual-immorality", "no-divorce", "honor-parents"]
+    },
+    {
+      "label": "Motives & self-discipline",
+      "rule": "Cultivate one's own moral desires and resist or turn from wrongdoing. Distinguish governing oneself from evaluating another person's claims.",
+      "codes": ["heart-source", "pure-heart", "remove-causes-of-sin", "reject-evil-intentions", "no-envy", "stop-wrongdoing", "seek-righteousness", "be-innocent"]
+    },
+    {
+      "label": "Discernment & moral priorities",
+      "rule": "What to put first when duties appear to conflict, how to evaluate a teacher or claim, or how to choose a wise course. Do not convert a rule-priority argument into an extra act of compassion.",
+      "codes": ["mercy-over-ritual", "commands-over-tradition", "weightier-matters", "discern-moral-urgency", "test-by-fruits", "good-fruit", "wisdom-vindicated", "beware-corrupt-teaching", "sound-spiritual-sight", "be-shrewd", "avoid-folly", "discern-receptivity"]
+    }
+  ],
+  "proposed_exits": [
+    {
+      "label": "God & faith: allegiance and obedience",
+      "rule": "The obligation itself is God-directed. Named people-facing actions in the same passage retain separate conduct codes.",
+      "codes": ["cannot-serve-money", "renounce-possessions", "keep-commandments"]
+    },
+    {
+      "label": "God & faith: kingdom entry or reversal",
+      "rule": "Three items concern the rich entering the kingdom. The fourth (Luke 6:24–25) is a woe, not an entry saying; review against existing reversal evidence rather than transferring it blindly.",
+      "codes": ["riches-endanger"]
+    }
+  ]
+}

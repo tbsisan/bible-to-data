@@ -2,12 +2,18 @@
   "title": "Bible to Data",
   "slug": "bible-to-data",
   "status": "active",
-  "stage": "local-clustering-pilot",
+  "stage": "gospel-reader-taxonomy-live",
   "priority": 4,
   "owner": "incubator",
-  "next_action": "review_luke_12_local_clusters_in_blind_ranker_and_calibrate_similarity_threshold",
-  "last_pass_type": "local-teaching-clustering-pilot",
-  "last_updated": "2026-07-20T00:00:00Z",
-  "tags": ["bible", "text-analysis", "religion", "dataset", "culture"],
+  "next_action": "try_reader_findability_tasks_on_live_primary_shelves_and_see_also_routes",
+  "last_pass_type": "implement_reader_taxonomy_and_reviewed_evidence",
+  "last_updated": "2026-11-26T05:16:00Z",
+  "tags": [
+    "bible",
+    "text-analysis",
+    "religion",
+    "dataset",
+    "culture"
+  ],
   "verdict": "pursue"
 }

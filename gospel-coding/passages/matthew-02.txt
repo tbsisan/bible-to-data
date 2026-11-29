@@ -1,0 +1,200 @@
+# Matthew 5–7. Coder: Codex, reading WEB source directly.
+
+@ 5:1-12 | Blessings on the lowly, merciful and persecuted
+T kingdom-for-lowly | d | 3,10 | The Kingdom belongs to the poor in spirit and those persecuted for righteousness.
+T comfort-mourners | d | 4 | Those who mourn are promised comfort.
+T be-gentle | d | 5 | The gentle are blessed and promised the earth.
+T seek-righteousness | d | 6 | Those who hunger for righteousness will be filled.
+T show-mercy | d | 7 | Those who show mercy will receive mercy.
+T pure-heart | d | 8 | The pure in heart are promised sight of God.
+T make-peace | d | 9 | Peacemakers are blessed as God's children.
+T endure-persecution | d | 11-12 | Rejoice when falsely reproached for Jesus; the prophets suffered likewise.
+T reward-for-faithful | d | 10-12 | Persecution for righteousness and Jesus carries heavenly reward.
+V humility | d | 3 | poverty of spirit
+V gentleness | d | 5 |
+V mercy | d | 7 |
+V integrity | d | 8 | purity of heart
+V peacemaking | d | 9 |
+V perseverance | d | 10-12 |
+P kingdom 3,10; mercy-compassion 7; persecution 10-12; reward 4-12; humility-greatness 3,5
+H reversal 3-12; cost-and-reward 10-12
+
+@ 5:13-16 | Salt and light
+T salt-light | p | 13-16 | Disciples should do visible good so others glorify their Father, not hide their light.
+P hearing-doing; community; god-father 16
+H hearing-and-doing 13-16
+
+@ 5:17-20 | Fulfillment of the law
+T law-fulfilled | d | 17-18 | Jesus fulfills rather than abolishes the Law and Prophets.
+T keep-commandments | d | 19 | Practice and teach the commandments rather than breaking them.
+T do-gods-will | d | 20 | Kingdom entry requires righteousness exceeding that of scribes and Pharisees.
+P law-moses; scripture 17-18; kingdom 19-20
+H old-and-new 17-20
+
+@ 5:21-26 | Anger and reconciliation
+T reconcile-quickly | d | 23-26 | Seek reconciliation before offering a gift, and settle with an adversary quickly.
+T no-murder | d | 21 | The prohibition of murder is explicitly recalled before Jesus addresses anger.
+T no-destructive-anger | d | 22 | Jesus warns against anger toward a brother; this edition includes the qualification without a cause.
+T no-insults | d | 22 | Contemptuous insults against a brother are separately warned against.
+V anger | d | 22 | anger and degrading insults
+V peacemaking | d | 23-25 |
+P anger-conflict; judgment 21-22,25-26; worship 23-24
+H inner-over-outer 21-24
+
+@ 5:27-30 | Lust and removing occasions of sin
+T remove-causes-of-sin | p | 29-30 | The eye and hand sayings demand decisive removal of what causes wrongdoing, using bodily-loss imagery.
+T no-adultery | d | 27 | The command not to commit adultery is explicitly recalled.
+T no-lust | d | 28 | Looking with adulterous intent is treated as adultery in the heart.
+V self-control | p | 29-30 |
+V lust | d | 28 | adulterous intent in the gaze
+V adultery | d | 27 | the act is explicitly prohibited
+P marriage-divorce 27-28; sin-temptation 29-30; judgment 29-30
+H inner-over-outer 27-28
+
+@ 5:31-32 | Divorce and remarriage
+T no-divorce | d | 31-32 | Divorce exposes spouses to adultery; Matthew states an exception for sexual immorality.
+V fidelity | d | 31-32 |
+P marriage-divorce; law-moses 31
+
+@ 5:33-37 | Truthfulness without oaths
+T speak-truthfully | d | 37 | Let yes mean yes and no mean no.
+T avoid-oaths | d | 34-36 | Jesus separately instructs hearers not to swear by heaven, earth, Jerusalem or their own head.
+V honesty | d | 37 |
+P oaths; honesty-speech
+H inner-over-outer 33-37
+
+@ 5:38-42 | Non-retaliation and openhanded giving
+T no-retaliation | d | 38-41 | Do not answer harm with equivalent harm; turn the cheek and go the extra mile.
+T give-to-askers | d | 42 | Give to the person who asks for help.
+T lend-willingly | d | 42 | Do not turn away someone who wants to borrow; this verse does not explicitly waive repayment.
+V nonviolence | d | 39-41 |
+V generosity | d | 40-42 |
+P violence-retaliation 38-41; giving 40-42; law-moses 38
+H old-and-new 38-39
+
+@ 5:43-48 | Love beyond friends
+T love-enemies | d | 43-47 | Love enemies rather than loving only those who love you.
+T do-good-to-enemies | d | 44 | Do good to those who hate you.
+T god-merciful | d | 45 | The Father gives sun and rain to evil and good alike.
+T bless-persecutors | d | 44 | Bless those who curse you.
+T pray-for-persecutors | d | 44 | Pray for those who mistreat and persecute you.
+V love | d | 44-47 | goodwill beyond one's own circle
+V inclusiveness | d | 46-47 | greeting more than one's friends
+P love; god-father 45,48; prayer 44
+H reciprocity 46-47
+
+@ 6:1-4 | Giving without display
+T no-show-piety | d | 1-4 | Give without public fanfare or seeking praise; the Father sees what is secret.
+V hypocrisy | d | 2 | public giving to win honor
+V integrity | d | 3-4 | giving unseen
+P giving; hypocrisy; reward 1-4
+H true-and-false-piety; hidden-and-revealed 4
+
+@ 6:5-13 | Prayer without performance
+T no-show-piety | d | 5-6 | Pray to the Father rather than performing prayer for onlookers.
+T god-father-cares | d | 8 | The Father knows needs before they are voiced.
+T avoid-empty-prayer | d | 7-8 | Do not rely on vain repetitions or many words, as though the Father did not know your needs.
+T pray-to-father | d | 6,9 | Pray to God as your Father rather than perform for an audience.
+T pray-hallowed-name | d | 9 | Pray that the Father's name be kept holy.
+T pray-kingdom | d | 10 | Pray for God's Kingdom to come.
+T pray-gods-will | d | 10 | Pray for God's will to be done on earth as in heaven.
+T pray-daily-bread | d | 11 | Ask God for today's daily bread.
+T pray-forgiveness | d | 12 | Ask for forgiveness of debts in the context of forgiving one's own debtors.
+T forgive-others | d | 12 | The model prayer expresses forgiving one's own debtors alongside the request for forgiveness.
+T pray-against-temptation | d | 13 | Pray not to be brought into temptation.
+T pray-deliverance-from-evil | d | 13 | Pray for deliverance from the evil one.
+V hypocrisy | d | 5 |
+V prayerfulness | d | 6,9-13 |
+P prayer; god-father 6,8-9; hypocrisy 5; kingdom 10; sins-forgiven 12
+H true-and-false-piety 5-8
+
+@ 6:14-15 | Giving and receiving forgiveness
+T forgive-others | d | 14-15 | Forgive others' trespasses; withholding forgiveness is incompatible with receiving the Father's forgiveness.
+V forgiveness | d | 14 |
+V unforgiveness | d | 15 |
+P forgiveness; sins-forgiven
+H forgiven-forgiving
+
+@ 6:16-18 | Fasting without display
+T no-show-piety | d | 16-18 | Fast without disfiguring your face to advertise it; the Father sees in secret.
+V hypocrisy | d | 16 |
+V integrity | d | 17-18 |
+P fasting; hypocrisy; reward 18
+H true-and-false-piety
+
+@ 6:19-21 | Treasure and the heart
+T no-hoarding | d | 19-21 | Do not accumulate vulnerable earthly treasure; where treasure is, the heart follows.
+T seek-kingdom-first | d | 20-21 | Invest in treasure in heaven rather than earthly stores.
+P wealth-poverty; discipleship-cost 20-21
+H wealth-vs-kingdom
+
+@ 6:22-23 | The eye and inner light
+T sound-spiritual-sight | p | 22-23 | A sound eye fills the body with light, while an evil eye leaves it dark.
+P light-darkness; hearing-doing
+H inner-over-outer
+
+@ 6:24-34 | Two masters and anxiety about provision
+T cannot-serve-money | d | 24 | A person cannot serve God and wealth as rival masters.
+T do-not-worry | d | 25-32,34 | Do not be consumed by worries about food, clothing and tomorrow; trust the Father's care.
+T god-father-cares | p | 26-30 | The Father feeds birds and clothes flowers, valuing people more than these.
+T seek-kingdom-first | d | 33 | Seek God's Kingdom and righteousness first.
+V worldliness | d | 24 | divided loyalty to wealth
+V anxiety | d | 25-34 | worrying over daily provision
+V faith | d | 30-33 | trust in the Father's provision
+P wealth-poverty 24; anxiety 25-34; god-father 26,30,32; kingdom 33
+H wealth-vs-kingdom 24; faith-vs-fear 25-34
+
+@ 7:1-5 | Judgment and self-examination
+T do-not-judge | d | 1-2 | Do not condemn others; the same judgment and measure will return to you.
+T examine-self-first | p | 3-5 | Remove your own beam before trying to remove another person's speck.
+T measure-for-measure | d | 2 | Your measure for others becomes the measure applied to you.
+V judgmentalism | d | 1-2 |
+V hypocrisy | p | 3-5 |
+P judging; hypocrisy 5
+H reciprocity 1-2; inner-over-outer 3-5
+
+@ 7:6-6 | Discretion with what is holy
+T discern-receptivity | p | 6 | Do not hand sacred things to those pictured as trampling and attacking.
+V prudence | p | 6 |
+P hearing-doing; mission
+
+@ 7:7-11 | Asking the Father
+T pray-persistently | d | 7-8 | Ask, seek and knock, expecting a response.
+T god-father-cares | p | 9-11 | The heavenly Father gives good things more surely than imperfect human parents.
+V prayerfulness | d | 7-8 |
+V faith | p | 9-11 |
+P prayer; god-father 9-11
+H persistence-rewarded 7-8
+
+@ 7:12-14 | Reciprocity and the narrow way
+T golden-rule | d | 12 | Treat others as you wish them to treat you; this sums up the Law and Prophets.
+T narrow-gate | p | 13-14 | Enter the narrow gate leading to life rather than the broad way to destruction.
+P love 12; law-moses 12; eternal-life 13-14; discipleship-cost 13-14
+H love-as-fulfillment 12
+
+@ 7:15-20 | Recognizing false prophets
+T test-by-fruits | p | 15-20 | Evaluate prophets by their fruit, not their harmless-looking exterior.
+T good-fruit | p | 16-20 | Good and bad trees illustrate how conduct reveals character.
+V prudence | p | 15-20 |
+P hearing-doing; judging; sin-temptation 15-20
+H inner-over-outer
+
+@ 7:21-23 | Profession without obedience
+T deeds-not-words | d | 21-23 | Calling Jesus Lord and claiming mighty works cannot substitute for doing what is right.
+T do-gods-will | d | 21-23 | Kingdom entry belongs to those doing the Father's will, not those merely invoking Jesus.
+V disobedience | d | 21-23 |
+P hearing-doing; kingdom 21; judgment 22-23
+H hearing-and-doing
+
+@ 7:24-27 | Builders who hear and act
+T deeds-not-words | p | 24-27 | Hearing without acting is like building on sand rather than rock.
+T hear-and-keep-word | p | 24-27 | Put Jesus' words into practice so that life withstands testing.
+V prudence | p | 24-25 |
+V folly | p | 26-27 |
+V obedience | p | 24-25 |
+P hearing-doing; discipleship-cost
+H hearing-and-doing
+
+@ 7:28-29 | The crowd hears authority
+T authority-in-teaching | n | 28-29 | The crowd distinguishes Jesus' authoritative teaching from that of the scribes.
+P jesus-authority; crowds

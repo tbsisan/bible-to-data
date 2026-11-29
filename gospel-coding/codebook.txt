@@ -1,0 +1,677 @@
+# Gospel coding codebook (v2)
+#
+# Section headers:
+#   [T world <family>] Label | description      conduct teachings: how to treat people and the world
+#   [T god/doctrine <family>] Label | desc      what the text says about God, Jesus, the kingdom, salvation
+#   [T god/devotion <family>] Label | desc      what humans owe God: faith, prayer, repentance, allegiance
+#   [V virtue/world] [V virtue/god] [V vice/world] [V vice/god]
+#   [P <group>] Label                           topics (subject index)
+#   [H] Themes                                  cross-cutting relational motifs
+# Code lines:  id | Label | optional description
+#
+# Realm test for teachings: would the guidance still make sense, as a way of
+# treating people, possessions, power or oneself, to a reader who does not
+# share the theology? Yes -> world. If its content is who God/Jesus is, what
+# God does, or what a person owes God directly -> god.
+#
+# Atomic-counting rule (user decision, 2026-11-17): when a passage names
+# independent duties or wrongdoings, code each supported item separately.
+# A generic instruction or principle may remain when stated in its own
+# right, but must not substitute for the named items. Do not infer every
+# conceivable child from a broad code or split an inseparable condition.
+# Adultery counts exclude divorce/remarriage applications by user choice;
+# preserve those source statements under no-divorce without rewriting them.
+
+# ───────────────────────── TEACHINGS: HOW TO LIVE ─────────────────────────
+#
+# Reader taxonomy: each conduct teaching has one primary shelf.
+# Alternate routes are in teaching-hierarchy.json and never add weight.
+
+# Family: Love & compassion
+
+[T world neighbor] Loving neighbors & enemies | Whose good should I seek, even when I am mistreated?
+love-neighbor | Love your neighbor as yourself.
+show-mercy | Be merciful. | A general call to mercy does not by itself imply an offense to forgive or a specific act of relief.
+neighbor-without-borders | Be a neighbor to whoever needs you, across ethnic and religious lines.
+golden-rule | Treat others the way you want to be treated.
+love-one-another | Love one another as Jesus loved you.
+lay-down-life-friends | Self-giving for friends is the greatest expression of love. | Jesus' example is not an instruction to seek self-destruction.
+love-enemies | Love your enemies. | The attitude itself. Doing good to them, blessing them and praying for them are separately named duties with their own codes.
+do-good-to-enemies | Do good to those who hate you. | Named beside love, blessing and prayer in Matthew 5:44 and Luke 6:27, 35.
+bless-persecutors | Bless those who curse or mistreat you. | A distinct response within the enemy-love instructions.
+pray-for-persecutors | Pray for those who mistreat or persecute you. | Its object is the enemy, so it sits with the other enemy-love duties rather than under Prayer. Jesus' prayer for his executioners is coded here, not also as love-enemies.
+
+[T world help] Helping people in need | Relieve suffering or meet a need with food, clothing, visits, gifts, rest or loans.
+show-compassion | Show compassion: be moved by suffering and act to relieve it. | Look for named compassion or commended relief, not just the fact of a cure. The Samaritan shows mercy by tending the injured man.
+feed-hungry | Give food to those who lack it. | Count explicit instructions or evaluatively marked care, not every mention of food or every miracle.
+give-drink | Give drink to those who need it. | Includes the commended cup of water; not metaphorical living water.
+clothe-needy | Give clothing to those who lack it.
+visit-sick | Visit those who are sick. | Visitation is distinct from miraculous healing authority.
+visit-prisoners | Visit those who are imprisoned. | Being imprisoned is not by itself an instruction to visit prisoners.
+give-to-poor | Give generously to the poor and share with those in need. | Do not add this beside specifically named gifts of food or clothing in the same saying.
+give-to-askers | Give to people who ask for help.
+give-generously | Give generously. | In Luke 6:38 the direction to give is linked to the measure returned; it does not specify a recipient or promise a financial return.
+lend-willingly | Do not turn away someone who asks to borrow. | Matthew 5:42 does not explicitly waive repayment.
+lend-without-return | Lend without expecting repayment. | Luke's stronger instruction remains distinct from willingness to lend.
+allow-needed-rest | Make room for needed rest amid demanding work. | Jesus' specific invitation to exhausted returning apostles, not withdrawal from care.
+
+[T world welcome] Welcoming people in | Receive people who might otherwise be left outside the home, table or group.
+welcome-strangers | Welcome and shelter strangers. | Do not infer strangers from every meal or mission visit.
+host-those-who-cannot-repay | Invite the poor and disabled, who cannot repay you. | The teaching turns on the guest list, so it is welcome rather than material giving.
+welcome-outcasts | Welcome sinners and outcasts instead of shunning them.
+welcome-children | Receive a child in Jesus' name. | Receiving the least. Distinct from letting children come to Jesus.
+do-not-hinder-children | Do not keep children from coming to Jesus. | The blessing scene. Distinct from receiving a child in Jesus' name.
+accept-outsiders-good | Do not stop someone doing good just because they are not in your group.
+
+[T world protect] Protecting the vulnerable | Do not prey on, burden, abuse or mislead people who depend on others.
+do-not-exploit | Do not exploit the vulnerable for gain. | Devouring widows' houses. Temple trading is not coded here: the cited verses name no victim.
+no-abusing-dependents | Do not mistreat people placed under your authority. | The steward who beats fellow servants while the master is away.
+no-heavy-burdens | Do not load others with burdens you will not help carry.
+no-stumbling-blocks | Do not lead others, especially the vulnerable, into sin.
+
+# Family: Conflict, violence & forgiveness
+
+[T world harm] Anger, violence & retaliation | Curb anger and violence; do not repay harm with harm.
+no-murder | Do not murder. | Not a ban inferred from every account of death, lawful punishment, or a hypothetical threat.
+no-destructive-anger | Do not harbor destructive anger toward others. | Preserve the source's without-a-cause qualification in Matthew 5:22.
+no-insults | Do not use contemptuous insults against others.
+no-retaliation | Do not retaliate; answer wrong with good.
+renounce-violence | Put away the sword rather than defend Jesus by violence. | Arrest-scene instructions; retain their setting rather than make an unrestricted rule about every possible use of force.
+
+[T world repair] Mercy, forgiveness & making peace | Spare, forgive, reconcile or take action to end a quarrel.
+spare-others | Spare someone disgrace, condemnation or a debt. | A person can be spared without being guilty of an offense.
+restore-relationship | Welcome someone back and restore the relationship. | The father embraces his returning son and restores him to the household in Luke 15.
+forgive-others | Forgive those who wrong you, as often as it takes.
+make-peace | Be a peacemaker; live at peace with one another.
+reconcile-quickly | Make things right quickly with anyone you have wronged or quarreled with.
+restore-offender | Confront a wrongdoer privately and patiently, aiming to win them back.
+waive-rights-for-peace | Sometimes waive an exemption to avoid needlessly causing offense. | The temple-tax episode is not the separate teaching about Caesar.
+
+# Family: Justice, power & fair dealing
+
+[T world property] Theft, fraud & repayment | Do not take what belongs to others; repay what was wrongly taken.
+no-theft | Do not steal.
+no-defraud | Do not defraud or take more than is due.
+no-extortion | Do not extort from others. | Coercive taking is distinct from fraud or overcharging.
+restitution | Pay back what you have taken wrongly.
+
+[T world fairness] Fair judgment & civic duties | Give a fair hearing, refuse unjust punishment and meet civic duties.
+practice-justice | Practice justice and fair treatment.
+judge-justly | Judge justly rather than by appearances. | Not equivalent to refusing all judgment.
+hear-before-judging | Hear a person's account and establish what they did before judging them. | Nicodemus' appeal to fair hearing in John 7.
+refuse-injustice | Do not consent to unjust judgment or punish without a substantiated wrong. | Includes the righteous Joseph's dissent and Jesus' challenge to an unwarranted blow.
+render-caesar | Give civil authorities what is owed them. | God's due is a separate God-facing instruction, not part of this conduct code's weight.
+
+# Family: Honesty & integrity
+
+[T world speech] Telling the truth | Truthfulness in speech, testimony, accusations and promises.
+speak-truthfully | Speak truthfully; let your yes mean yes. | Avoiding oaths is a separate instruction, not a condition inferred everywhere truthfulness appears.
+avoid-oaths | Do not swear oaths to establish your word. | Matthew 5's instruction is separate from the command to speak truthfully.
+no-deceit | Do not practice deceit.
+no-false-accusation | Do not accuse falsely or bear false witness. | False accusation/testimony is distinct from general truthfulness and from financial extortion.
+no-blasphemy | Do not slander or revile others. | WEB says “blasphemies” or “blasphemy” in these vice lists. Slander is the reading used here, not the wording of this translation.
+words-accountable | Watch your words; you will answer for what you say.
+
+[T world trust] Keeping faith & practicing what you preach | Honor trust and let actions match what you profess.
+no-betrayal | Do not betray an innocent person or someone who trusts you. | Narrative blame and confessed wrongdoing, not every hostile encounter.
+do-not-neglect-faith | Do not neglect faithfulness. | WEB says “faith” in Matthew 23:23 alongside justice and mercy; faithfulness is the interpretive reading used here.
+deeds-not-words | Act on what you hear; deeds count, not words or professions.
+no-hypocrisy | Do not be a hypocrite: let your conduct match what you profess.
+no-show-piety | Do not perform religious acts to win public admiration. | One motive-related principle across giving, prayer and fasting, not three unspoken obligations to perform them.
+
+# Family: Humility & service
+
+[T world service] Serving rather than seeking status | Forfeit rank, share credit, serve and act gently.
+serve-others | Greatness means serving: be the servant of all instead of lording it over others.
+no-status-seeking | Do not chase titles, honors, and places of prestige.
+humble-yourself | Humble yourself; whoever exalts himself will be humbled.
+childlike-humility | Become humble like a little child.
+be-gentle | Be gentle rather than domineering. | The gentle inherit the earth; not the same promise as peacemaking.
+duty-without-credit | Do your duty without expecting thanks or credit.
+
+[T world contempt] Not condemning or looking down on others | Examine your own faults instead of condemning others or blaming sufferers.
+do-not-judge | Do not judge or condemn others.
+examine-self-first | Face your own faults before correcting someone else's.
+do-not-despise | Do not look down on others or count yourself better than them.
+suffering-not-guilt | Do not assume that people who suffer are worse sinners. | Luke 13:1–5 and John 9:2–3 reject blaming victims for their suffering.
+
+# Family: Money, possessions & stewardship
+
+[T world money] Money, possessions & stewardship | How to hold possessions, value a gift and look after what is entrusted to you.
+no-greed | Guard against greed and covetousness.
+no-hoarding | Do not pile up wealth for yourself. | Hoarding is distinct from the explicit warning against covetous desire.
+be-content | Be content with your wages rather than seeking gain through abuse. | John's instruction to soldiers in Luke 3.
+cannot-serve-money | You cannot serve both God and money.
+riches-endanger | Wealth is a danger: it is hard for the rich to enter God's kingdom.
+renounce-possessions | Be ready to give up your possessions.
+faithful-stewardship | Use what you are entrusted with faithfully and productively.
+sacrificial-giving | The worth of a gift is measured by what it costs the giver.
+wealth-for-others | Use wealth to benefit others and form relationships. | Trustworthiness with entrusted money is counted separately under faithful-stewardship.
+give-without-payment | Share freely what you have freely received. | In Matthew 10 the instruction concerns the Twelve's healing mission.
+
+# Family: Marriage, sex & family
+
+[T world family] Marriage, sex & family | Sexual conduct, marriage, singleness and duties to your family.
+honor-parents | Honor and provide for your parents.
+no-adultery | Do not commit adultery. | Count explicit prohibitions and condemned vice lists. By user decision, do not roll divorce/remarriage applications into this code; preserve lust as a separate instruction.
+no-divorce | Honor marriage; divorce and remarriage are restricted. | Preserve each Gospel's exceptions, conditions and adultery wording. User counting choice: these applications do not add to no-adultery.
+no-lust | Do not cultivate illicit sexual desire. | Matthew's adulterous intent and Mark's condemned lustful desires; not a claim that all sexual attraction is wrong.
+no-sexual-immorality | Avoid sexual wrongdoing. | Preserve the source's generic sexual sins separately from specifically named adultery and lust; no invented list of acts.
+celibacy-gift | Celibacy for the Kingdom is a calling some can receive, not a requirement for everyone. | Matthew 19 distinguishes different circumstances rather than prescribing bodily harm.
+
+# Family: Character & self-control
+
+[T world character] Character & self-control | Examine motives, resist wrongdoing and practice self-discipline.
+heart-source | Guard your heart: evil comes from within, not from outward impurity.
+pure-heart | Be pure in heart. | Matthew's blessing promises sight of God.
+reject-evil-intentions | Reject evil intentions.
+no-envy | Do not begrudge another's good. | Mark's evil-eye figure and Matthew's resentment of generosity; keep the source expression visible.
+sound-spiritual-sight | Guard the inner light by attending to how you see. | The eye-as-lamp figure; its precise sense is interpretive.
+good-fruit | A person is known by their fruit: good character shows in good deeds.
+remove-causes-of-sin | Deal ruthlessly with whatever leads you into wrongdoing.
+stop-wrongdoing | Turn away from wrongdoing. | Includes condemned wickedness and instructions after help or mercy; not a claim that every illness is caused by sin.
+avoid-drunkenness | Guard against drunkenness. | Preserve the warning about dulled vigilance and the abusive steward’s conduct; do not infer drunkenness from an ordinary meal.
+seek-righteousness | Hunger and thirst for righteousness. | Desire righteousness rather than accepting wrongdoing.
+salt-light | Be salt and light: let your good deeds be seen and do good to the world.
+keep-commandments | Keep God's commandments. | Use only for an explicit general instruction; also code every command actually named. Never infer unspecified commands.
+
+# Family: Wisdom & moral priorities
+
+[T world priorities] When rules conflict with people's needs | Weigh competing obligations when rules and traditions displace human needs.
+mercy-over-ritual | Put human need above ritual and Sabbath rules. | A priority between duties. Not itself an act of compassion unless the text names one.
+commands-over-tradition | Do not let religious tradition cancel basic moral duties.
+weightier-matters | Do not let minor observances displace weightier obligations. | This priority principle does not substitute for individually named justice, mercy, faith or love of God.
+
+[T world discernment] Discernment in everyday decisions | Test teachings and choose a wise, harmless course.
+be-shrewd | Act with practical wisdom and discernment. | The innocence instruction in Matthew 10 is counted separately.
+be-innocent | Be harmless rather than do wrong in pursuing your mission.
+avoid-folly | Reject foolish conduct.
+test-by-fruits | Judge teachers and leaders by the fruit of their lives.
+beware-corrupt-teaching | Beware of teaching that corrupts understanding and conduct. | Yeast of the Pharisees and Sadducees.
+discern-receptivity | Exercise discretion with what is precious or sacred. | The dogs-and-pearls warning; do not identify real populations with its animals.
+
+# ───────────────────────── TEACHINGS: GOD & FAITH (doctrine) ─────────────────────────
+
+[T god/doctrine jesus-identity] Who Jesus is | Claims about Jesus's identity and relation to God.
+jesus-messiah | Jesus is the Messiah, the promised king.
+jesus-son-of-god | Jesus is the Son of God.
+jesus-divine-word | Jesus is the eternal Word who became flesh. | The Father–Son unity claim is a separate code.
+jesus-sent-by-father | Jesus is sent by the Father and speaks and acts on the Father's authority.
+jesus-reveals-father | Jesus makes the Father known; to see him is to see the Father.
+jesus-greater | Jesus is greater than the prophets, the patriarchs, and the temple.
+jesus-gives-life | Jesus is the source of life: bread of life, living water, resurrection.
+jesus-light | Jesus is the light of the world.
+jesus-good-shepherd | Jesus is the good shepherd who knows and lays down his life for his sheep.
+jesus-only-way | Jesus is the way to the Father.
+
+# Added during direct Codex source coding, 2026-11-16.
+word-creator | All things were made through the Word. | John's creation claim is distinct from the incarnation claim.
+honor-son | Honor the Son as you honor the Father. | Distinct from the knowledge/revelation claim.
+witnesses-to-jesus | John's witness, Jesus' works, the Father and Scripture testify to Jesus. | Specific testimony claims, not a command that all people must supply miracles.
+before-abraham | Jesus claims existence before Abraham with the words I AM. | Preserve the distinctive preexistence claim.
+father-son-one | Jesus and the Father are one and mutually indwell. | Separate from the prologue's Word/incarnation claims.
+david-lord | The Messiah is David's Lord, not merely his descendant. | The psalm argument retains its distinct claim.
+
+[T god/doctrine jesus-authority] Jesus's authority & power | What Jesus is shown able to do.
+authority-in-teaching | Jesus teaches with unique authority, and his words endure.
+authority-to-forgive | Jesus has authority to forgive sins.
+authority-over-illness | Jesus has power to heal disease and disability.
+authority-over-demons | Jesus has authority over demons and unclean spirits.
+authority-over-nature | Jesus has power over nature.
+authority-over-death | Jesus has power over death.
+lord-of-sabbath | The Son of Man is lord of the Sabbath.
+
+# Added during direct Codex source coding, 2026-11-16.
+greater-works | Jesus promises that believers will do his works and greater works because he goes to the Father. | Preserve the promise without claiming every individual performs every miracle.
+authority-from-above | Earthly authority over Jesus is granted from above and does not excuse sin. | Pilate's power is not treated as a license for abuse.
+delegates-healing | Jesus authorizes disciples to heal and cast out demons. | A specific commission, not an unrestricted promise about every believer.
+all-authority | The risen Jesus has authority in heaven and on earth. | Distinct from one particular healing power.
+
+[T god/doctrine jesus-mission] Jesus's mission, death & resurrection | Why Jesus came and what his death means.
+came-for-sinners | Jesus came to seek and save sinners and the lost.
+death-as-ransom | Jesus gives his life for others, as a ransom for many.
+must-suffer-and-rise | The Messiah must suffer, die and rise, as God planned.
+jesus-risen | Jesus rose from the dead.
+jesus-innocent | Jesus was innocent and condemned unjustly.
+scripture-fulfilled | The events of Jesus's life fulfill Scripture.
+law-fulfilled | Jesus fulfills the Law and the Prophets and does not abolish them.
+good-news-for-all | The good news is for all nations, not Israel alone.
+new-wine | Jesus brings something new that old forms cannot contain.
+prophet-rejected | God's messengers are rejected by their own people.
+wisdom-vindicated | This generation rejects God's messengers whatever they do; wisdom is vindicated by its results. | Matthew 11:16–19 and Luke 7:31–35: John is rejected for fasting, Jesus for eating with sinners. Moved from conduct (2026-11-24): the claim concerns response to God's envoys.
+
+# Added during direct Codex source coding, 2026-11-16.
+lamb-removes-sin | Jesus is the Lamb of God who takes away the world's sin. | Preserve John's image instead of replacing it with a generic passion summary.
+life-given-for-others | Jesus freely gives his life for others. | Not automatically the same metaphor as ransom, covenant blood or the Lamb.
+death-gathers-people | Jesus' death gathers God's scattered children together. | The narrator's interpretation of Caiaphas' words.
+spirit-mission-release | Jesus' Spirit-anointed mission brings good news and release to the afflicted. | The Nazareth reading, not a generic inference from every healing.
+law-endures | God's law does not simply pass away with changing circumstances. | Distinct from the claim that Jesus fulfills it.
+bodily-resurrection | The risen Jesus is embodied, not merely a disembodied spirit. | Jesus invites touch and eats before the disciples in Luke 24.
+jesus-exalted | Jesus is received into heaven and sits at God's right hand. | Ascension and exaltation are distinct from the resurrection event.
+john-forerunner | John the Baptist is the promised messenger preparing the way. | Preserve distinctions between John and Jesus rather than classing both as messiah.
+rejected-cornerstone | The rejected stone becomes God's chosen cornerstone. | Jesus applies the psalm to rejection and vindication; not a generic rejection narrative.
+covenant-blood | Jesus' blood establishes the covenant and forgiveness for many. | Distinct from the disciples' instruction to share the meal.
+
+[T god/doctrine god-character] God's character & care | What God is like.
+god-father-cares | God is a Father who knows and provides for his children's needs.
+god-merciful | God is kind and merciful, even to the ungrateful and wicked.
+god-seeks-lost | God seeks the lost and rejoices when a sinner returns.
+god-lifts-lowly | God lifts up the lowly and brings down the proud and powerful.
+god-keeps-promises | God keeps his promises to his people.
+all-possible-with-god | With God all things are possible.
+god-knows-hearts | God sees what is hidden and knows the heart.
+god-loves-world | God loved the world and gave his Son to save it.
+grace-not-earned | God's generosity is not earned or owed.
+repentant-accepted | God accepts the repentant sinner rather than the self-righteous.
+revealed-to-simple | God reveals himself to the simple and hides from the wise.
+
+# Added during direct Codex source coding, 2026-11-16.
+jesus-gives-peace | Jesus gives his followers a peace and joy unlike the world's. | Retain conditions and occasion in passage statements.
+forgiveness-evokes-love | Receiving much forgiveness is expressed in much love. | The debtors' parable interprets the woman's action; preserve the passage's wording about forgiveness and love.
+comfort-mourners | God promises comfort to those who mourn. | A promise, not a claim that grief itself is a moral virtue.
+
+[T god/doctrine kingdom] The kingdom of God | What the kingdom is and who it is for.
+kingdom-near | The kingdom of God has come near.
+kingdom-grows | The kingdom grows from small, hidden beginnings into something great.
+kingdom-supreme-value | The kingdom is worth everything you have.
+kingdom-for-lowly | The kingdom belongs to the poor, the childlike, and the persecuted.
+kingdom-reversal | The last will be first and the first last.
+kingdom-mixed-until-end | Good and evil stay mixed until the final sorting.
+kingdom-open-to-outsiders | Outsiders will enter the kingdom while presumed heirs are shut out.
+kingdom-not-of-world | Jesus's kingdom is not of this world.
+kingdom-secrets | The secrets of the kingdom are given to disciples; parables both reveal and conceal.
+
+# Added during direct Codex source coding, 2026-11-16.
+kingdom-present | God's Kingdom is not located by pointing to outward spectacle; it is already within or among the hearers. | Preserve the within/among interpretive question rather than silently resolving it.
+kingdom-seen-in-lifetime | Some hearers will live to see God's Kingdom come with power. | Retain the text's timing claim without selecting a contested fulfillment.
+
+[T god/doctrine judgment] Judgment & reward | Accountability before God.
+judgment-coming | God will judge everyone; a final separation is coming.
+judged-by-deeds | People will be judged by what they have done.
+reward-for-faithful | God rewards faithfulness and sacrifice.
+judgment-on-unrepentant | Those who reject God's messengers face severe judgment.
+jerusalem-destruction | Jerusalem and its temple will be destroyed.
+son-of-man-returns | The Son of Man will return in glory at an hour no one knows.
+more-given-more-required | Much is required from those who are given much.
+measure-for-measure | The measure you use for others will be used for you.
+unforgivable-sin | Blasphemy against the Holy Spirit will not be forgiven.
+jesus-judge | The Father has given judgment to the Son.
+
+[T god/doctrine salvation] Salvation & eternal life | How people are saved and what awaits them.
+believe-eternal-life | Whoever believes in the Son has eternal life.
+born-again | One must be born anew, of the Spirit.
+resurrection-of-dead | The dead will be raised.
+father-draws | No one comes to Jesus unless the Father draws them.
+faith-saves | Faith brings salvation and forgiveness.
+failure-restored | Failure is not final: Jesus restores those who fall.
+afterlife-reversal | After death the comforted and the afflicted trade places.
+
+# Added during direct Codex source coding, 2026-11-16.
+gods-children-by-reception | Receiving and believing in Jesus brings the right to become God's children. | Birth from God is distinguished from blood descent.
+life-through-flesh-blood | Eating Jesus' flesh and drinking his blood is connected with abiding life and resurrection. | Preserve John's language without deciding between sacramental and figurative readings.
+truth-frees-from-sin | Jesus' truth frees people from slavery to sin. | Spiritual freedom, not a promise of exemption from civil authority.
+sheep-kept-secure | Jesus' sheep receive enduring life and cannot be snatched from his or the Father's hand. | The promise's subjects remain specified.
+jesus-prepares-place | Jesus prepares a place and promises reunion with his followers. | A specific promise, distinct from his continued presence in mission.
+life-as-knowing-god | Eternal life is knowing the only true God and Jesus whom he sent. | Do not place unrelated sanctification statements under this code.
+preexistent-glory | Jesus speaks of sharing the Father's glory before the world existed. | A distinct preexistence/glory claim.
+belief-baptism-salvation | The risen Jesus connects belief and baptism with salvation and unbelief with condemnation. | Mark's longer ending in this source; keep its textual note and distinguish from belief-only formulations.
+
+[T god/doctrine spirit] Holy Spirit & unseen powers | The Spirit, Satan and angels.
+spirit-promised | The Holy Spirit is given to teach, guide and empower Jesus's followers.
+spirit-on-jesus | The Spirit rests on Jesus and God declares him his beloved Son.
+spirit-gives-words | The Spirit will give you words when you are put on trial. | Do not substitute this for a passage attributing the promise specifically to Jesus.
+satan-defeated | Satan's power is being overthrown.
+
+# ───────────────────────── TEACHINGS: GOD & FAITH (devotion) ─────────────────────────
+
+# Added during direct Codex source coding, 2026-11-16.
+spirit-convicts-guides | The Spirit will convict the world and guide disciples in truth. | Distinguish conviction and guidance from the generic promise of the Spirit's presence.
+signs-with-mission | Signs are promised to accompany the commissioned mission. | Mark's longer ending; a reported promise, never advice to handle snakes or drink poison.
+spiritual-relapse | An expelled evil may return to an unoccupied life in a worse form. | The returning-spirit figure is applied to Jesus' generation, not a diagnostic rule for illness.
+
+[T god/devotion faith] Faith & trust | Relying on God and on Jesus.
+have-faith | Have faith: trust in Jesus's power brings healing and help.
+believe-in-jesus | Believe in Jesus as the one God has sent.
+do-not-fear | Do not be afraid; trust God in danger.
+do-not-worry | Do not be anxious about food, clothing or tomorrow; trust God to provide.
+faith-moves-mountains | Even a little faith can do the impossible.
+do-not-test-god | Do not put God to the test or demand signs as a condition of belief.
+not-by-bread-alone | Life depends on God's word, not on bread alone.
+no-presuming-heritage | Do not rely on ancestry or religious pedigree.
+outsider-faith | Great faith is found among outsiders.
+
+# Added during direct Codex source coding, 2026-11-16.
+believe-without-seeing | Those who believe without personally seeing the risen Jesus are blessed. | Thomas' encounter, not a prohibition on considering evidence.
+
+[T god/devotion prayer] Prayer & worship | How to address and honor God.
+pray-persistently | Keep asking: pray persistently and expect God to answer.
+ask-in-faith | Ask in prayer with faith. | Do not substitute this for distinct promises conditioned on agreement, abiding, or asking in Jesus' name.
+pray-in-agreement | Pray in agreement with one another. | Preserve Matthew 18's two-person condition.
+ask-in-jesus-name | Ask the Father in Jesus' name. | Preserve each passage's conditions and stated purpose.
+ask-while-abiding | Prayer is answered in the context of abiding in Jesus and his words. | Do not remove the condition from John 15:7.
+pray-to-father | Address God as Father in prayer.
+pray-hallowed-name | Pray that God's name be kept holy.
+pray-kingdom | Pray for God's Kingdom to come.
+pray-gods-will | Pray for God's will to be done.
+pray-daily-bread | Ask God for daily provision.
+pray-forgiveness | Ask God to forgive your sins.
+pray-against-temptation | Pray not to be brought into temptation.
+pray-deliverance-from-evil | Pray for deliverance from evil. | Distinct from the particular exorcism prayer-for-deliverance code.
+avoid-empty-prayer | Do not rely on empty repetition or many words in prayer.
+render-to-god | Give God what is God's. | Separate from civil taxes in the same sayings.
+withdraw-to-pray | Make time to pray alone.
+worship-god-alone | Worship and serve God alone.
+love-god | Love God with all your heart, soul, mind and strength.
+worship-in-spirit | True worship is in spirit and truth, not tied to a place.
+give-thanks | Give thanks and glory to God.
+house-of-prayer | God's house is for prayer, not commerce.
+watch-and-pray | Watch and pray so that you do not give in to temptation.
+fasting-in-season | Fasting has its proper time.
+resist-temptation | Resist temptation by holding to God's word.
+
+# Added during direct Codex source coding, 2026-11-16.
+prayer-for-deliverance | Depend on prayer in confronting spiritual oppression. | A specific deliverance saying, not the separate command to pray against temptation.
+
+[T god/devotion repentance] Repentance | Turning back to God.
+repent | Repent: turn back to God.
+fruits-of-repentance | Prove repentance by a changed life.
+confess-humbly | Come to God humbly, admitting your sin.
+
+# Added during direct Codex source coding, 2026-11-16.
+opportunity-to-repent | Respond to the opportunity to repent rather than presume it lasts forever. | The cultivated but still barren fig tree.
+discern-moral-urgency | Recognize the decisive time and respond to it. | Luke 12:56 "interpret this time"; the weather analogy urges a response, not date prediction. Moved from conduct (2026-11-24): the time to be recognized is God's.
+
+[T god/devotion discipleship] Discipleship & allegiance | What following Jesus demands.
+follow-jesus | Follow Jesus, leaving other things behind.
+deny-self-cross | Deny yourself and take up your cross; whoever loses their life will save it.
+jesus-above-family | Put loyalty to Jesus above family ties and security.
+count-cost | Count the cost before committing, and do not look back.
+do-gods-will | Do the will of God; those who do it are Jesus's true family.
+hear-and-keep-word | Hear God's word, hold on to it, and bear fruit.
+seek-kingdom-first | Seek God's kingdom above everything else.
+abide-in-jesus | Remain in Jesus; apart from him you can do nothing.
+keep-jesus-word | Show love for Jesus by keeping his word.
+acknowledge-jesus | Acknowledge Jesus publicly; do not be ashamed of him.
+narrow-gate | Take the hard, narrow road that leads to life.
+one-thing-needed | Put listening to Jesus ahead of busyness.
+come-to-jesus-rest | Come to Jesus for rest; his yoke is easy.
+costly-devotion | Extravagant devotion to Jesus is honored.
+lords-supper | Share the bread and cup in remembrance of Jesus.
+
+# Added during direct Codex source coding, 2026-11-16.
+sanctified-in-truth | Jesus asks the Father to sanctify his followers in truth. | A prayer for consecration, not the separate definition of eternal life.
+unity-in-god | Jesus prays that believers may be one in the Father and Son. | Theological unity is distinct from a general civic peacemaking command.
+attend-to-hearing | Attend carefully to what you hear; receptive hearing brings greater understanding. | Mark's measure saying concerns reception here, unlike judging others in Matthew 7.
+treasure-old-and-new | A Kingdom-trained teacher draws on both old and new treasures. | Distinct from the incompatibility of new wine with old containers.
+binding-loosing | Jesus entrusts binding and loosing authority to Peter and the disciple community. | Distinct from Christ's identity; the passage specifies the recipient and scope.
+jesus-with-followers | Jesus promises his continuing presence with his followers. | The risen Jesus' assurance in the commission.
+
+[T god/devotion mission] Mission & witness | Carrying the message to others.
+proclaim-good-news | Proclaim the good news.
+make-disciples | Make disciples of all nations.
+baptize-disciples | Baptize disciples in the name of the Father, Son and Holy Spirit.
+teach-obedience | Teach disciples to observe Jesus' commands. | General instruction to teach; do not infer a count for every unspecified command.
+travel-light | Go out dependent on God and on others' hospitality, not on provisions.
+workers-needed | The harvest is plentiful: pray for workers.
+testify | Tell others what you have seen and heard of Jesus.
+shake-dust | Move on from those who refuse the message.
+receive-messengers | Whoever welcomes Jesus's messengers welcomes him.
+feed-my-sheep | Care for Jesus's flock.
+
+# Added during direct Codex source coding, 2026-11-16.
+forgive-retain-sins | Jesus commissions disciples with authority concerning forgiveness and retention of sins. | Preserve the distinct commission rather than merging it into personal forgiveness.
+prepare-for-hostility | Prepare for changed conditions and hostility in carrying out the mission. | Luke 22's purse, bag and sword saying is disputed in scope; retain it alongside the nonviolent arrest response.
+jesus-gives-testimony | Jesus promises witnesses words and wisdom under interrogation. | Luke 21 names Jesus as giver rather than explicitly naming the Spirit.
+
+[T god/devotion endurance] Readiness & endurance | Staying faithful over time and under pressure.
+stay-ready | Stay awake and ready: the hour is unknown.
+endure-persecution | Expect persecution for Jesus's sake and endure it.
+beware-deceivers | Do not be led astray by false messiahs and false prophets.
+fear-god-not-men | Fear God, not those who can only kill the body.
+human-weakness | Even devoted followers fail under pressure: the spirit is willing but the flesh is weak.
+
+# ───────────────────────── VIRTUES & VICES ─────────────────────────
+
+[V virtue/world] Virtues toward people and the world
+love | Love | Active goodwill toward others, including enemies.
+compassion | Compassion | Being moved by another's suffering and acting to relieve it.
+mercy | Mercy | Kindness in place of strict desert: sparing, pardoning, not condemning.
+generosity | Generosity | Giving freely of money, goods and help.
+forgiveness | Forgiveness | Releasing a wrong instead of holding it against the wrongdoer.
+humility | Humility | A low estimate of one's own rank and claims.
+service | Servanthood | Putting oneself at the service of others.
+honesty | Honesty | Truthful speech and fair dealing.
+integrity | Integrity | Inner life, word and deed in agreement; doing right unseen.
+justice | Justice | Fair and right treatment of others; making wrongs right.
+peacemaking | Peacemaking | Seeking reconciliation and ending quarrels.
+gentleness | Gentleness | Meekness and restraint in manner.
+nonviolence | Nonviolence | Refusing retaliation and force.
+hospitality | Hospitality | Receiving guests, strangers and children.
+inclusiveness | Inclusiveness | Crossing social, ethnic and religious boundaries to accept people.
+fidelity | Marital fidelity | Sexual faithfulness and keeping marriage vows.
+family-duty | Family duty | Honoring and providing for parents and kin.
+trustworthiness | Trustworthiness | Reliability and diligence in what one is entrusted with.
+prudence | Prudence | Practical wisdom, foresight and discernment.
+self-control | Self-discipline | Mastery over impulses and appetites.
+courage | Courage | Doing right despite danger or disapproval.
+gratitude | Gratitude | Thankfulness shown for good received.
+contentment | Contentment | Freedom from attachment to possessions; simplicity.
+
+[V virtue/god] Virtues toward God
+faith | Faith | Trust in God and in Jesus.
+devotion | Devotion | Wholehearted love of God and Jesus; costly dedication.
+obedience | Obedience | Doing what God wills.
+repentance | Repentance | Turning from sin back to God.
+prayerfulness | Prayerfulness | Constancy in prayer.
+watchfulness | Watchfulness | Staying alert and ready.
+perseverance | Perseverance | Endurance under trial; persistence.
+self-denial | Self-denial | Giving up comfort, security or life for the kingdom.
+receptiveness | Receptiveness | Openness to God's word; teachability.
+witness | Bold witness | Openly testifying about Jesus.
+reverence | Reverence | Awe, worship and giving glory to God.
+
+[V vice/world] Vices toward people and the world
+hypocrisy | Hypocrisy | Pretending to a goodness one does not practice.
+greed | Greed | Craving and hoarding wealth.
+pride | Pride | Self-exaltation, ambition and status-seeking.
+self-righteousness | Self-righteousness | Confidence in one's own goodness joined with contempt for others.
+judgmentalism | Judgmentalism | Fault-finding and condemning others.
+anger | Anger | Rage, hatred and contempt.
+violence | Violence | Cruelty, bloodshed and brutality.
+vengefulness | Vengefulness | Repaying harm with harm.
+lust | Lust | Illicit sexual desire; do not substitute this for the distinct act of adultery.
+adultery | Adultery | Specifically named marital infidelity. Divorce/remarriage applications are kept separate under the user's counting policy.
+sexual-immorality | Sexual wrongdoing | The source's generic sexual sins; do not equate every such reference with adultery or invent the acts intended.
+dishonesty | Dishonesty | Lying, false witness and deceit.
+injustice | Injustice | Exploitation, extortion and corrupt judgment.
+indifference | Indifference | Callousness toward another's need.
+unforgiveness | Unforgiveness | Refusing mercy to someone in one's debt.
+envy | Envy | Resenting another's good.
+betrayal | Betrayal | Treachery toward someone who trusted you.
+cowardice | Cowardice | Failing to do right for fear of people.
+legalism | Legalism | Putting rules above people.
+exclusion | Exclusion | Shunning or despising outsiders.
+negligence | Negligence | Sloth and irresponsibility with what one is entrusted.
+self-indulgence | Self-indulgence | Luxury, drunkenness and living for pleasure.
+domination | Domination | Lording power over others.
+ingratitude | Ingratitude | Taking good received for granted.
+folly | Folly | Shortsightedness and lack of foresight.
+corrupting-others | Corrupting others | Leading others into wrongdoing.
+
+[V vice/god] Vices toward God
+unbelief | Unbelief | Refusing or failing to trust God and Jesus.
+hard-heartedness | Hardness of heart | Stubborn resistance to God; refusal to repent.
+dullness | Spiritual dullness | Slowness to understand what God is doing.
+anxiety | Anxiety | Worry over provision and the future.
+fear | Fear | Faithless fear in the face of danger.
+worldliness | Worldliness | Divided loyalty; absorption in cares, riches and pleasures.
+blasphemy | Blasphemy | Mocking or slandering God and his work.
+complacency | Complacency | Presumption and unreadiness.
+desertion | Desertion | Denying or abandoning Jesus under pressure.
+sign-seeking | Testing God | Demanding signs and proofs.
+disobedience | Disobedience | Knowing God's will and not doing it.
+irreverence | Irreverence | Profaning what is sacred.
+
+# ───────────────────────── TOPICS ─────────────────────────
+
+[P life] Life of Jesus
+genealogy | Genealogy & ancestry
+birth-infancy | Birth & childhood of Jesus
+john-baptist | John the Baptist
+baptism-of-jesus | Baptism of Jesus
+temptation | Temptation in the wilderness
+calling-disciples | Calling of disciples
+the-twelve | The Twelve
+ministry-summary | Ministry summaries & travels
+opposition | Opposition & plots against Jesus
+passion-predictions | Predictions of the passion
+transfiguration | Transfiguration
+entry-jerusalem | Entry into Jerusalem
+temple-cleansing | Cleansing of the temple
+anointing | Anointing of Jesus
+last-supper | Last Supper
+gethsemane | Gethsemane
+betrayal-arrest | Betrayal & arrest
+trial | Trials of Jesus
+peter-denial | Peter's denial
+crucifixion | Crucifixion & death
+burial | Burial
+resurrection-appearances | Empty tomb & resurrection appearances
+commission-ascension | Commissioning & ascension
+
+[P miracles] Miracles & signs
+healing | Healings
+exorcism | Exorcisms
+raising-dead | Raising the dead
+nature-miracles | Nature miracles
+feeding-miracles | Feeding miracles
+signs-demanded | Demands for a sign
+
+[P people] People & groups
+pharisees-scribes | Pharisees & scribes
+priests-elders | Chief priests, elders & Sadducees
+herod-rome | Herod, Pilate & Roman power
+crowds | Crowds
+women | Women
+children | Children
+tax-collectors-sinners | Tax collectors & sinners
+gentiles-samaritans | Gentiles & Samaritans
+peter | Simon Peter
+judas | Judas Iscariot
+jesus-family | Jesus's mother & family
+disciples-failings | Disciples' misunderstanding & failure
+angels | Angels & visions
+satan | Satan & demons
+
+[P practice] Religious life & practice
+prayer | Prayer
+fasting | Fasting
+sabbath | Sabbath
+law-moses | Law of Moses & commandments
+tradition-purity | Purity rules & tradition
+temple | Temple
+worship | Worship
+scripture | Scripture & prophecy
+oaths | Oaths & vows
+baptism | Baptism
+festivals | Passover & festivals
+
+[P ethics] Ethics & daily life
+love | Love of neighbor & enemy
+forgiveness | Forgiveness between people
+mercy-compassion | Mercy & compassion
+wealth-poverty | Wealth & poverty
+giving | Giving & almsgiving
+humility-greatness | Humility & greatness
+hypocrisy | Hypocrisy
+judging | Judging others
+anger-conflict | Anger, conflict & reconciliation
+violence-retaliation | Violence & retaliation
+marriage-divorce | Marriage, divorce & sexuality
+family | Family & parents
+honesty-speech | Truthfulness & speech
+work-stewardship | Work, stewardship & responsibility
+taxes-state | Taxes & civil authority
+meals-hospitality | Meals & hospitality
+anxiety | Worry & anxiety
+leadership | Leadership among followers
+justice | Justice & oppression
+
+[P faith] Faith & discipleship
+faith | Faith & unbelief
+repentance | Repentance
+discipleship-cost | Cost of discipleship
+mission | Mission & witness
+persecution | Persecution
+watchfulness | Watchfulness
+hearing-doing | Hearing & doing
+sin-temptation | Sin & temptation
+community | Community of disciples
+parable-method | Parables & their purpose
+
+[P god] God, Jesus & the Spirit
+jesus-identity | Identity of Jesus
+jesus-authority | Authority of Jesus
+father-son | Father & Son
+god-father | God as Father
+holy-spirit | Holy Spirit
+sins-forgiven | God's forgiveness of sins
+revelation | Revelation & truth
+light-darkness | Light & darkness
+life-images | Bread, water, shepherd & vine
+glory | Glory
+
+[P last] Kingdom & last things
+kingdom | Kingdom of God
+judgment | Judgment
+second-coming | Coming of the Son of Man
+eternal-life | Eternal life & salvation
+resurrection-dead | Resurrection of the dead
+afterlife | Death & afterlife
+reward | Reward
+jerusalem-fate | Fate of Jerusalem & the temple
+israel-nations | Israel & the nations
+
+# ───────────────────────── THEMES ─────────────────────────
+
+[H] Themes
+reversal | The last will be first | Status is overturned: the lowly are raised and the exalted brought down.
+inner-over-outer | Inner reality over outward show | What a person is within counts, not appearances or performance.
+mercy-over-rule | Mercy over rule-keeping | Human need and compassion outrank ritual and regulation.
+outsiders-respond | Outsiders respond, insiders refuse | Those expected to reject Jesus receive him while the religious establishment resists.
+faith-vs-fear | Faith against fear | Trust is set against fear, doubt and anxiety.
+hearing-and-doing | Hearing and doing | Words, knowledge and profession are tested by action.
+small-beginnings | Small beginnings, great ends | What starts hidden and small grows to fullness.
+cost-and-reward | Cost and reward | Following Jesus costs everything and returns more.
+authority-contested | Authority recognized and contested | Jesus's authority draws amazement from some and challenge from others.
+slow-disciples | Disciples slow to understand | Those closest to Jesus misunderstand and fail.
+suffering-before-glory | Suffering before glory | The path to vindication runs through rejection and death.
+promise-fulfilled | Promise and fulfillment | Events are presented as completing what Scripture promised.
+lost-and-found | Lost and found | God seeks what is lost, and there is joy at its recovery.
+wealth-vs-kingdom | Wealth against the kingdom | Possessions compete with God for a person's loyalty.
+greatness-as-service | Greatness as service | Power and rank are redefined as serving others.
+hidden-and-revealed | Hidden and revealed | Truth is concealed from some and disclosed to others.
+light-vs-darkness | Light against darkness | People divide over Jesus as light divides from darkness.
+signs-and-response | Signs and divided response | Mighty works produce both belief and hostility.
+reckoning | Accountability at the reckoning | A master returns and settles accounts.
+readiness | Unknown hour, constant readiness | Because the time is unknown, live prepared.
+forgiven-forgiving | The forgiven must forgive | Receiving mercy obliges a person to give it.
+reciprocity | As you do, so it is done to you | Treatment of others returns upon oneself.
+old-and-new | Old and new | Jesus's teaching stands in continuity and tension with what came before.
+true-family | Kinship redefined | Belonging is by doing God's will, not by blood or descent.
+abundance | Abundance from scarcity | God supplies more than enough where there was too little.
+life-through-death | Life through death | Losing life is the way to keep it.
+prophets-rejected | The rejected messenger | God's envoys are refused and killed by those they are sent to.
+tradition-vs-command | Human tradition against God's command | Religious custom is used to evade real obligation.
+father-son-unity | The Father and the Son | The Son does only what the Father does and shares his work.
+innocent-condemned | The innocent condemned | Corrupt and fearful power destroys a just man.
+failure-and-restoration | Failure and restoration | Collapse under pressure is followed by renewed calling.
+persistence-rewarded | Persistence rewarded | Refusing to give up obtains what is asked.
+compassion-in-action | Compassion moves to action | Pity becomes touch, food and healing.
+power-over-what-binds | Power over what binds | Illness, demons, storm and death yield to Jesus.
+divided-response | A dividing word | Jesus's message splits households and crowds.
+true-and-false-piety | True and false piety | Religion for display is set against devotion that seeks God.
+love-as-fulfillment | Love as the sum of the law | Every command is gathered into love of God and neighbor.
+grace-and-resentment | Generosity resented | Kindness to the undeserving provokes complaint from the dutiful.
+kingship-redefined | A different kind of king | Jesus is king, but not by force or worldly power.
+witness-chain | Testimony passed on | One person's witness brings another to Jesus.
