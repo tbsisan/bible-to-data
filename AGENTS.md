@@ -24,7 +24,7 @@ status and gospel-explorer-decisions.md for resumable decisions.
   Verify published data offline with
   `python3 external-data/scripts/check_gospel_explorer.py`.
 - Some tooling lives in a separate repo that can change files here: `~/Projects/ai-incubator/` (provides `scripts/run_pass.py`, prompt packages).
-- Schema v3 is current. v4 field proposals exist in `what-to-extract-*.md` files (untracked).
+- Schema v3 is current. The `what-to-extract-*.md` files record candidate fields for v4.
 - The user prioritized a working Gospel treemap over further planning.
 - The v2 explorer uses `gospel-coding/` and `gospel_coding.py build`, not the
   legacy OpenRouter pipeline. Teachings have broad-family drilldown, no caps;
